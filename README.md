@@ -2,6 +2,21 @@
 
 Modular Kotlin Multiplatform access to the macOS SDK. The project generates only uncovered public C API bindings with Natigen and official Kotlin/Native cinterop; it reuses `platform.*` for bindings already shipped by Kotlin/Native. Objective-C and C++ coverage will be developed in separate batches.
 
+## Use as a dependency
+
+Not released yet; see [docs/publishing.md](docs/publishing.md) for the registry, coordinates and version. After a release:
+
+```kotlin
+kotlin {
+    macosArm64()
+    sourceSets.commonMain.dependencies {
+        implementation("io.github.pyrlyn.macos:sqlite:0.1.0-rc.1")
+    }
+}
+```
+
+Each module holds raw C bindings in `dev.pyrlyn.macos.<module>` and carries its own linker flags. The hand-written calls used as evidence below live in `sample` and are not published.
+
 ## First pilot
 
 The modules `corefoundation`, `coregraphics` and `coreservices` prove reuse of existing platform libraries. Their small facade functions are examples, not replacements for complete platform packages. `lsm` adds a genuinely uncovered public C framework (LatentSemanticMapping) via Natigen, and `sample` is a KMP consumer. It exercises actual native calls, including direct imports of generated C declarations and shared CoreFoundation types.
@@ -21,7 +36,7 @@ These are framework-level representative checks, not claims that every public sy
 
 ## Install and reproduce locally
 
-Use a licensed local Xcode SDK, Python 3 and `mise` tools pinned in `mise.toml`. Obtain the Natigen 0.1.0 arm64 archive and SHA256SUMS from the [official project release](https://github.com/pyrlyn/natigen/releases/tag/v0.1.0). Verify checksum before extracting the executable. Keep it in `.build/natigen/` (ignored), or specify the absolute path to an already installed matching Natigen. No SDK header, SDK binary, generated KLIB or `.def` containing absolute local paths belongs in Git.
+Use a licensed local Xcode SDK, Python 3 and `mise` tools pinned in `mise.toml`. Obtain the Natigen 0.1.0 arm64 archive and SHA256SUMS from the [official project release](https://github.com/natigen/natigen-kotlin/releases/tag/v0.1.0). Verify checksum before extracting the executable. Keep it in `.build/natigen/` (ignored), or specify the absolute path to an already installed matching Natigen. No SDK header, SDK binary, generated KLIB or `.def` containing absolute local paths belongs in Git.
 
 ```sh
 mise install
@@ -55,7 +70,7 @@ A linked Mach-O x86_64 executable is cross-link evidence, not native runtime acc
 
 ## Distribution status
 
-This is private development, not a release or SDK redistribution. Public release, Maven packaging, Apple SDK license review, portable metadata and broad framework coverage are separate gates. No paid CI is configured. See `plan/T1/` and `roadmap.md` for scope and evidence.
+Nothing has been released. Maven packaging and portable metadata are ready ([docs/publishing.md](docs/publishing.md)); the creator has approved distributing bindings generated from Apple SDK headers. The release itself awaits the creator, and broad framework coverage remains open. See `plan/` and `roadmap.md` for scope and evidence.
 
 ## Second C batch (partial header scopes)
 
