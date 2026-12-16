@@ -25,7 +25,8 @@ Each module in `tools/frameworks.json` becomes one Kotlin Multiplatform library:
 
 1. Register the namespace `dev.pyrlyn` in the [Central Portal](https://central.sonatype.com/publishing/namespaces) and add the given key as a DNS TXT record on `pyrlyn.dev` ([instructions](https://central.sonatype.org/register/namespace/)).
 2. Publish the public half of the signing key to a key server.
-3. Create the GitHub environment `release`, add a required reviewer, and add the secrets `MAVEN_CENTRAL_USERNAME`, `MAVEN_CENTRAL_PASSWORD` (a portal user token, not the login), `SIGNING_KEY` (ASCII-armored private key) and `SIGNING_KEY_PASSWORD`.
+3. Create the GitHub environment `release` and add a required reviewer.
+4. Add the `natigen` organization secrets `SONA_USERNAME` and `SONA_PASSWORD` (a portal user token, not the login), `SONA_GPG_KEY` (ASCII-armored private key) and `SONA_GPG_PASSPHRASE`, and give this repository access to them. The names match the ones `pyrlyn` uses for its other libraries.
 
 ## Release
 
@@ -33,6 +34,6 @@ Each module in `tools/frameworks.json` becomes one Kotlin Multiplatform library:
 2. Run the `Release` workflow on `main` with the registry and the same version. It repeats the checks above on the pinned Xcode before uploading.
 3. For Maven Central, review the deployment in the portal and press Publish. Until then it can be dropped.
 
-## Open question
+## Apple SDK declarations
 
-The KLIBs contain declarations derived from Apple SDK headers (names, types, constants), not the headers or any SDK binary. Whether the Xcode and Apple SDKs Agreement allows distributing them is the creator's call and has not been legally reviewed.
+The KLIBs contain declarations derived from Apple SDK headers (names, types, constants), not the headers or any SDK binary. The creator confirmed on 2026-12-16 that distributing these bindings is fine.

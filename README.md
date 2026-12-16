@@ -66,7 +66,7 @@ A linked Mach-O x86_64 executable is cross-link evidence, not native runtime acc
 
 ## Distribution status
 
-Nothing has been released. Maven packaging and portable metadata are ready ([docs/publishing.md](docs/publishing.md)); the Apple SDK license review and the release itself await the creator, and broad framework coverage remains open. See `plan/` and `roadmap.md` for scope and evidence.
+Nothing has been released. Maven packaging and portable metadata are ready ([docs/publishing.md](docs/publishing.md)); the creator has approved distributing bindings generated from Apple SDK headers. The release itself awaits the creator, and broad framework coverage remains open. See `plan/` and `roadmap.md` for scope and evidence.
 
 ## Second C batch (partial header scopes)
 
