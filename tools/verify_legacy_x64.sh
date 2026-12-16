@@ -17,6 +17,10 @@ while IFS= read -r module; do
   "$kn/bin/cinterop" -def ".build/legacy/$module.def" -target macos_x64 -Xoverride-konan-properties airplaneMode=true -o ".build/legacy/$module"
   libraries+=(-library ".build/legacy/$module.klib")
 done < <(python3 -c 'import json; print("\n".join(json.load(open("tools/frameworks.json"))))')
+tools/generate_permissions.sh "$natigen" x86_64-apple-macos .build/legacy/permissions.def
+"$kn/bin/cinterop" -def .build/legacy/permissions.def -compiler-option "-I$PWD/permissions/src/nativeInterop/cinterop" \
+  -target macos_x64 -Xoverride-konan-properties airplaneMode=true -o .build/legacy/permissions
+libraries+=(-library .build/legacy/permissions.klib)
 sources=()
 while IFS= read -r -d '' source; do sources+=("$source"); done < <(find . -path './.build' -prune -o -path '*/build' -prune -o -path '*/src/macosArm64Main/kotlin/*.kt' -type f -print0)
 # Source-only compatibility check, not a published Gradle target or runtime result.
