@@ -35,6 +35,8 @@ if grep '^BLOCKED:' .build/ci/arm64-runtime.log | grep -Fvx 'BLOCKED: DiscRecord
   exit 1
 fi
 
+tools/verify_publication.sh "$NATIGEN" "$GRADLE" -Pkotlin.native.home="$KONAN25"
+
 # T1's generator remains the baseline; subsequent catalog batches check every actual generated definition.
 if [[ -f tools/frameworks.json ]]; then
   python3 -c 'import json; print("\n".join(json.load(open("tools/frameworks.json"))))' > .build/ci/modules.txt

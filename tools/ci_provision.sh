@@ -13,7 +13,7 @@ fetch() {
 }
 
 # Digests verified against official release asset metadata or Gradle distribution checksum.
-fetch 'https://github.com/pyrlyn/natigen/releases/download/v0.1.0/natigen-0.1.0-aarch64-apple-darwin.tar.gz' \
+fetch 'https://github.com/natigen/natigen-kotlin/releases/download/v0.1.0/natigen-0.1.0-aarch64-apple-darwin.tar.gz' \
   712747b90e4866012f222b31c37a0bcebeb7c044e0850110ddc68abebe68484a "$root/natigen.tgz"
 mkdir "$root/natigen"
 test "$(tar -tzf "$root/natigen.tgz")" = natigen

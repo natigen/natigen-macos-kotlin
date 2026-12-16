@@ -3,10 +3,36 @@
 import argparse
 import json
 import subprocess
+import tempfile
 from pathlib import Path
 
 CATALOG = Path(__file__).with_name("frameworks.json")
 TARGETS = {"macos_arm64": "arm64-apple-macos", "macos_x64": "x86_64-apple-macos"}
+
+
+def portable(definition, sdk):
+    """Drop this machine's SDK location: cinterop copies compilerOpts into the published KLIB manifest.
+
+    cinterop always passes the -isysroot of the active SDK itself, and clang resolves "-I=" against it.
+    """
+    root = sdk.resolve()
+    lines = []
+    for line in definition.splitlines():
+        if line.startswith("compilerOpts = "):
+            flags, kept = line.removeprefix("compilerOpts = ").split(), []
+            while flags:
+                flag = flags.pop(0)
+                if flag == "-isysroot":
+                    flags.pop(0)
+                elif flag.startswith("-I/"):
+                    kept.append(f"-I=/{Path(flag[2:]).resolve().relative_to(root)}")
+                elif not flag.startswith("-F/"):
+                    kept.append(flag)
+            line = " ".join(["compilerOpts =", *dict.fromkeys(kept)])
+        if str(sdk) in line or str(root) in line or "/Applications/" in line or "/Users/" in line:
+            raise RuntimeError(f"Machine path left in definition: {line}")
+        lines.append(line)
+    return "\n".join(lines) + "\n"
 
 
 def generate(module, natigen, target, output, check=False):
@@ -37,10 +63,14 @@ def generate(module, natigen, target, output, check=False):
             raise RuntimeError(f"Reviewed SDK include directory missing: {module}")
         args.append(f"--compiler-opt=-I{directory}")
     args.extend(f"--linker-opt={flag}" for flag in selected.get("linker_opts", ["-framework", framework]))
-    args.extend(["-o", str(output)])
-    if check:
-        args.append("--check")
-    subprocess.run(args, check=True)
+    with tempfile.TemporaryDirectory() as temporary:
+        raw = Path(temporary) / output.name
+        subprocess.run([*args, "-o", str(raw)], check=True)
+        content = portable(raw.read_text(), sdk)
+    if not check:
+        output.write_text(content)
+    elif not output.is_file() or output.read_text() != content:
+        raise SystemExit(f"{output} is stale; regenerate it")
 
 
 def main(default_module=None):
