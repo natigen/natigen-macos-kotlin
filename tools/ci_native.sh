@@ -22,7 +22,7 @@ cmp inventory/sdk-27.2.json .build/ci/inventory-1.json
 
 # The first Gradle invocation provisions the pinned Gradle plugin and Maven dependencies from
 # their declared official repositories on a clean runner; a second offline run proves the entry point.
-tasks=(:sample:runDebugExecutableMacosArm64)
+tasks=(:permissions:macosArm64Test :sample:runDebugExecutableMacosArm64)
 if [[ -f tools/verify_link_matrix.py ]]; then tasks=(verifyGeneratedLinks "${tasks[@]}"); fi
 "$GRADLE" --no-daemon --max-workers=2 "${tasks[@]}" -Pnatigen="$NATIGEN" -Pkotlin.native.home="$KONAN25"
 "$GRADLE" --offline --no-daemon --max-workers=2 "${tasks[@]}" -Pnatigen="$NATIGEN" -Pkotlin.native.home="$KONAN25" \
