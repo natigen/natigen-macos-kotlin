@@ -42,7 +42,10 @@ def check(staging, version, modules):
 
 def main():
     staging, version = Path(sys.argv[1]), sys.argv[2]
-    modules = json.loads(Path(__file__).with_name("frameworks.json").read_text())
+    tools = Path(__file__).resolve().parent
+    modules = list(json.loads((tools / "frameworks.json").read_text()))
+    if (tools.parent / "permissions/build.gradle.kts").is_file():
+        modules.append("permissions")
     errors, count = check(staging, version, modules)
     if errors:
         raise SystemExit("\n".join(errors))

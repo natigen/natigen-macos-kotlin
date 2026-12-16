@@ -18,7 +18,8 @@ allprojects {
 val frameworkCatalog = file("tools/frameworks.json")
 val generatedModules = (JsonSlurper().parse(frameworkCatalog) as Map<*, *>).keys
 // The other modules only re-export a few platform.* calls for the sample, so publishing them would add nothing.
-val publishedModules = generatedModules
+// permissions is the one hand-written API; it arrives with T16, and a name without a module is ignored.
+val publishedModules = generatedModules + "permissions"
 subprojects {
     if (name in publishedModules) {
         val module = name
