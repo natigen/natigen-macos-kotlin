@@ -2,6 +2,15 @@
 
 package dev.pyrlyn.macos.permissions
 
+import dev.pyrlyn.macos.permissions.raw.AXIsProcessTrusted
+import dev.pyrlyn.macos.permissions.raw.AXIsProcessTrustedWithOptions
+import dev.pyrlyn.macos.permissions.raw.CGPreflightListenEventAccess
+import dev.pyrlyn.macos.permissions.raw.CGPreflightPostEventAccess
+import dev.pyrlyn.macos.permissions.raw.CGPreflightScreenCaptureAccess
+import dev.pyrlyn.macos.permissions.raw.CGRequestListenEventAccess
+import dev.pyrlyn.macos.permissions.raw.CGRequestPostEventAccess
+import dev.pyrlyn.macos.permissions.raw.CGRequestScreenCaptureAccess
+import dev.pyrlyn.macos.permissions.raw.kAXTrustedCheckOptionPrompt
 import kotlinx.cinterop.CPointer
 import kotlinx.cinterop.CPointerVar
 import kotlinx.cinterop.CPointed
@@ -11,9 +20,6 @@ import kotlinx.cinterop.ptr
 import kotlinx.cinterop.reinterpret
 import kotlinx.cinterop.value
 import platform.AppKit.NSWorkspace
-import platform.ApplicationServices.AXIsProcessTrusted
-import platform.ApplicationServices.AXIsProcessTrustedWithOptions
-import platform.ApplicationServices.kAXTrustedCheckOptionPrompt
 import platform.CoreFoundation.CFDictionaryCreateMutable
 import platform.CoreFoundation.CFDictionarySetValue
 import platform.CoreFoundation.CFRelease
@@ -21,12 +27,6 @@ import platform.CoreFoundation.CFStringRef
 import platform.CoreFoundation.kCFBooleanTrue
 import platform.CoreFoundation.kCFTypeDictionaryKeyCallBacks
 import platform.CoreFoundation.kCFTypeDictionaryValueCallBacks
-import platform.CoreGraphics.CGPreflightListenEventAccess
-import platform.CoreGraphics.CGPreflightPostEventAccess
-import platform.CoreGraphics.CGPreflightScreenCaptureAccess
-import platform.CoreGraphics.CGRequestListenEventAccess
-import platform.CoreGraphics.CGRequestPostEventAccess
-import platform.CoreGraphics.CGRequestScreenCaptureAccess
 import platform.Foundation.NSURL
 import platform.posix.RTLD_LAZY
 import platform.posix.dlopen
@@ -99,7 +99,7 @@ public fun Permission.openSettings(): Boolean =
 
 private fun granted(value: Boolean) = if (value) PermissionStatus.Granted else PermissionStatus.NotGranted
 
-// Added in SDK 27.3 and absent from Kotlin/Native 2.5.0, so they are looked up at run time. Null on older systems.
+// Added in macOS 27.3: linking them would break older systems, so they are looked up at run time and may be null.
 private val targetOption by lazy { stringConstant("kAXTrustedCheckOptionTargetBundleIdentifier") }
 private val allApplications by lazy { stringConstant("kAXTrustedCheckTargetAllApplications") }
 
@@ -107,7 +107,7 @@ private fun accessibilityStatus(): PermissionStatus {
     val option = targetOption
     val all = allApplications
     val trustedForAll = if (option != null && all != null) trusted(option to all) else null
-    return accessibilityStatus(AXIsProcessTrusted(), trustedForAll)
+    return accessibilityStatus(AXIsProcessTrusted().toBoolean(), trustedForAll)
 }
 
 /** [trustedForAll] is null on systems that only know one grant for every application. */
@@ -130,11 +130,14 @@ private fun trusted(vararg options: Pair<CPointer<*>?, CPointer<*>?>): Boolean {
     )
     try {
         options.forEach { (key, value) -> CFDictionarySetValue(dictionary, key, value) }
-        return AXIsProcessTrustedWithOptions(dictionary)
+        return AXIsProcessTrustedWithOptions(dictionary).toBoolean()
     } finally {
         CFRelease(dictionary)
     }
 }
+
+// The C type Boolean is an unsigned char, and Natigen keeps it that way.
+internal fun UByte.toBoolean(): Boolean = this != 0.toUByte()
 
 /** Reads an exported `CFStringRef` constant, or returns null if this system does not have it. */
 internal fun stringConstant(name: String): CFStringRef? =

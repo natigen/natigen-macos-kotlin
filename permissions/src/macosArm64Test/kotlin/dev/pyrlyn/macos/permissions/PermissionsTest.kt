@@ -2,9 +2,9 @@
 
 package dev.pyrlyn.macos.permissions
 
+import dev.pyrlyn.macos.permissions.raw.AXIsProcessTrusted
+import dev.pyrlyn.macos.permissions.raw.kAXTrustedCheckOptionPrompt
 import kotlinx.cinterop.ExperimentalForeignApi
-import platform.ApplicationServices.AXIsProcessTrusted
-import platform.ApplicationServices.kAXTrustedCheckOptionPrompt
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNotEquals
@@ -36,7 +36,7 @@ class PermissionsTest {
         assertEquals(PermissionStatus.Unknown, Permission.LocalNetwork.status())
         Permission.entries.filter { it != Permission.LocalNetwork }
             .forEach { assertNotEquals(PermissionStatus.Unknown, it.status(), it.name) }
-        assertEquals(AXIsProcessTrusted(), Permission.Accessibility.status() != PermissionStatus.NotGranted)
+        assertEquals(AXIsProcessTrusted().toBoolean(), Permission.Accessibility.status() != PermissionStatus.NotGranted)
     }
 
     @Test
