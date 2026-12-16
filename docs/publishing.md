@@ -17,7 +17,7 @@ Nothing is published yet. The creator approved the registry, coordinates and ver
 
 ## What is published
 
-Each module in `tools/frameworks.json` becomes one Kotlin Multiplatform library: raw cinterop bindings in the Kotlin package `dev.pyrlyn.macos.<module>`, with no hand-written API. The package name differs from the Maven group on purpose: only the group follows the verified namespace. The `permissions` module (T16) is published the same way once it is merged. Modules that only reuse `platform.*` (`foundation`, `appkit` and others) and `sample` are not published.
+Each module in `tools/frameworks.json` becomes one Kotlin Multiplatform library: raw cinterop bindings in the Kotlin package `dev.pyrlyn.macos.<module>`, with no hand-written API. The package name differs from the Maven group on purpose: only the group follows the verified namespace. The `permissions` module is published the same way: Natigen bindings in `dev.pyrlyn.macos.permissions.raw` plus a small hand-written API. Modules that only reuse `platform.*` (`foundation`, `appkit` and others) and `sample` are not published.
 
 `tools/verify_publication.sh <natigen>` publishes to `build/staging`, checks the artifact set, the POMs and that no path of the build machine is inside, then builds and runs `tools/consumer`, a separate Gradle build that sees only those artifacts.
 
