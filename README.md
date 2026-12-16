@@ -4,13 +4,13 @@ Modular Kotlin Multiplatform access to the macOS SDK. The project generates only
 
 ## Use as a dependency
 
-Not released yet; see [docs/publishing.md](docs/publishing.md) for the proposed registry and version. After a release:
+Not released yet; see [docs/publishing.md](docs/publishing.md) for the registry, coordinates and version. After a release:
 
 ```kotlin
 kotlin {
     macosArm64()
     sourceSets.commonMain.dependencies {
-        implementation("dev.pyrlyn.macos:sqlite:0.1.0")
+        implementation("io.github.pyrlyn.macos:sqlite:0.1.0-rc.1")
     }
 }
 ```

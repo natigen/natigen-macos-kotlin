@@ -24,7 +24,7 @@ class CheckStagingTest(unittest.TestCase):
     def test_missing_module_is_an_error(self):
         with tempfile.TemporaryDirectory() as folder:
             (Path(folder) / check_staging.GROUP).mkdir(parents=True)
-            errors, count = check_staging.check(Path(folder), "0.1.0", ["lsm"])
+            errors, count = check_staging.check(Path(folder), "0.1.0-rc.1", ["lsm"])
         self.assertEqual((count, len(errors)), (0, 1))
 
 

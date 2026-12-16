@@ -7,7 +7,7 @@ import zipfile
 from pathlib import Path
 from xml.etree import ElementTree
 
-GROUP = Path("dev/pyrlyn/macos")
+GROUP = Path("io/github/pyrlyn/macos")
 POM = {"m": "http://maven.apache.org/POM/4.0.0"}
 REQUIRED = ("name", "description", "url", "licenses/m:license/m:name", "developers/m:developer/m:name", "scm/m:url")
 # Only paths that start here: Net-SNMP's public header quotes Apple's own /AppleInternal/.../Applications/ build flags.

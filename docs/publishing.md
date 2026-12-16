@@ -1,12 +1,12 @@
 # Publishing
 
-Nothing is published yet. Registry, coordinates and version below are proposals until the creator confirms them.
+Nothing is published yet. The creator approved the registry, coordinates and version below for the first release on 2026-12-16.
 
-| | Proposal |
+| | First release |
 | --- | --- |
 | Registry | Maven Central |
-| Coordinates | `dev.pyrlyn.macos:<module>`, for example `dev.pyrlyn.macos:sqlite` |
-| Version | `0.1.0` (`releaseVersion` in `gradle.properties`) |
+| Coordinates | `io.github.pyrlyn.macos:<module>`, for example `io.github.pyrlyn.macos:sqlite` |
+| Version | `0.1.0-rc.1` (`releaseVersion` in `gradle.properties`) |
 | Target | `macosArm64`, built with Kotlin 2.5.0 against macOS SDK 27.2 |
 
 ## Why Maven Central
@@ -17,13 +17,13 @@ Nothing is published yet. Registry, coordinates and version below are proposals 
 
 ## What is published
 
-Each module in `tools/frameworks.json` becomes one Kotlin Multiplatform library: raw cinterop bindings in the package `dev.pyrlyn.macos.<module>`, with no hand-written API. The `permissions` module (T16) is published the same way once it is merged. Modules that only reuse `platform.*` (`foundation`, `appkit` and others) and `sample` are not published.
+Each module in `tools/frameworks.json` becomes one Kotlin Multiplatform library: raw cinterop bindings in the Kotlin package `dev.pyrlyn.macos.<module>`, with no hand-written API. The package name differs from the Maven group on purpose: only the group follows the verified namespace. The `permissions` module (T16) is published the same way once it is merged. Modules that only reuse `platform.*` (`foundation`, `appkit` and others) and `sample` are not published.
 
 `tools/verify_publication.sh <natigen>` publishes to `build/staging`, checks the artifact set, the POMs and that no path of the build machine is inside, then builds and runs `tools/consumer`, a separate Gradle build that sees only those artifacts.
 
 ## One-time setup for Maven Central
 
-1. Register the namespace `dev.pyrlyn` in the [Central Portal](https://central.sonatype.com/publishing/namespaces) and add the given key as a DNS TXT record on `pyrlyn.dev` ([instructions](https://central.sonatype.org/register/namespace/)).
+1. Make sure the namespace `io.github.pyrlyn`, which covers the group `io.github.pyrlyn.macos`, is verified in the [Central Portal](https://central.sonatype.com/publishing/namespaces) for the account that owns the token ([instructions](https://central.sonatype.org/register/namespace/)).
 2. Publish the public half of the signing key to a key server.
 3. Create the GitHub environment `release` and add a required reviewer.
 4. Add the `natigen` organization secrets `SONA_USERNAME` and `SONA_PASSWORD` (a portal user token, not the login), `SONA_GPG_KEY` (ASCII-armored private key) and `SONA_GPG_PASSPHRASE`, and give this repository access to them. The names match the ones `pyrlyn` uses for its other libraries.

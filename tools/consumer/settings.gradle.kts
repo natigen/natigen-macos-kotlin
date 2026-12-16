@@ -4,7 +4,7 @@ dependencyResolutionManagement {
     repositories {
         exclusiveContent {
             forRepository { maven(uri("../../build/staging")) }
-            filter { includeGroup("dev.pyrlyn.macos") }
+            filter { includeGroup("io.github.pyrlyn.macos") }
         }
         mavenCentral()
     }

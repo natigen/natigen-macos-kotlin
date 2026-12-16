@@ -8,7 +8,7 @@ plugins {
     id("com.vanniktech.maven.publish") version "0.37.0" apply false
 }
 allprojects {
-    group = "dev.pyrlyn.macos"
+    group = "io.github.pyrlyn.macos"
     version = providers.gradleProperty("releaseVersion").get()
     tasks.withType<KotlinNativeCompile>().configureEach {
         // KLIBs record source paths; keep them relative so a release does not expose the build machine.
