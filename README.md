@@ -30,6 +30,10 @@ The modules `corefoundation`, `coregraphics` and `coreservices` prove reuse of e
 
 These are framework-level representative checks, not claims that every public symbol works. macOS x64 is deprecated in Kotlin/Native 2.4.21 and removed from the 2.5.0 target list. A separate cached 2.4.21 toolchain can cross-compile/link the pilot, but does not establish native x64 runtime or default KMP packaging support.
 
+## Permissions
+
+[`permissions`](permissions/README.md) is a typed API for checking and requesting macOS privacy permissions (Accessibility, Screen Recording, input events) and opening their System Settings panes.
+
 ## Install and reproduce locally
 
 Use a licensed local Xcode SDK, Python 3 and `mise` tools pinned in `mise.toml`. Obtain the Natigen 0.1.0 arm64 archive and SHA256SUMS from the [official project release](https://github.com/natigen/natigen-kotlin/releases/tag/v0.1.0). Verify checksum before extracting the executable. Keep it in `.build/natigen/` (ignored), or specify the absolute path to an already installed matching Natigen. No SDK header, SDK binary, generated KLIB or `.def` containing absolute local paths belongs in Git.
