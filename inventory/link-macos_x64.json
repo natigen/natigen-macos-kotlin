@@ -1,8 +1,8 @@
 {
   "defined_bridge_symbols": 5,
-  "generated_scopes": 65,
-  "layout_fixture_symbols": 6,
-  "native_imports": 199,
+  "generated_scopes": 89,
+  "layout_fixture_symbols": 10,
+  "native_imports": 219,
   "schema": 2,
   "scope": "Representative compile/link evidence only, separate from semantic runtime tests; header-only modes do not claim SDK imports",
   "scopes": [
@@ -69,6 +69,32 @@
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/AppleScriptKit.framework/Versions/A/Headers/ASKPluginObject.h"
+      ],
+      "mode": "native-import",
+      "module": "applescriptkit",
+      "native_imports": [
+        "OBJC_CLASS_$_ASKPluginObject"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.applescriptobjc#scriptLoader(platform.Foundation.NSBundle;kotlin.Boolean){}kotlin.Boolean"
+      ],
+      "included_headers": [
+        "System/Library/Frameworks/AppleScriptObjC.framework/Versions/A/Headers/AppleScriptObjC.h"
+      ],
+      "mode": "layout-only",
+      "module": "applescriptobjc",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
     },
     {
       "defined_symbols": [],
@@ -202,6 +228,46 @@
     {
       "defined_symbols": [],
       "included_headers": [
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/ARKit.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/ARKitCore.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/accessory_tracking.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/anchor.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/object.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/data_provider.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/authorization.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/error.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/session.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/strings_collection.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/transform_correction.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/barcode_detection.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/data.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/camera_frame_provider.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/camera_region.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/environment_light_estimation.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/hand_skeleton.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/skeleton_joint.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/hand_tracking.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/identifiers.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/image_tracking.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/object_tracking.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/plane_detection.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/scene_reconstruction.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/room_tracking.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/shared_coordinate_space.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/stereo_properties.h",
+        "System/Library/Frameworks/ARKit.framework/Versions/A/Headers/world_tracking.h"
+      ],
+      "mode": "native-import",
+      "module": "arkit",
+      "native_imports": [
+        "ar_data_providers_create"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
         "System/Library/Frameworks/CoreAudio.framework/Versions/A/Headers/AudioDriverPlugIn.h"
       ],
       "mode": "native-import",
@@ -221,6 +287,165 @@
       ],
       "mode": "layout-only",
       "module": "audiounitcarbonview",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AudioVideoBridging.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVBConstants.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVBCentralManager.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVBInterface.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVBEthernetInterface.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVBMACAddress.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVBIPAddress.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVB1722ControlInterface.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVB17221AECPMessage.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVB17221AECPInterface.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVB17221ACMPMessage.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVB17221ACMPInterface.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVB17221EntityDiscoveryDelegate.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVB17221EntityDiscovery.h",
+        "System/Library/Frameworks/AudioVideoBridging.framework/Versions/A/Headers/AVB17221Entity.h"
+      ],
+      "mode": "native-import",
+      "module": "audiovideobridging",
+      "native_imports": [
+        "OBJC_CLASS_$_AVBMACAddress"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/Automator.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMAction.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMAttributesForAnalyzer.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMBundleAction.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMAppleScriptAction.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMShellScriptAction.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMWorkflow.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMWorkflowController.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMWorkflowView.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AutomatorErrors.h",
+        "System/Library/Frameworks/Automator.framework/Versions/A/Headers/AMWorkspace.h"
+      ],
+      "mode": "native-import",
+      "module": "automator",
+      "native_imports": [
+        "OBJC_CLASS_$_AMWorkflow"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.backgroundassets#sizeCalculationMethodsDiffer(){}kotlin.Boolean"
+      ],
+      "included_headers": [
+        "System/Library/Frameworks/BackgroundAssets.framework/Versions/A/Headers/BASizeCalculationMethod.h"
+      ],
+      "mode": "layout-only",
+      "module": "backgroundassets",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/BrowserEngineCore.framework/Versions/A/Headers/BrowserEngineCore.h",
+        "System/Library/Frameworks/BrowserEngineCore.framework/Versions/A/Headers/BEAudioSession.h",
+        "System/Library/Frameworks/BrowserEngineCore.framework/Versions/A/Headers/BEMacros.h",
+        "System/Library/Frameworks/BrowserEngineCore.framework/Versions/A/Headers/BEMemory.h",
+        "System/Library/Frameworks/BrowserEngineCore.framework/Versions/A/Headers/BEkevent.h"
+      ],
+      "mode": "arm64-only",
+      "module": "browserenginecore",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-empty"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BrowserEngineKit.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BELayerHierarchy.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BELayerHierarchyHandle.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEMacros.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BELayerHierarchyHostingTransactionCoordinator.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BELayerHierarchyHostingView.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEContextMenuConfiguration.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEDragInteraction.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEScrollView.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEExtensionProcess.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEWebContentProcess.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BENetworkingProcess.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BERenderingProcess.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextInput.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextInputDelegate.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEKeyEntry.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextSelectionTypes.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextAlternatives.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextSuggestion.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEAutoFillTextSuggestion.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextInteraction.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextInteractionDelegate.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEKeyEntryContext.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextDocumentRequest.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BETextDocumentContext.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BECapability.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEWebAppManifest.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEWebContentFilter.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEAccessibility.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEAccessibilityTextMarker.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEAccessibilityConstants.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEAccessibilityRemoteElement.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEDownloads.h",
+        "System/Library/Frameworks/BrowserEngineKit.framework/Versions/A/Headers/BEMemory.h"
+      ],
+      "mode": "native-import",
+      "module": "browserenginekit",
+      "native_imports": [
+        "OBJC_CLASS_$_BEWebContentProcess"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalendarStore.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalCalendarStore.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalCalendar.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalCalendarItem.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalTask.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalEvent.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalRecurrenceRule.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalAttendee.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalAlarm.h",
+        "System/Library/Frameworks/CalendarStore.framework/Versions/A/Headers/CalendarStoreErrors.h"
+      ],
+      "mode": "native-import",
+      "module": "calendarstore",
+      "native_imports": [
+        "OBJC_CLASS_$_CalAlarm"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.callkit#translationEnginesDiffer(){}kotlin.Boolean"
+      ],
+      "included_headers": [
+        "System/Library/Frameworks/CallKit.framework/Versions/A/Headers/CXSetTranslatingCallAction.h"
+      ],
+      "mode": "layout-only",
+      "module": "callkit",
       "native_imports": [],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked-layout-fixture"
@@ -258,13 +483,61 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOSampleBuffer.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/CompositorServices.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/cp_conditionals.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/cp_base.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/cp_error.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/cp_types.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/tracking_area.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/frame_timing.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/layer_renderer_layout.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/layer_renderer_capabilities.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/layer_renderer_configuration.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/layer_renderer_properties.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/view.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/drawable_render_context.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/drawable.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/frame.h",
+        "System/Library/Frameworks/CompositorServices.framework/Versions/A/Headers/layer_renderer.h"
+      ],
+      "mode": "native-import",
+      "module": "compositorservices",
+      "native_imports": [
+        "cp_time_to_cf_time_interval"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/CoreAudio.framework/Versions/A/Headers/AudioHardwareTapping.h",
+        "System/Library/Frameworks/CoreAudio.framework/Versions/A/Headers/CATapDescription.h"
+      ],
+      "mode": "native-import",
+      "module": "coreaudiotap",
+      "native_imports": [
+        "OBJC_CLASS_$_CATapDescription"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CoreMediaIO.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOExtension.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOExtensionProperties.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOExtensionProvider.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOExtensionDevice.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOExtensionStream.h",
         "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardware.h",
         "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareObject.h",
         "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareSystem.h",
         "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareDevice.h",
         "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareStream.h",
         "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareControl.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOSampleBuffer.h",
         "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwarePlugIn.h"
       ],
       "mode": "native-import",
@@ -521,20 +794,35 @@
     {
       "defined_symbols": [],
       "included_headers": [
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DiscRecording.h",
         "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreBurn.h",
         "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreObject.h",
         "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreTrack.h",
         "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreDevice.h",
-        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentFile.h",
-        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentObject.h",
-        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentFolder.h",
-        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentProperties.h",
-        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentTrack.h",
         "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreCDText.h",
         "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreErase.h",
         "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreErrors.h",
         "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreNotifications.h",
-        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreStatus.h"
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreStatus.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentFolder.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentObject.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentFile.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentProperties.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentTrack.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRBurn.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRDevice.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRMSF.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRTrack.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRBurn_ContentSupport.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCDText.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRErase.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRFile.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRFSObject.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRFolder.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRMSFFormatter.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRNotificationCenter.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRStatus.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRTrack_ContentSupport.h"
       ],
       "mode": "native-import",
       "module": "discrecording",
@@ -547,8 +835,15 @@
     {
       "defined_symbols": [],
       "included_headers": [
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DiscRecordingUI.h",
         "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DRBurnSession.h",
-        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DREraseSession.h"
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DREraseSession.h",
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DRSetupPanel.h",
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DRBurnSetupPanel.h",
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DREraseSetupPanel.h",
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DRBurnProgressPanel.h",
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DREraseProgressPanel.h",
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DiscRecordingUIResources.h"
       ],
       "mode": "native-import",
       "module": "discrecordingui",
@@ -617,6 +912,21 @@
       "status": "generated-compiled-linked"
     },
     {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/ExtensionKit.framework/Versions/A/Headers/ExtensionKit.h",
+        "System/Library/Frameworks/ExtensionKit.framework/Versions/A/Headers/EXHostViewController.h",
+        "System/Library/Frameworks/ExtensionKit.framework/Versions/A/Headers/EXAppExtensionBrowserViewController.h"
+      ],
+      "mode": "native-import",
+      "module": "extensionkit",
+      "native_imports": [
+        "OBJC_CLASS_$_EXHostViewController"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
       "defined_symbols": [
         "kfun:dev.pyrlyn.macos.fat#layoutMatches(){}kotlin.Boolean"
       ],
@@ -671,6 +981,114 @@
       "module": "gssapi",
       "native_imports": [
         "gss_mech_krb5"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HealthKit.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKActivitySummary.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKDefines.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCategoryValues.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCharacteristicValues.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKActivitySummaryQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKElectrocardiogram.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKSample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKObject.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKFHIRResource.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKMedicationDoseEvent.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKStateOfMind.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkout.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutActivityType.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAnchoredObjectQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKQueryAnchor.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKQueryDescriptor.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKObjectType.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKQuantityAggregationStyle.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKTypeIdentifiers.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAppleSleepingBreathingDisturbancesClassification.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAppleWalkingSteadinessClassification.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAttachment.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAttachmentStore.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAudiogramSample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKQuantity.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAudiogramSensitivityPoint.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAudiogramSensitivityPointClampingRange.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKAudiogramSensitivityTest.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCategorySample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCDADocumentSample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKDocumentSample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCharacteristicObjects.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKClinicalCoding.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKClinicalRecord.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKClinicalType.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKContactsLensSpecification.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKLensSpecification.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKContactsPrescription.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKVisionPrescription.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCorrelation.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCorrelationQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCumulativeQuantitySample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKQuantitySample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKCumulativeQuantitySeriesSample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKDeletedObject.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKDevice.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKDiscreteQuantitySample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKDocumentQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKElectrocardiogramQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKFHIRRelease.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKFHIRVersion.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKGAD7Assessment.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKScoredAssessment.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKGlassesLensSpecification.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKGlassesPrescription.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKHealthConceptIdentifier.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKHealthStore.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKHeartbeatSeriesBuilder.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKSeriesBuilder.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKHeartbeatSeriesQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKHeartbeatSeriesSample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKSeriesSample.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKLiveWorkoutBuilder.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKLiveWorkoutDataSource.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutBuilder.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKLiveWorkoutZoneUpdate.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKMedicationConcept.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKMetadata.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKMetadataEnums.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKObserverQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKPHQ9Assessment.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKQuantitySeriesSampleBuilder.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKQuantitySeriesSampleQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKSampleQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKSource.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKSourceQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKSourceRevision.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKStatistics.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKStatisticsCollectionQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKStatisticsQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKUnit.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKUserAnnotatedMedication.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKUserAnnotatedMedicationQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKVerifiableClinicalRecord.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKVerifiableClinicalRecordQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKVerifiableClinicalRecordSubject.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKVisionPrism.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutActivity.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutConfiguration.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutEffortRelationshipQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutRoute.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutRouteBuilder.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutRouteQuery.h",
+        "System/Library/Frameworks/HealthKit.framework/Versions/A/Headers/HKWorkoutSession.h"
+      ],
+      "mode": "native-import",
+      "module": "healthkit",
+      "native_imports": [
+        "OBJC_CLASS_$_HKUnit"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -823,6 +1241,72 @@
       "status": "generated-compiled-linked"
     },
     {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/InputMethodKit.framework/Versions/A/Headers/InputMethodKit.h",
+        "System/Library/Frameworks/InputMethodKit.framework/Versions/A/Headers/IMKServer.h",
+        "System/Library/Frameworks/InputMethodKit.framework/Versions/A/Headers/IMKInputController.h",
+        "System/Library/Frameworks/InputMethodKit.framework/Versions/A/Headers/IMKCandidates.h"
+      ],
+      "mode": "native-import",
+      "module": "inputmethodkit",
+      "native_imports": [
+        "OBJC_CLASS_$_IMKServer"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/InstallerPlugins.framework/Versions/A/Headers/InstallerPlugins.h",
+        "System/Library/Frameworks/InstallerPlugins.framework/Versions/A/Headers/InstallerSection.h",
+        "System/Library/Frameworks/InstallerPlugins.framework/Versions/A/Headers/InstallerPane.h",
+        "System/Library/Frameworks/InstallerPlugins.framework/Versions/A/Headers/InstallerState.h"
+      ],
+      "mode": "native-import",
+      "module": "installerplugins",
+      "native_imports": [
+        "OBJC_CLASS_$_InstallerSection"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/InstantMessage.framework/Versions/A/Headers/IMAVControl.h",
+        "System/Library/Frameworks/InstantMessage.framework/Versions/A/Headers/IMAVManager.h",
+        "System/Library/Frameworks/InstantMessage.framework/Versions/A/Headers/IMService.h"
+      ],
+      "mode": "native-import",
+      "module": "instantmessage",
+      "native_imports": [
+        "OBJC_CLASS_$_IMService"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/IOBluetoothUI.framework/Versions/A/Headers/IOBluetoothUI.h",
+        "System/Library/Frameworks/IOBluetoothUI.framework/Versions/A/Headers/IOBluetoothUIUserLib.h",
+        "System/Library/Frameworks/IOBluetoothUI.framework/Versions/A/Headers/objc/IOBluetoothDeviceSelectorController.h",
+        "System/Library/Frameworks/IOBluetoothUI.framework/Versions/A/Headers/objc/IOBluetoothPairingController.h",
+        "System/Library/Frameworks/IOBluetoothUI.framework/Versions/A/Headers/objc/IOBluetoothServiceBrowserController.h",
+        "System/Library/Frameworks/IOBluetoothUI.framework/Versions/A/Headers/objc/IOBluetoothObjectPushUIController.h",
+        "System/Library/Frameworks/IOBluetoothUI.framework/Versions/A/Headers/objc/IOBluetoothPasskeyDisplay.h"
+      ],
+      "mode": "native-import",
+      "module": "iobluetoothui",
+      "native_imports": [
+        "OBJC_CLASS_$_IOBluetoothDeviceSelectorController"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
       "defined_symbols": [
         "kfun:dev.pyrlyn.macos.iokitextra#smartLogLayoutMatches(){}kotlin.Boolean"
       ],
@@ -939,7 +1423,8 @@
       "mode": "native-import",
       "module": "macho",
       "native_imports": [
-        "macho_cpu_type_for_arch_name"
+        "macho_cpu_type_for_arch_name",
+        "macho_for_each_slice"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -969,6 +1454,28 @@
         "item_name",
         "item_description",
         "free_item"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MetalFX.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTLFXDefines.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTLFXTemporalScaler.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTLFXTemporalDenoisedScaler.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTLFXSpatialScaler.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTLFXFrameInterpolator.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTL4FXSpatialScaler.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTL4FXTemporalScaler.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTL4FXTemporalDenoisedScaler.h",
+        "System/Library/Frameworks/MetalFX.framework/Versions/A/Headers/MTL4FXFrameInterpolator.h"
+      ],
+      "mode": "native-import",
+      "module": "metalfx",
+      "native_imports": [
+        "OBJC_CLASS_$_MTLFXSpatialScalerDescriptor"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -1246,6 +1753,24 @@
     {
       "defined_symbols": [],
       "included_headers": [
+        "System/Library/Frameworks/OSAKit.framework/Versions/A/Headers/OSAKit.h",
+        "System/Library/Frameworks/OSAKit.framework/Versions/A/Headers/OSALanguage.h",
+        "System/Library/Frameworks/OSAKit.framework/Versions/A/Headers/OSALanguageInstance.h",
+        "System/Library/Frameworks/OSAKit.framework/Versions/A/Headers/OSAScript.h",
+        "System/Library/Frameworks/OSAKit.framework/Versions/A/Headers/OSAScriptView.h",
+        "System/Library/Frameworks/OSAKit.framework/Versions/A/Headers/OSAScriptController.h"
+      ],
+      "mode": "native-import",
+      "module": "osakit",
+      "native_imports": [
+        "OBJC_CLASS_$_OSALanguage"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
         "usr/include/security/pam_types.h",
         "usr/include/security/pam_constants.h",
         "usr/include/security/openpam_version.h",
@@ -1411,6 +1936,60 @@
       "status": "generated-compiled-linked"
     },
     {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SharedWithYou.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWErrors.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWCollaborationHighlight.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWHighlight.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWHighlightCenter.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWHighlightEvent.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWHighlightChangeEvent.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWHighlightMembershipEvent.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWHighlightMentionEvent.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWHighlightPersistenceEvent.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWAttributionView.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWCollaborationView.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/NSItemProvider+SWCollaborationMetadata.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/SWRemoveParticipantAlert.h",
+        "System/Library/Frameworks/SharedWithYou.framework/Versions/A/Headers/NSPasteboardItem+SWCollaborationMetadata.h"
+      ],
+      "mode": "native-import",
+      "module": "sharedwithyou",
+      "native_imports": [
+        "OBJC_CLASS_$_SWHighlightCenter"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SharedWithYouCore.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWDefines.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWAction.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWCollaborationActionHandler.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWCollaborationCoordinator.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWCollaborationOption.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWCollaborationOptionsGroup.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWCollaborationOptionsPickerGroup.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWCollaborationShareOptions.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWCollaborationMetadata.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWPerson.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWPersonIdentity.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWPersonIdentityProof.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWStartCollaborationAction.h",
+        "System/Library/Frameworks/SharedWithYouCore.framework/Versions/A/Headers/SWUpdateCollaborationParticipantsAction.h"
+      ],
+      "mode": "native-import",
+      "module": "sharedwithyoucore",
+      "native_imports": [
+        "OBJC_CLASS_$_SWPersonIdentity"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
       "defined_symbols": [
         "knifunptr_dev_pyrlyn_macos_spatial_SPAngleMakeWithDegrees_0",
         "knifunptr_dev_pyrlyn_macos_spatial_SPAngleGetDegrees_0",
@@ -1512,6 +2091,46 @@
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/SyncServices.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncCommon.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncChange.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncClient.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncFilter.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncManager.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncRecordSnapshot.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncRecordReference.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncSession.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncSessionDriver.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncCoreData.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/SyncServicesErrors.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncConflictPropertyType.h",
+        "System/Library/Frameworks/SyncServices.framework/Versions/A/Headers/ISyncUIHelper.h"
+      ],
+      "mode": "native-import",
+      "module": "syncservices",
+      "native_imports": [
+        "OBJC_CLASS_$_ISyncManager"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.systemhealth#componentTypes(){}kotlin.collections.List<kotlin.ULong>"
+      ],
+      "included_headers": [
+        "usr/include/SystemHealthManager.h",
+        "usr/include/SystemHealthClient.h"
+      ],
+      "mode": "layout-only",
+      "module": "systemhealth",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
     },
     {
       "defined_symbols": [],

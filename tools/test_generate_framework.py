@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from generate_framework import CATALOG, header_filter, portable
+from generate_framework import CATALOG, header_filter, portable, with_options
 
 
 class PortableDefinitionTest(unittest.TestCase):
@@ -27,9 +27,19 @@ class PortableDefinitionTest(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             portable(f"linkerOpts = -L{self.sdk}/usr/lib\n", self.sdk)
 
+    def test_target_is_left_to_cinterop(self):
+        self.assertEqual(portable("compilerOpts = --target=arm64-apple-macos -DA=1\n", self.sdk), "compilerOpts = -DA=1\n")
+
     def test_header_filter_lists_reviewed_headers_and_inputs(self):
         raw = "headers = a.h sub.h\nheaderFilter = a.h\n"
         self.assertEqual(portable(raw, self.sdk, ["dir/sub.h", "a.h"]), "headers = a.h sub.h\nheaderFilter = a.h dir/sub.h sub.h\n")
+
+
+class WorkerDefinitionTest(unittest.TestCase):
+    def test_package_linker_options_and_exclusions_come_from_the_catalog(self):
+        raw = "language = Objective-C\npackage = kit\nlinkerOpts = -framework Kit\nexcludedFunctions = b\n"
+        self.assertEqual(with_options(raw, "dev.kit", ["-weak_framework", "Kit"], ["c", "a", "b"]),
+                         "language = Objective-C\npackage = dev.kit\nlinkerOpts = -weak_framework Kit\nexcludedFunctions = a b c\n")
 
 
 class CatalogTest(unittest.TestCase):

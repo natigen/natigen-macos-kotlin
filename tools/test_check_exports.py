@@ -14,6 +14,7 @@ exports:
                        arm64e-macos ]
     symbols:         [ _shared, '_with$SUFFIX',
                        _wrapped ]
+    objc-classes:    [ Shared ]
   - targets:         [ x86_64-macos ]
     symbols:         [ _intel_only ]
 ...
@@ -28,7 +29,7 @@ class LinkedSymbolsTest(unittest.TestCase):
             (sdk / "usr/lib/libouter.tbd").write_text(STUB.replace("{name}", "outer"))
             (sdk / "usr/lib/libinner.tbd").write_text(STUB.replace("{name}", "inner").replace("_shared", "_inner"))
             symbols = linked_symbols(sdk, [sdk / "usr/lib/libouter.tbd"])
-        self.assertEqual(symbols, {"_shared", "_inner", "_with$SUFFIX", "_wrapped"})
+        self.assertEqual(symbols, {"_shared", "_inner", "_with$SUFFIX", "_wrapped", "_OBJC_CLASS_$_Shared"})
 
 
 if __name__ == "__main__":

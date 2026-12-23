@@ -2,16 +2,14 @@
   "frameworks": [
     {
       "headers": {
-        "waiting": 28
+        "generated": 28
       },
-      "modules": [],
+      "modules": [
+        "arkit"
+      ],
       "name": "ARKit",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 28
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -219,29 +217,25 @@
     },
     {
       "headers": {
-        "waiting": 1
+        "generated": 1
       },
-      "modules": [],
+      "modules": [
+        "applescriptkit"
+      ],
       "name": "AppleScriptKit",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 1
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
-        "waiting": 1
+        "generated": 1
       },
-      "modules": [],
+      "modules": [
+        "applescriptobjc"
+      ],
       "name": "AppleScriptObjC",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 1
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -407,16 +401,14 @@
     },
     {
       "headers": {
-        "waiting": 15
+        "generated": 15
       },
-      "modules": [],
+      "modules": [
+        "audiovideobridging"
+      ],
       "name": "AudioVideoBridging",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 15
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -460,30 +452,26 @@
     },
     {
       "headers": {
-        "waiting": 11
+        "generated": 11
       },
-      "modules": [],
+      "modules": [
+        "automator"
+      ],
       "name": "Automator",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 11
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
-        "platform": 16,
-        "waiting": 1
+        "generated": 1,
+        "platform": 16
       },
-      "modules": [],
+      "modules": [
+        "backgroundassets"
+      ],
       "name": "BackgroundAssets",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 1
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -496,29 +484,25 @@
     },
     {
       "headers": {
-        "waiting": 5
+        "generated": 5
       },
-      "modules": [],
+      "modules": [
+        "browserenginecore"
+      ],
       "name": "BrowserEngineCore",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 5
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
-        "waiting": 34
+        "generated": 34
       },
-      "modules": [],
+      "modules": [
+        "browserenginekit"
+      ],
       "name": "BrowserEngineKit",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 34
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -540,30 +524,26 @@
     },
     {
       "headers": {
-        "waiting": 10
+        "generated": 10
       },
-      "modules": [],
+      "modules": [
+        "calendarstore"
+      ],
       "name": "CalendarStore",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 10
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
-        "platform": 24,
-        "waiting": 1
+        "generated": 1,
+        "platform": 24
       },
-      "modules": [],
+      "modules": [
+        "callkit"
+      ],
       "name": "CallKit",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 1
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {},
@@ -770,16 +750,14 @@
     },
     {
       "headers": {
-        "waiting": 16
+        "generated": 16
       },
-      "modules": [],
+      "modules": [
+        "compositorservices"
+      ],
       "name": "CompositorServices",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 16
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -821,20 +799,16 @@
     },
     {
       "headers": {
-        "generated": 1,
-        "platform": 7,
-        "waiting": 2
+        "generated": 3,
+        "platform": 7
       },
       "modules": [
-        "audiodriverplugin"
+        "audiodriverplugin",
+        "coreaudiotap"
       ],
       "name": "CoreAudio",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 2
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -979,19 +953,14 @@
     },
     {
       "headers": {
-        "generated": 8,
-        "waiting": 6
+        "generated": 14
       },
       "modules": [
         "coremediaio"
       ],
       "name": "CoreMediaIO",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 6
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -1292,35 +1261,25 @@
     },
     {
       "headers": {
-        "generated": 14,
-        "waiting": 15
+        "generated": 29
       },
       "modules": [
         "discrecording"
       ],
       "name": "DiscRecording",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 15
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
-        "generated": 2,
-        "waiting": 7
+        "generated": 9
       },
       "modules": [
         "discrecordingui"
       ],
       "name": "DiscRecordingUI",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 7
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -1410,16 +1369,14 @@
     },
     {
       "headers": {
-        "waiting": 3
+        "generated": 3
       },
-      "modules": [],
+      "modules": [
+        "extensionkit"
+      ],
       "name": "ExtensionKit",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 3
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -1631,16 +1588,14 @@
     },
     {
       "headers": {
-        "waiting": 96
+        "generated": 96
       },
-      "modules": [],
+      "modules": [
+        "healthkit"
+      ],
       "name": "HealthKit",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 96
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -1678,16 +1633,14 @@
     },
     {
       "headers": {
-        "waiting": 7
+        "generated": 7
       },
-      "modules": [],
+      "modules": [
+        "iobluetoothui"
+      ],
       "name": "IOBluetoothUI",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 7
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -1802,42 +1755,36 @@
     },
     {
       "headers": {
-        "waiting": 4
+        "generated": 4
       },
-      "modules": [],
+      "modules": [
+        "inputmethodkit"
+      ],
       "name": "InputMethodKit",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 4
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
-        "waiting": 4
+        "generated": 4
       },
-      "modules": [],
+      "modules": [
+        "installerplugins"
+      ],
       "name": "InstallerPlugins",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 4
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
-        "waiting": 3
+        "generated": 3
       },
-      "modules": [],
+      "modules": [
+        "instantmessage"
+      ],
       "name": "InstantMessage",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 3
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -2172,16 +2119,14 @@
     },
     {
       "headers": {
-        "waiting": 10
+        "generated": 10
       },
-      "modules": [],
+      "modules": [
+        "metalfx"
+      ],
       "name": "MetalFX",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 10
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -2436,16 +2381,14 @@
     },
     {
       "headers": {
-        "waiting": 6
+        "generated": 6
       },
-      "modules": [],
+      "modules": [
+        "osakit"
+      ],
       "name": "OSAKit",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 6
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -2972,30 +2915,30 @@
     },
     {
       "headers": {
-        "waiting": 17
+        "generated": 15,
+        "waiting": 2
       },
-      "modules": [],
+      "modules": [
+        "sharedwithyou"
+      ],
       "name": "SharedWithYou",
       "reasons": {
         "waiting": {
-          "New in SDK 27.3, while CI generates against 27.2": 2,
-          "Objective-C: waiting for the Natigen objc driver (T19)": 15
+          "New in SDK 27.3, while CI generates against 27.2": 2
         }
       },
       "status": "waiting"
     },
     {
       "headers": {
-        "waiting": 15
+        "generated": 15
       },
-      "modules": [],
+      "modules": [
+        "sharedwithyoucore"
+      ],
       "name": "SharedWithYouCore",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 15
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -3158,16 +3101,14 @@
     },
     {
       "headers": {
-        "waiting": 14
+        "generated": 14
       },
-      "modules": [],
+      "modules": [
+        "syncservices"
+      ],
       "name": "SyncServices",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 14
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {},
@@ -4233,29 +4174,25 @@
     },
     {
       "headers": {
-        "waiting": 1
+        "generated": 1
       },
-      "modules": [],
+      "modules": [
+        "systemhealth"
+      ],
       "name": "SystemHealthClient.h",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 1
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
-        "waiting": 1
+        "generated": 1
       },
-      "modules": [],
+      "modules": [
+        "systemhealth"
+      ],
       "name": "SystemHealthManager.h",
-      "reasons": {
-        "waiting": {
-          "Objective-C: waiting for the Natigen objc driver (T19)": 1
-        }
-      },
-      "status": "waiting"
+      "reasons": {},
+      "status": "generated"
     },
     {
       "headers": {
@@ -6672,32 +6609,32 @@
   "summary": {
     "frameworks": {
       "headers": {
-        "generated": 219,
+        "generated": 549,
         "not-bindable": 1209,
         "platform": 4710,
-        "waiting": 335
+        "waiting": 5
       },
       "rows": 383,
       "status": {
-        "generated": 26,
+        "generated": 51,
         "not-bindable": 140,
         "platform": 188,
-        "waiting": 29
+        "waiting": 4
       }
     },
     "standalone": {
       "headers": {
-        "generated": 651,
+        "generated": 653,
         "not-bindable": 290,
         "platform": 471,
-        "waiting": 3
+        "waiting": 1
       },
       "rows": 256,
       "status": {
-        "generated": 61,
+        "generated": 63,
         "not-bindable": 15,
         "platform": 177,
-        "waiting": 3
+        "waiting": 1
       }
     }
   }

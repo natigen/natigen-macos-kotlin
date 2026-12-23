@@ -58,11 +58,12 @@
   },
   "discrecording": {
     "framework": "DiscRecording",
-    "header": "DRCoreBurn.h",
+    "header": "DiscRecording.h",
     "link_symbols": [
       "DRBurnGetTypeID"
     ],
     "headers": [
+      "DiscRecording.h",
       "DRCoreBurn.h",
       "DRContentFile.h",
       "DRContentFolder.h",
@@ -76,8 +77,23 @@
       "DRCoreNotifications.h",
       "DRCoreObject.h",
       "DRCoreStatus.h",
-      "DRCoreTrack.h"
-    ]
+      "DRCoreTrack.h",
+      "DRBurn.h",
+      "DRBurn_ContentSupport.h",
+      "DRCDText.h",
+      "DRDevice.h",
+      "DRErase.h",
+      "DRFSObject.h",
+      "DRFile.h",
+      "DRFolder.h",
+      "DRMSF.h",
+      "DRMSFFormatter.h",
+      "DRNotificationCenter.h",
+      "DRStatus.h",
+      "DRTrack.h",
+      "DRTrack_ContentSupport.h"
+    ],
+    "language": "objc"
   },
   "ldap": {
     "framework": "LDAP",
@@ -218,12 +234,13 @@
   },
   "coremediaio": {
     "framework": "CoreMediaIO",
-    "header": "CMIOSampleBuffer.h",
+    "header": "CoreMediaIO.h",
     "link_symbols": [
       "CMIOSampleBufferCreateNoDataMarker",
       "CMIOSampleBufferGetSequenceNumber"
     ],
     "headers": [
+      "CoreMediaIO.h",
       "CMIOSampleBuffer.h",
       "CMIOHardware.h",
       "CMIOHardwareControl.h",
@@ -231,8 +248,14 @@
       "CMIOHardwareObject.h",
       "CMIOHardwarePlugIn.h",
       "CMIOHardwareStream.h",
-      "CMIOHardwareSystem.h"
-    ]
+      "CMIOHardwareSystem.h",
+      "CMIOExtension.h",
+      "CMIOExtensionDevice.h",
+      "CMIOExtensionProperties.h",
+      "CMIOExtensionProvider.h",
+      "CMIOExtensionStream.h"
+    ],
+    "language": "objc"
   },
   "vda": {
     "framework": "VideoDecodeAcceleration",
@@ -254,7 +277,8 @@
       "NetFS.h",
       "NetFSPlugin.h",
       "NetFSUtil.h"
-    ]
+    ],
+    "language": "objc"
   },
   "sqlite": {
     "framework": "SQLite",
@@ -786,7 +810,8 @@
     "header_root": "sdk_include",
     "linker_opts": [],
     "link_symbols": [
-      "macho_cpu_type_for_arch_name"
+      "macho_cpu_type_for_arch_name",
+      "macho_for_each_slice"
     ],
     "headers": [
       "mach-o/utils.h",
@@ -808,7 +833,8 @@
     ],
     "depends": [
       "fat"
-    ]
+    ],
+    "language": "objc"
   },
   "spatial": {
     "framework": "Spatial",
@@ -1017,7 +1043,8 @@
     "link_symbols": [
       "axr_get_version",
       "axr_type_get_size"
-    ]
+    ],
+    "language": "objc"
   },
   "ldaputf8": {
     "framework": "LDAP UTF-8 utilities",
@@ -1183,7 +1210,8 @@
     ],
     "link_symbols": [
       "es_retain_message"
-    ]
+    ],
+    "language": "objc"
   },
   "cupsextra": {
     "framework": "CUPS",
@@ -1201,7 +1229,8 @@
     ],
     "link_symbols": [
       "cupsUTF8ToUTF32"
-    ]
+    ],
+    "language": "objc"
   },
   "pam": {
     "framework": "OpenPAM",
@@ -1263,7 +1292,8 @@
     ],
     "link_symbols": [
       "od_cstr_from_cfstring"
-    ]
+    ],
+    "language": "objc"
   },
   "pcapextra": {
     "framework": "libpcap link types",
@@ -1573,10 +1603,17 @@
   },
   "discrecordingui": {
     "framework": "DiscRecordingUI",
-    "header": "DRBurnSession.h",
+    "header": "DiscRecordingUI.h",
     "headers": [
+      "DiscRecordingUI.h",
       "DRBurnSession.h",
-      "DREraseSession.h"
+      "DREraseSession.h",
+      "DRBurnProgressPanel.h",
+      "DRBurnSetupPanel.h",
+      "DREraseProgressPanel.h",
+      "DREraseSetupPanel.h",
+      "DRSetupPanel.h",
+      "DiscRecordingUIResources.h"
     ],
     "depends": [
       "discrecording",
@@ -1588,7 +1625,8 @@
     ],
     "link_symbols": [
       "DREraseSessionGetTypeID"
-    ]
+    ],
+    "language": "objc"
   },
   "iokitextra": {
     "framework": "IOKit",
@@ -1783,6 +1821,652 @@
     "linker_opts": [],
     "link_symbols": [
       "mach_timebase_info"
+    ],
+    "language": "objc"
+  },
+  "osakit": {
+    "framework": "OSAKit",
+    "language": "objc",
+    "header": "OSAKit.h",
+    "headers": [
+      "OSAKit.h",
+      "OSALanguage.h",
+      "OSALanguageInstance.h",
+      "OSAScript.h",
+      "OSAScriptController.h",
+      "OSAScriptView.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "OSAKit"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_OSALanguage"
+    ]
+  },
+  "automator": {
+    "framework": "Automator",
+    "language": "objc",
+    "header": "Automator.h",
+    "headers": [
+      "Automator.h",
+      "AMAction.h",
+      "AMAppleScriptAction.h",
+      "AMAttributesForAnalyzer.h",
+      "AMBundleAction.h",
+      "AMShellScriptAction.h",
+      "AMWorkflow.h",
+      "AMWorkflowController.h",
+      "AMWorkflowView.h",
+      "AMWorkspace.h",
+      "AutomatorErrors.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "Automator"
+    ],
+    "depends": [
+      "osakit"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_AMWorkflow"
+    ]
+  },
+  "applescriptkit": {
+    "framework": "AppleScriptKit",
+    "language": "objc",
+    "header": "ASKPluginObject.h",
+    "linker_opts": [
+      "-weak_framework",
+      "AppleScriptKit"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_ASKPluginObject"
+    ]
+  },
+  "applescriptobjc": {
+    "framework": "AppleScriptObjC",
+    "language": "objc",
+    "header": "AppleScriptObjC.h",
+    "linker_opts": [
+      "-weak_framework",
+      "AppleScriptObjC"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.applescriptobjc#scriptLoader(platform.Foundation.NSBundle;kotlin.Boolean){}kotlin.Boolean"
+    ]
+  },
+  "audiovideobridging": {
+    "framework": "AudioVideoBridging",
+    "language": "objc",
+    "header": "AudioVideoBridging.h",
+    "headers": [
+      "AudioVideoBridging.h",
+      "AVB17221ACMPInterface.h",
+      "AVB17221ACMPMessage.h",
+      "AVB17221AECPInterface.h",
+      "AVB17221AECPMessage.h",
+      "AVB17221Entity.h",
+      "AVB17221EntityDiscovery.h",
+      "AVB17221EntityDiscoveryDelegate.h",
+      "AVB1722ControlInterface.h",
+      "AVBCentralManager.h",
+      "AVBConstants.h",
+      "AVBEthernetInterface.h",
+      "AVBIPAddress.h",
+      "AVBInterface.h",
+      "AVBMACAddress.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "AudioVideoBridging"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_AVBMACAddress"
+    ]
+  },
+  "backgroundassets": {
+    "framework": "BackgroundAssets",
+    "language": "objc",
+    "header": "BASizeCalculationMethod.h",
+    "linker_opts": [
+      "-weak_framework",
+      "BackgroundAssets"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.backgroundassets#sizeCalculationMethodsDiffer(){}kotlin.Boolean"
+    ]
+  },
+  "browserenginecore": {
+    "framework": "BrowserEngineCore",
+    "language": "objc",
+    "header": "BrowserEngineCore.h",
+    "headers": [
+      "BrowserEngineCore.h",
+      "BEAudioSession.h",
+      "BEMacros.h",
+      "BEMemory.h",
+      "BEkevent.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "BrowserEngineCore"
+    ],
+    "link_symbols": [
+      "be_memory_inline_jit_restrict_with_witness_supported"
+    ],
+    "arm64_only": true
+  },
+  "browserenginekit": {
+    "framework": "BrowserEngineKit",
+    "language": "objc",
+    "header": "BrowserEngineKit.h",
+    "headers": [
+      "BrowserEngineKit.h",
+      "BEAccessibility.h",
+      "BEAccessibilityConstants.h",
+      "BEAccessibilityRemoteElement.h",
+      "BEAccessibilityTextMarker.h",
+      "BEAutoFillTextSuggestion.h",
+      "BECapability.h",
+      "BEContextMenuConfiguration.h",
+      "BEDownloads.h",
+      "BEDragInteraction.h",
+      "BEExtensionProcess.h",
+      "BEKeyEntry.h",
+      "BEKeyEntryContext.h",
+      "BELayerHierarchy.h",
+      "BELayerHierarchyHandle.h",
+      "BELayerHierarchyHostingTransactionCoordinator.h",
+      "BELayerHierarchyHostingView.h",
+      "BEMacros.h",
+      "BEMemory.h",
+      "BENetworkingProcess.h",
+      "BERenderingProcess.h",
+      "BEScrollView.h",
+      "BETextAlternatives.h",
+      "BETextDocumentContext.h",
+      "BETextDocumentRequest.h",
+      "BETextInput.h",
+      "BETextInputDelegate.h",
+      "BETextInteraction.h",
+      "BETextInteractionDelegate.h",
+      "BETextSelectionTypes.h",
+      "BETextSuggestion.h",
+      "BEWebAppManifest.h",
+      "BEWebContentFilter.h",
+      "BEWebContentProcess.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "BrowserEngineKit"
+    ],
+    "depends": [
+      "browserenginecore"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_BEWebContentProcess"
+    ]
+  },
+  "calendarstore": {
+    "framework": "CalendarStore",
+    "language": "objc",
+    "header": "CalendarStore.h",
+    "headers": [
+      "CalendarStore.h",
+      "CalAlarm.h",
+      "CalAttendee.h",
+      "CalCalendar.h",
+      "CalCalendarItem.h",
+      "CalCalendarStore.h",
+      "CalEvent.h",
+      "CalRecurrenceRule.h",
+      "CalTask.h",
+      "CalendarStoreErrors.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "CalendarStore"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_CalAlarm"
+    ]
+  },
+  "callkit": {
+    "framework": "CallKit",
+    "language": "objc",
+    "header": "CXSetTranslatingCallAction.h",
+    "linker_opts": [
+      "-weak_framework",
+      "CallKit"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.callkit#translationEnginesDiffer(){}kotlin.Boolean"
+    ]
+  },
+  "compositorservices": {
+    "framework": "CompositorServices",
+    "language": "objc",
+    "header": "CompositorServices.h",
+    "headers": [
+      "CompositorServices.h",
+      "cp_base.h",
+      "cp_conditionals.h",
+      "cp_error.h",
+      "cp_types.h",
+      "drawable.h",
+      "drawable_render_context.h",
+      "frame.h",
+      "frame_timing.h",
+      "layer_renderer.h",
+      "layer_renderer_capabilities.h",
+      "layer_renderer_configuration.h",
+      "layer_renderer_layout.h",
+      "layer_renderer_properties.h",
+      "tracking_area.h",
+      "view.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "CompositorServices"
+    ],
+    "link_symbols": [
+      "cp_time_to_cf_time_interval"
+    ]
+  },
+  "arkit": {
+    "framework": "ARKit",
+    "language": "objc",
+    "header": "ARKit.h",
+    "headers": [
+      "ARKit.h",
+      "ARKitCore.h",
+      "accessory_tracking.h",
+      "anchor.h",
+      "authorization.h",
+      "barcode_detection.h",
+      "camera_frame_provider.h",
+      "camera_region.h",
+      "data.h",
+      "data_provider.h",
+      "environment_light_estimation.h",
+      "error.h",
+      "hand_skeleton.h",
+      "hand_tracking.h",
+      "identifiers.h",
+      "image_tracking.h",
+      "object.h",
+      "object_tracking.h",
+      "plane_detection.h",
+      "room_tracking.h",
+      "scene_reconstruction.h",
+      "session.h",
+      "shared_coordinate_space.h",
+      "skeleton_joint.h",
+      "stereo_properties.h",
+      "strings_collection.h",
+      "transform_correction.h",
+      "world_tracking.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "ARKit"
+    ],
+    "compiler_opts": [
+      "-DUSE_ARKIT_PUBLIC_HEADERS=1"
+    ],
+    "link_symbols": [
+      "ar_data_providers_create"
+    ]
+  },
+  "coreaudiotap": {
+    "framework": "CoreAudio",
+    "language": "objc",
+    "header": "AudioHardwareTapping.h",
+    "headers": [
+      "AudioHardwareTapping.h",
+      "CATapDescription.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "CoreAudio"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_CATapDescription"
+    ]
+  },
+  "extensionkit": {
+    "framework": "ExtensionKit",
+    "language": "objc",
+    "header": "ExtensionKit.h",
+    "headers": [
+      "ExtensionKit.h",
+      "EXAppExtensionBrowserViewController.h",
+      "EXHostViewController.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "ExtensionKit"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_EXHostViewController"
+    ]
+  },
+  "healthkit": {
+    "framework": "HealthKit",
+    "language": "objc",
+    "header": "HealthKit.h",
+    "headers": [
+      "HealthKit.h",
+      "HKActivitySummary.h",
+      "HKActivitySummaryQuery.h",
+      "HKAnchoredObjectQuery.h",
+      "HKAppleSleepingBreathingDisturbancesClassification.h",
+      "HKAppleWalkingSteadinessClassification.h",
+      "HKAttachment.h",
+      "HKAttachmentStore.h",
+      "HKAudiogramSample.h",
+      "HKAudiogramSensitivityPoint.h",
+      "HKAudiogramSensitivityPointClampingRange.h",
+      "HKAudiogramSensitivityTest.h",
+      "HKCDADocumentSample.h",
+      "HKCategorySample.h",
+      "HKCategoryValues.h",
+      "HKCharacteristicObjects.h",
+      "HKCharacteristicValues.h",
+      "HKClinicalCoding.h",
+      "HKClinicalRecord.h",
+      "HKClinicalType.h",
+      "HKContactsLensSpecification.h",
+      "HKContactsPrescription.h",
+      "HKCorrelation.h",
+      "HKCorrelationQuery.h",
+      "HKCumulativeQuantitySample.h",
+      "HKCumulativeQuantitySeriesSample.h",
+      "HKDefines.h",
+      "HKDeletedObject.h",
+      "HKDevice.h",
+      "HKDiscreteQuantitySample.h",
+      "HKDocumentQuery.h",
+      "HKDocumentSample.h",
+      "HKElectrocardiogram.h",
+      "HKElectrocardiogramQuery.h",
+      "HKFHIRRelease.h",
+      "HKFHIRResource.h",
+      "HKFHIRVersion.h",
+      "HKGAD7Assessment.h",
+      "HKGlassesLensSpecification.h",
+      "HKGlassesPrescription.h",
+      "HKHealthConceptIdentifier.h",
+      "HKHealthStore.h",
+      "HKHeartbeatSeriesBuilder.h",
+      "HKHeartbeatSeriesQuery.h",
+      "HKHeartbeatSeriesSample.h",
+      "HKLensSpecification.h",
+      "HKLiveWorkoutBuilder.h",
+      "HKLiveWorkoutDataSource.h",
+      "HKLiveWorkoutZoneUpdate.h",
+      "HKMedicationConcept.h",
+      "HKMedicationDoseEvent.h",
+      "HKMetadata.h",
+      "HKMetadataEnums.h",
+      "HKObject.h",
+      "HKObjectType.h",
+      "HKObserverQuery.h",
+      "HKPHQ9Assessment.h",
+      "HKQuantity.h",
+      "HKQuantityAggregationStyle.h",
+      "HKQuantitySample.h",
+      "HKQuantitySeriesSampleBuilder.h",
+      "HKQuantitySeriesSampleQuery.h",
+      "HKQuery.h",
+      "HKQueryAnchor.h",
+      "HKQueryDescriptor.h",
+      "HKSample.h",
+      "HKSampleQuery.h",
+      "HKScoredAssessment.h",
+      "HKSeriesBuilder.h",
+      "HKSeriesSample.h",
+      "HKSource.h",
+      "HKSourceQuery.h",
+      "HKSourceRevision.h",
+      "HKStateOfMind.h",
+      "HKStatistics.h",
+      "HKStatisticsCollectionQuery.h",
+      "HKStatisticsQuery.h",
+      "HKTypeIdentifiers.h",
+      "HKUnit.h",
+      "HKUserAnnotatedMedication.h",
+      "HKUserAnnotatedMedicationQuery.h",
+      "HKVerifiableClinicalRecord.h",
+      "HKVerifiableClinicalRecordQuery.h",
+      "HKVerifiableClinicalRecordSubject.h",
+      "HKVisionPrescription.h",
+      "HKVisionPrism.h",
+      "HKWorkout.h",
+      "HKWorkoutActivity.h",
+      "HKWorkoutActivityType.h",
+      "HKWorkoutBuilder.h",
+      "HKWorkoutConfiguration.h",
+      "HKWorkoutEffortRelationshipQuery.h",
+      "HKWorkoutRoute.h",
+      "HKWorkoutRouteBuilder.h",
+      "HKWorkoutRouteQuery.h",
+      "HKWorkoutSession.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "HealthKit"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_HKUnit"
+    ]
+  },
+  "inputmethodkit": {
+    "framework": "InputMethodKit",
+    "language": "objc",
+    "header": "InputMethodKit.h",
+    "headers": [
+      "InputMethodKit.h",
+      "IMKCandidates.h",
+      "IMKInputController.h",
+      "IMKServer.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "InputMethodKit"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_IMKServer"
+    ]
+  },
+  "installerplugins": {
+    "framework": "InstallerPlugins",
+    "language": "objc",
+    "header": "InstallerPlugins.h",
+    "headers": [
+      "InstallerPlugins.h",
+      "InstallerPane.h",
+      "InstallerSection.h",
+      "InstallerState.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "InstallerPlugins"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_InstallerSection"
+    ]
+  },
+  "instantmessage": {
+    "framework": "InstantMessage",
+    "language": "objc",
+    "header": "IMAVControl.h",
+    "headers": [
+      "IMAVControl.h",
+      "IMAVManager.h",
+      "IMService.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "InstantMessage"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_IMService"
+    ]
+  },
+  "iobluetoothui": {
+    "framework": "IOBluetoothUI",
+    "language": "objc",
+    "header": "IOBluetoothUI.h",
+    "headers": [
+      "IOBluetoothUI.h",
+      "IOBluetoothUIUserLib.h",
+      "objc/IOBluetoothDeviceSelectorController.h",
+      "objc/IOBluetoothObjectPushUIController.h",
+      "objc/IOBluetoothPairingController.h",
+      "objc/IOBluetoothPasskeyDisplay.h",
+      "objc/IOBluetoothServiceBrowserController.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "IOBluetoothUI"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_IOBluetoothDeviceSelectorController"
+    ]
+  },
+  "metalfx": {
+    "framework": "MetalFX",
+    "language": "objc",
+    "header": "MetalFX.h",
+    "headers": [
+      "MetalFX.h",
+      "MTL4FXFrameInterpolator.h",
+      "MTL4FXSpatialScaler.h",
+      "MTL4FXTemporalDenoisedScaler.h",
+      "MTL4FXTemporalScaler.h",
+      "MTLFXDefines.h",
+      "MTLFXFrameInterpolator.h",
+      "MTLFXSpatialScaler.h",
+      "MTLFXTemporalDenoisedScaler.h",
+      "MTLFXTemporalScaler.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "MetalFX"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_MTLFXSpatialScalerDescriptor"
+    ]
+  },
+  "sharedwithyoucore": {
+    "framework": "SharedWithYouCore",
+    "language": "objc",
+    "header": "SharedWithYouCore.h",
+    "headers": [
+      "SharedWithYouCore.h",
+      "SWAction.h",
+      "SWCollaborationActionHandler.h",
+      "SWCollaborationCoordinator.h",
+      "SWCollaborationMetadata.h",
+      "SWCollaborationOption.h",
+      "SWCollaborationOptionsGroup.h",
+      "SWCollaborationOptionsPickerGroup.h",
+      "SWCollaborationShareOptions.h",
+      "SWDefines.h",
+      "SWPerson.h",
+      "SWPersonIdentity.h",
+      "SWPersonIdentityProof.h",
+      "SWStartCollaborationAction.h",
+      "SWUpdateCollaborationParticipantsAction.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "SharedWithYouCore"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_SWPersonIdentity"
+    ]
+  },
+  "sharedwithyou": {
+    "framework": "SharedWithYou",
+    "language": "objc",
+    "header": "SharedWithYou.h",
+    "headers": [
+      "SharedWithYou.h",
+      "NSItemProvider+SWCollaborationMetadata.h",
+      "NSPasteboardItem+SWCollaborationMetadata.h",
+      "SWAttributionView.h",
+      "SWCollaborationHighlight.h",
+      "SWCollaborationView.h",
+      "SWErrors.h",
+      "SWHighlight.h",
+      "SWHighlightCenter.h",
+      "SWHighlightChangeEvent.h",
+      "SWHighlightEvent.h",
+      "SWHighlightMembershipEvent.h",
+      "SWHighlightMentionEvent.h",
+      "SWHighlightPersistenceEvent.h",
+      "SWRemoveParticipantAlert.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "SharedWithYou"
+    ],
+    "depends": [
+      "sharedwithyoucore"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_SWHighlightCenter"
+    ]
+  },
+  "syncservices": {
+    "framework": "SyncServices",
+    "language": "objc",
+    "header": "SyncServices.h",
+    "headers": [
+      "SyncServices.h",
+      "ISyncChange.h",
+      "ISyncClient.h",
+      "ISyncCommon.h",
+      "ISyncConflictPropertyType.h",
+      "ISyncCoreData.h",
+      "ISyncFilter.h",
+      "ISyncManager.h",
+      "ISyncRecordReference.h",
+      "ISyncRecordSnapshot.h",
+      "ISyncSession.h",
+      "ISyncSessionDriver.h",
+      "ISyncUIHelper.h",
+      "SyncServicesErrors.h"
+    ],
+    "linker_opts": [
+      "-weak_framework",
+      "SyncServices"
+    ],
+    "link_symbols": [
+      "OBJC_CLASS_$_ISyncManager"
+    ]
+  },
+  "systemhealth": {
+    "framework": "System Health",
+    "language": "objc",
+    "header": "SystemHealthManager.h",
+    "headers": [
+      "SystemHealthManager.h",
+      "SystemHealthClient.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lSystemHealth"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.systemhealth#componentTypes(){}kotlin.collections.List<kotlin.ULong>"
     ]
   }
 }

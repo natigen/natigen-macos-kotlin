@@ -7,19 +7,19 @@
   "generated_header_evidence": {
     "included_identities_not_matching_candidate_rows": 0,
     "included_paths_outside_identity_mapping": 0,
-    "matched_framework_header_candidates": 219,
-    "matched_framework_owners": 29,
-    "matched_standalone_header_candidates": 651,
-    "unique_included_header_paths": 870
+    "matched_framework_header_candidates": 549,
+    "matched_framework_owners": 51,
+    "matched_standalone_header_candidates": 653,
+    "unique_included_header_paths": 1202
   },
   "measured_scope_results": {
-    "declaration_only": 17,
-    "generated": 100,
-    "generated_runtime_pass": 82,
-    "representative_runtime_pass": 89,
+    "declaration_only": 26,
+    "generated": 124,
+    "generated_runtime_pass": 97,
+    "representative_runtime_pass": 104,
     "reused_platform": 7,
     "reused_runtime_pass": 7,
-    "reviewed_scopes": 107,
+    "reviewed_scopes": 131,
     "runtime_blocked": 1
   },
   "schema": 1,

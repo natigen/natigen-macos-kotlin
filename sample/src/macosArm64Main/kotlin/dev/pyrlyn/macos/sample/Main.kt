@@ -1,5 +1,29 @@
 package dev.pyrlyn.macos.sample
 
+import dev.pyrlyn.macos.osakit.appleScriptIsAvailable
+import dev.pyrlyn.macos.automator.emptyWorkflowHasNoActions
+import dev.pyrlyn.macos.applescriptkit.pluginObjectClassName
+import dev.pyrlyn.macos.applescriptobjc.scriptLoader
+import dev.pyrlyn.macos.audiovideobridging.multicastAddressIsRecognized
+import dev.pyrlyn.macos.backgroundassets.sizeCalculationMethodsDiffer
+import dev.pyrlyn.macos.browserenginecore.jitWitnessSupport
+import dev.pyrlyn.macos.browserenginekit.webContentProcessClassName
+import dev.pyrlyn.macos.calendarstore.alarmKeepsItsTrigger
+import dev.pyrlyn.macos.callkit.translationEnginesDiffer
+import dev.pyrlyn.macos.compositorservices.zeroTimeIsZeroSeconds
+import dev.pyrlyn.macos.arkit.emptyProviderCollection
+import dev.pyrlyn.macos.coreaudiotap.monoTapIsMono
+import dev.pyrlyn.macos.extensionkit.hostViewControllerClassName
+import dev.pyrlyn.macos.healthkit.unitRoundTrip
+import dev.pyrlyn.macos.inputmethodkit.inputServerClassName
+import dev.pyrlyn.macos.installerplugins.installerSectionClassName
+import dev.pyrlyn.macos.instantmessage.messageServiceClassName
+import dev.pyrlyn.macos.iobluetoothui.deviceSelectorClassName
+import dev.pyrlyn.macos.metalfx.descriptorKeepsItsWidth
+import dev.pyrlyn.macos.sharedwithyoucore.identityKeepsItsHash
+import dev.pyrlyn.macos.sharedwithyou.highlightCenterClassName
+import dev.pyrlyn.macos.syncservices.syncManagerClassName
+import dev.pyrlyn.macos.systemhealth.componentTypes
 import dev.pyrlyn.macos.tk.internUidDeclaration
 import dev.pyrlyn.macos.dvdplayback.hasMediaDeclaration
 import dev.pyrlyn.macos.icadevices.deviceListDeclaration
@@ -109,6 +133,7 @@ import dev.pyrlyn.macos.icu.icuVersion
 import dev.pyrlyn.macos.ffi.emptyVoidLayoutAccepted
 import dev.pyrlyn.macos.apr.versionPair
 import dev.pyrlyn.macos.apr.syntheticBase64RoundTrip
+import dev.pyrlyn.macos.macho.sliceCount
 import dev.pyrlyn.macos.macho.syntheticArchitectureLookup
 import dev.pyrlyn.macos.fat.layoutMatches
 import dev.pyrlyn.macos.spatial.angleRoundTrip
@@ -282,4 +307,31 @@ fun main() {
     check(perspectiveDeclaration().name == "gluPerspectiveCTX")
     check(eraseSessionDeclaration().name == "DREraseSessionGetTypeID")
     println("DECLARATION-ONLY: C modules whose calls need a window, device, permission or privileged client")
+    check(appleScriptIsAvailable()) { "appleScriptIsAvailable failed" }
+    check(emptyWorkflowHasNoActions()) { "emptyWorkflowHasNoActions failed" }
+    check(multicastAddressIsRecognized()) { "multicastAddressIsRecognized failed" }
+    check(sizeCalculationMethodsDiffer()) { "sizeCalculationMethodsDiffer failed" }
+    check(jitWitnessSupport() in 0..1) { "jitWitnessSupport failed" }
+    check(alarmKeepsItsTrigger()) { "alarmKeepsItsTrigger failed" }
+    check(translationEnginesDiffer()) { "translationEnginesDiffer failed" }
+    check(zeroTimeIsZeroSeconds()) { "zeroTimeIsZeroSeconds failed" }
+    check(emptyProviderCollection()) { "emptyProviderCollection failed" }
+    check(monoTapIsMono()) { "monoTapIsMono failed" }
+    check(unitRoundTrip()) { "unitRoundTrip failed" }
+    check(descriptorKeepsItsWidth()) { "descriptorKeepsItsWidth failed" }
+    check(identityKeepsItsHash()) { "identityKeepsItsHash failed" }
+    check(componentTypes() == listOf(0uL, 1uL, 12uL)) { "componentTypes failed" }
+    check(scriptLoader(platform.Foundation.NSBundle.mainBundle, load = false)) { "scriptLoader failed" }
+    check(sliceCount() > 0) { "sliceCount failed" }
+    println("PASS: local checks of Objective-C modules without devices, windows or network")
+    check(pluginObjectClassName() == "ASKPluginObject")
+    check(webContentProcessClassName() == "BEWebContentProcess")
+    check(hostViewControllerClassName() == "EXHostViewController")
+    check(inputServerClassName() == "IMKServer")
+    check(installerSectionClassName() == "InstallerSection")
+    check(messageServiceClassName() == "IMService")
+    check(deviceSelectorClassName() == "IOBluetoothDeviceSelectorController")
+    check(highlightCenterClassName() == "SWHighlightCenter")
+    check(syncManagerClassName() == "ISyncManager")
+    println("DECLARATION-ONLY: Objective-C modules whose classes need a window, device, permission or system service")
 }

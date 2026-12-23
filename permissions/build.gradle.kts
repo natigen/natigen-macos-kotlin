@@ -10,7 +10,7 @@ val generateDefinition = tasks.register<Exec>("generateDefinition") {
     outputs.file(definition)
     // The SDK is an input Gradle cannot see, so generate on every build.
     outputs.upToDateWhen { false }
-    commandLine("tools/generate_permissions.sh", natigen.get(), "arm64-apple-macos", definition.get().asFile.path)
+    commandLine("python3", "tools/generate_permissions.py", "--natigen", natigen.get(), "--target", "macos_arm64", "--output", definition.get().asFile.path)
 }
 
 kotlin {

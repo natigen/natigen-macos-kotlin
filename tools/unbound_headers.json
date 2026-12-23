@@ -140,39 +140,6 @@
     ]
   },
   {
-    "status": "waiting",
-    "reason": "Objective-C: waiting for the Natigen objc driver (T19)",
-    "paths": [
-      "frameworks/ARKit/*",
-      "frameworks/AppleScriptKit/*",
-      "frameworks/AppleScriptObjC/*",
-      "frameworks/AudioVideoBridging/*",
-      "frameworks/Automator/*",
-      "frameworks/BrowserEngineCore/*",
-      "frameworks/BrowserEngineKit/*",
-      "frameworks/CalendarStore/*",
-      "frameworks/CompositorServices/*",
-      "frameworks/CoreMediaIO/*",
-      "frameworks/DiscRecording/*",
-      "frameworks/DiscRecordingUI/*",
-      "frameworks/ExtensionKit/*",
-      "frameworks/HealthKit/*",
-      "frameworks/IOBluetoothUI/*",
-      "frameworks/InputMethodKit/*",
-      "frameworks/InstallerPlugins/*",
-      "frameworks/InstantMessage/*",
-      "frameworks/MetalFX/*",
-      "frameworks/OSAKit/*",
-      "frameworks/SharedWithYou/*",
-      "frameworks/SharedWithYouCore/*",
-      "frameworks/SyncServices/*",
-      "frameworks/BackgroundAssets/*",
-      "frameworks/CallKit/*",
-      "frameworks/CoreAudio/*",
-      "include/SystemHealth*"
-    ]
-  },
-  {
     "status": "not-bindable",
     "reason": "Swift overlay module without a C or Objective-C header",
     "paths": [
