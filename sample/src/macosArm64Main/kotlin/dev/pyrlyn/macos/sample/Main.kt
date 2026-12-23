@@ -1,5 +1,36 @@
 package dev.pyrlyn.macos.sample
 
+import dev.pyrlyn.macos.tk.internUidDeclaration
+import dev.pyrlyn.macos.dvdplayback.hasMediaDeclaration
+import dev.pyrlyn.macos.icadevices.deviceListDeclaration
+import dev.pyrlyn.macos.twain.entryPointDeclaration
+import dev.pyrlyn.macos.ruby.parseWithoutInterpreter
+import dev.pyrlyn.macos.endpointsecurity.retainMessageDeclaration
+import dev.pyrlyn.macos.cupsextra.utf8ToUtf32
+import dev.pyrlyn.macos.pam.pamSuccessMessage
+import dev.pyrlyn.macos.gssapi.kerberosMechanismMatches
+import dev.pyrlyn.macos.odmodule.syntheticStringRoundTrip
+import dev.pyrlyn.macos.pcapextra.linkHeaderLayoutMatches
+import dev.pyrlyn.macos.hvf.rendererStorageSize
+import dev.pyrlyn.macos.rdma.globalIdLayoutMatches
+import dev.pyrlyn.macos.sunrpc.rpcSuccessName
+import dev.pyrlyn.macos.rpcsvc.ypErrorName
+import dev.pyrlyn.macos.xcselect.hostSdkPathDeclaration
+import dev.pyrlyn.macos.managedconfigurationfiles.unknownServiceIsUnmanaged
+import dev.pyrlyn.macos.commonpanels.fontPanelDeclaration
+import dev.pyrlyn.macos.carbonhelp.helpSearchDeclaration
+import dev.pyrlyn.macos.openscripting.scriptStorageDeclaration
+import dev.pyrlyn.macos.securityhi.certificatePanelDeclaration
+import dev.pyrlyn.macos.speechrecognition.speechItemsDeclaration
+import dev.pyrlyn.macos.addressbookc.contactValuesDeclaration
+import dev.pyrlyn.macos.audiodriverplugin.audioDriverDeclaration
+import dev.pyrlyn.macos.audiounitcarbonview.mouseEventConstants
+import dev.pyrlyn.macos.firewire.nodeAddressLayoutMatches
+import dev.pyrlyn.macos.openglcontext.perspectiveDeclaration
+import dev.pyrlyn.macos.newlapack.dotProductMatches
+import dev.pyrlyn.macos.discrecordingui.eraseSessionDeclaration
+import dev.pyrlyn.macos.iokitextra.smartLogLayoutMatches
+import dev.pyrlyn.macos.darwin.timebaseIsValid
 import dev.pyrlyn.macos.apr.syntheticPatternMatches
 import dev.pyrlyn.macos.apr.syntheticHttpDateMatches
 import dev.pyrlyn.macos.icu.syntheticUppercaseMatches
@@ -218,4 +249,37 @@ fun main() {
     check(syntheticSchematronMatches()) { "syntheticSchematronMatches failed" }
     check(syntheticIteratorMatches()) { "syntheticIteratorMatches failed" }
     println("PASS: local APR queue/argv, XML regexp/automata/Schematron, XAR iterator metadata")
+    check(parseWithoutInterpreter()) { "parseWithoutInterpreter failed" }
+    check(utf8ToUtf32()) { "utf8ToUtf32 failed" }
+    check(pamSuccessMessage() == "success") { "pamSuccessMessage failed" }
+    check(kerberosMechanismMatches()) { "kerberosMechanismMatches failed" }
+    check(syntheticStringRoundTrip()) { "syntheticStringRoundTrip failed" }
+    check(linkHeaderLayoutMatches()) { "linkHeaderLayoutMatches failed" }
+    check(rendererStorageSize() > 0uL) { "rendererStorageSize failed" }
+    check(globalIdLayoutMatches()) { "globalIdLayoutMatches failed" }
+    check(rpcSuccessName()?.contains("Success") == true) { "rpcSuccessName failed" }
+    check(ypErrorName(1)?.isNotEmpty() == true) { "ypErrorName failed" }
+    check(unknownServiceIsUnmanaged()) { "unknownServiceIsUnmanaged failed" }
+    check(mouseEventConstants() == listOf(0, 1)) { "mouseEventConstants failed" }
+    check(nodeAddressLayoutMatches()) { "nodeAddressLayoutMatches failed" }
+    check(dotProductMatches()) { "dotProductMatches failed" }
+    check(smartLogLayoutMatches()) { "smartLogLayoutMatches failed" }
+    check(timebaseIsValid()) { "timebaseIsValid failed" }
+    println("PASS: local checks of whole-header C modules without devices, windows or network")
+    check(internUidDeclaration().name == "Tk_GetUid")
+    check(hasMediaDeclaration().name == "DVDHasMedia")
+    check(deviceListDeclaration().name == "ICAGetDeviceList")
+    check(entryPointDeclaration().name == "DSM_Entry")
+    check(retainMessageDeclaration().name == "es_retain_message")
+    check(hostSdkPathDeclaration().name == "xcselect_host_sdk_path")
+    check(fontPanelDeclaration().name == "FPIsFontPanelVisible")
+    check(helpSearchDeclaration().name == "AHSearch")
+    check(scriptStorageDeclaration().name == "OSAGetStorageType")
+    check(certificatePanelDeclaration().name == "SecDisplayCertificate")
+    check(speechItemsDeclaration().name == "SRCountItems")
+    check(contactValuesDeclaration().name == "ABMultiValueCount")
+    check(audioDriverDeclaration().name == "AudioDriverPlugInOpen")
+    check(perspectiveDeclaration().name == "gluPerspectiveCTX")
+    check(eraseSessionDeclaration().name == "DREraseSessionGetTypeID")
+    println("DECLARATION-ONLY: C modules whose calls need a window, device, permission or privileged client")
 }
