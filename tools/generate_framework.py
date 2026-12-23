@@ -7,16 +7,32 @@ import tempfile
 from pathlib import Path
 
 CATALOG = Path(__file__).with_name("frameworks.json")
+# Declared in a header, exported by no library: a call would only fail in the user's own link. See check_exports.py.
+UNEXPORTED = Path(__file__).with_name("unexported_functions.json")
 TARGETS = {"macos_arm64": "arm64-apple-macos", "macos_x64": "x86_64-apple-macos"}
 
 
-def portable(definition, sdk):
+def header_filter(selected):
+    """Name exactly the reviewed headers, so a module never takes a header owned by another module or platform.*.
+
+    cinterop matches the name as spelled in the #include. Framework headers include each other as
+    <Framework/name.h>, while Natigen lists its inputs by the bare name.
+    """
+    # Some headers have no include guard, so they cannot be inputs next to the header that includes them.
+    headers = [*selected.get("headers", [selected["header"]]), *selected.get("included_headers", [])]
+    names = set(headers)
+    if selected.get("header_root") != "sdk_include":
+        names |= {f"{selected['framework'].split('/')[-1]}/{name}" for name in headers}
+    return sorted(names)
+
+
+def portable(definition, sdk, header_names=None):
     """Drop this machine's SDK location: cinterop copies compilerOpts into the published KLIB manifest.
 
     cinterop always passes the -isysroot of the active SDK itself, and clang resolves "-I=" against it.
     """
     root = sdk.resolve()
-    lines = []
+    lines, inputs = [], []
     for line in definition.splitlines():
         if line.startswith("compilerOpts = "):
             flags, kept = line.removeprefix("compilerOpts = ").split(), []
@@ -29,10 +45,25 @@ def portable(definition, sdk):
                 elif not flag.startswith("-F/"):
                     kept.append(flag)
             line = " ".join(["compilerOpts =", *dict.fromkeys(kept)])
+        elif line.startswith("headers = "):
+            inputs = line.removeprefix("headers = ").split()
+        elif header_names and line.startswith("headerFilter = "):
+            line = " ".join(["headerFilter =", *sorted({*header_names, *inputs})])
         if str(sdk) in line or str(root) in line or "/Applications/" in line or "/Users/" in line:
             raise RuntimeError(f"Machine path left in definition: {line}")
         lines.append(line)
     return "\n".join(lines) + "\n"
+
+
+def header_root(selected, sdk):
+    """Folder that the module's header names are relative to."""
+    if selected.get("header_root") == "sdk_include":
+        return sdk / "usr" / "include"
+    root = sdk / "System/Library/Frameworks"
+    parts = selected["framework"].split("/")
+    for part in parts[:-1]:
+        root /= f"{part}.framework/Frameworks"
+    return root / f"{parts[-1]}.framework/Headers"
 
 
 def generate(module, natigen, target, output, check=False):
@@ -42,12 +73,7 @@ def generate(module, natigen, target, output, check=False):
     frameworks = sdk / "System" / "Library" / "Frameworks"
     framework = selected["framework"]
     boundary = sdk / "usr" / "include" if selected.get("header_root") == "sdk_include" else frameworks
-    root = boundary
-    if selected.get("header_root") != "sdk_include":
-        parts = framework.split("/")
-        for index, part in enumerate(parts):
-            root /= f"{part}.framework"
-            root /= "Headers" if index == len(parts) - 1 else "Frameworks"
+    root = header_root(selected, sdk)
     headers = [root / name for name in selected.get("headers", [selected["header"]])]
     if not root.resolve().is_relative_to(boundary.resolve()) or not boundary.resolve().is_relative_to(sdk.resolve()) or not headers or any(not header.is_file() or not header.resolve().is_relative_to(root.resolve()) for header in headers):
         raise RuntimeError(f"Reviewed public header missing: {module}")
@@ -62,11 +88,12 @@ def generate(module, natigen, target, output, check=False):
         if not directory.is_dir() or not directory.resolve().is_relative_to(include_root.resolve()):
             raise RuntimeError(f"Reviewed SDK include directory missing: {module}")
         args.append(f"--compiler-opt=-I{directory}")
+    args.extend(f"--exclude-function={name}" for name in [*selected.get("excluded_functions", []), *json.loads(UNEXPORTED.read_text()).get(module, [])])
     args.extend(f"--linker-opt={flag}" for flag in selected.get("linker_opts", ["-framework", framework]))
     with tempfile.TemporaryDirectory() as temporary:
         raw = Path(temporary) / output.name
         subprocess.run([*args, "-o", str(raw)], check=True)
-        content = portable(raw.read_text(), sdk)
+        content = portable(raw.read_text(), sdk, header_filter(selected))
     if not check:
         output.write_text(content)
     elif not output.is_file() or output.read_text() != content:

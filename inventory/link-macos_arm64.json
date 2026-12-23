@@ -1,11 +1,27 @@
 {
   "defined_bridge_symbols": 5,
-  "generated_scopes": 34,
-  "layout_fixture_symbols": 1,
-  "native_imports": 173,
+  "generated_scopes": 65,
+  "layout_fixture_symbols": 6,
+  "native_imports": 199,
   "schema": 2,
   "scope": "Representative compile/link evidence only, separate from semantic runtime tests; header-only modes do not claim SDK imports",
   "scopes": [
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/AddressBook.framework/Versions/A/Headers/ABAddressBookC.h",
+        "System/Library/Frameworks/AddressBook.framework/Versions/A/Headers/ABGlobalsC.h",
+        "System/Library/Frameworks/AddressBook.framework/Versions/A/Headers/ABActionsC.h",
+        "System/Library/Frameworks/AddressBook.framework/Versions/A/Headers/ABPeoplePickerC.h"
+      ],
+      "mode": "native-import",
+      "module": "addressbookc",
+      "native_imports": [
+        "ABMultiValueCount"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
     {
       "defined_symbols": [],
       "included_headers": [
@@ -86,7 +102,53 @@
         "usr/include/apr-1/apr_user.h",
         "usr/include/apr-1/apr_inherit.h",
         "usr/include/apr-1/apr_queue.h",
-        "usr/include/apr-1/apr_getopt.h"
+        "usr/include/apr-1/apr_getopt.h",
+        "usr/include/apr-1/apr_anylock.h",
+        "usr/include/apr-1/apr_proc_mutex.h",
+        "usr/include/apr-1/apr_perms_set.h",
+        "usr/include/apr-1/apr_thread_rwlock.h",
+        "usr/include/apr-1/apr_buckets.h",
+        "usr/include/apr-1/apr_network_io.h",
+        "usr/include/apr-1/apr_mmap.h",
+        "usr/include/apr-1/apr_ring.h",
+        "usr/include/apr-1/apr_crypto.h",
+        "usr/include/apr-1/apu_errno.h",
+        "usr/include/apr-1/apr_dbd.h",
+        "usr/include/apr-1/apr_dbm.h",
+        "usr/include/apr-1/apr_dso.h",
+        "usr/include/apr-1/apr_encode.h",
+        "usr/include/apr-1/apr_env.h",
+        "usr/include/apr-1/apr_global_mutex.h",
+        "usr/include/apr-1/apr_hooks.h",
+        "usr/include/apr-1/apr_ldap.h",
+        "usr/include/apr-1/apr_ldap_url.h",
+        "usr/include/apr-1/apr_ldap_init.h",
+        "usr/include/apr-1/apr_ldap_option.h",
+        "usr/include/apr-1/apr_ldap_rebind.h",
+        "usr/include/apr-1/apr_lib.h",
+        "usr/include/apr-1/apr_md4.h",
+        "usr/include/apr-1/apr_md5.h",
+        "usr/include/apr-1/apr_memcache.h",
+        "usr/include/apr-1/apr_reslist.h",
+        "usr/include/apr-1/apr_optional.h",
+        "usr/include/apr-1/apr_optional_hooks.h",
+        "usr/include/apr-1/apr_poll.h",
+        "usr/include/apr-1/apr_portable.h",
+        "usr/include/apr-1/apr_thread_proc.h",
+        "usr/include/apr-1/apr_shm.h",
+        "usr/include/apr-1/apr_random.h",
+        "usr/include/apr-1/apr_redis.h",
+        "usr/include/apr-1/apr_rmm.h",
+        "usr/include/apr-1/apr_sdbm.h",
+        "usr/include/apr-1/apr_sha1.h",
+        "usr/include/apr-1/apr_signal.h",
+        "usr/include/apr-1/apr_siphash.h",
+        "usr/include/apr-1/apr_skiplist.h",
+        "usr/include/apr-1/apr_support.h",
+        "usr/include/apr-1/apr_thread_cond.h",
+        "usr/include/apr-1/apr_thread_pool.h",
+        "usr/include/apr-1/apr_uri.h",
+        "usr/include/apr-1/apu_want.h"
       ],
       "mode": "native-import",
       "module": "apr",
@@ -140,13 +202,93 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOSampleBuffer.h"
+        "System/Library/Frameworks/CoreAudio.framework/Versions/A/Headers/AudioDriverPlugIn.h"
+      ],
+      "mode": "native-import",
+      "module": "audiodriverplugin",
+      "native_imports": [
+        "AudioDriverPlugInOpen"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.audiounitcarbonview#mouseEventConstants(){}kotlin.collections.List<kotlin.Int>"
+      ],
+      "included_headers": [
+        "System/Library/Frameworks/AudioToolbox.framework/Versions/A/Headers/AudioUnitCarbonView.h"
+      ],
+      "mode": "layout-only",
+      "module": "audiounitcarbonview",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Help.framework/Versions/A/Headers/Help.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Help.framework/Versions/A/Headers/AppleHelp.h"
+      ],
+      "mode": "native-import",
+      "module": "carbonhelp",
+      "native_imports": [
+        "AHSearch"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/CommonPanels.framework/Versions/A/Headers/CommonPanels.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/CommonPanels.framework/Versions/A/Headers/ColorPicker.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/CommonPanels.framework/Versions/A/Headers/CMCalibrator.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/CommonPanels.framework/Versions/A/Headers/FontPanel.h"
+      ],
+      "mode": "native-import",
+      "module": "commonpanels",
+      "native_imports": [
+        "FPIsFontPanelVisible"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOSampleBuffer.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardware.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareObject.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareSystem.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareDevice.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareStream.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwareControl.h",
+        "System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Headers/CMIOHardwarePlugIn.h"
       ],
       "mode": "native-import",
       "module": "coremediaio",
       "native_imports": [
         "CMIOSampleBufferCreateNoDataMarker",
         "CMIOSampleBufferGetSequenceNumber"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/cups/adminutil.h",
+        "usr/include/cups/backend.h",
+        "usr/include/cups/dir.h",
+        "usr/include/cups/sidechannel.h",
+        "usr/include/cups/transcode.h"
+      ],
+      "mode": "native-import",
+      "module": "cupsextra",
+      "native_imports": [
+        "cupsUTF8ToUTF32"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -163,7 +305,8 @@
         "usr/include/curl/options.h",
         "usr/include/curl/header.h",
         "usr/include/curl/websockets.h",
-        "usr/include/curl/mprintf.h"
+        "usr/include/curl/mprintf.h",
+        "usr/include/curl/typecheck-gcc.h"
       ],
       "mode": "native-import",
       "module": "curl",
@@ -176,7 +319,196 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/DirectoryService.framework/Versions/A/Headers/DirServicesUtils.h"
+        "usr/include/net/bpf.h",
+        "usr/include/netinet/udp_var.h",
+        "usr/include/netinet/ip_var.h",
+        "usr/include/netinet/in_var.h",
+        "usr/include/sys/protosw.h",
+        "usr/include/sys/kern_event.h",
+        "usr/include/sys/sys_domain.h",
+        "usr/include/netinet6/in6_var.h",
+        "usr/include/netinet6/scope6_var.h",
+        "usr/include/sys/xattr.h",
+        "usr/include/spawn.h",
+        "usr/include/sys/spawn.h",
+        "usr/include/timingsafe.h",
+        "usr/include/ulimit.h",
+        "usr/include/usbuf.h",
+        "usr/include/bsm/audit_domain.h",
+        "usr/include/bsm/audit_errno.h",
+        "usr/include/bsm/audit_fcntl.h",
+        "usr/include/bsm/audit_filter.h",
+        "usr/include/bsm/audit_internal.h",
+        "usr/include/bsm/audit_kevents.h",
+        "usr/include/bsm/audit_session.h",
+        "usr/include/bsm/audit_socket_type.h",
+        "usr/include/bsm/audit_uevents.h",
+        "usr/include/arpa/ftp.h",
+        "usr/include/arpa/nameser_compat.h",
+        "usr/include/arpa/telnet.h",
+        "usr/include/arpa/tftp.h",
+        "usr/include/libkern/OSCacheControl.h",
+        "usr/include/libkern/OSDebug.h",
+        "usr/include/libkern/OSKextLib.h",
+        "usr/include/libkern/OSThermalNotification.h",
+        "usr/include/kern/exc_guard.h",
+        "usr/include/kern/exc_resource.h",
+        "usr/include/mach/audit_triggers_types.h",
+        "usr/include/mach/bootstrap.h",
+        "usr/include/mach/clock.h",
+        "usr/include/mach/clock_reply.h",
+        "usr/include/mach/doubleagent_types.h",
+        "usr/include/mach/dyld_pager.h",
+        "usr/include/mach/exc.h",
+        "usr/include/mach/exception.h",
+        "usr/include/mach/host_reboot.h",
+        "usr/include/mach/mach_param.h",
+        "usr/include/mach/mach_right.h",
+        "usr/include/mach/mach_syscalls.h",
+        "usr/include/mach/mach_time.h",
+        "usr/include/mach/mach_vm.h",
+        "usr/include/mach/mach_voucher.h",
+        "usr/include/mach/memory_entry.h",
+        "usr/include/mach/mig_strncpy_zerofill_support.h",
+        "usr/include/mach/mig_voucher_support.h",
+        "usr/include/mach/port_obj.h",
+        "usr/include/mach/sdt.h",
+        "usr/include/mach/shared_region.h",
+        "usr/include/mach/sync.h",
+        "usr/include/mach/thread_state.h",
+        "usr/include/mach/vm_param.h",
+        "usr/include/mach/vm_task.h",
+        "usr/include/malloc/malloc.h",
+        "usr/include/net/dlil.h",
+        "usr/include/net/if_dl.h",
+        "usr/include/net/if_llc.h",
+        "usr/include/net/if_mib.h",
+        "usr/include/net/if_types.h",
+        "usr/include/net/if_utun.h",
+        "usr/include/net/if_var_status.h",
+        "usr/include/net/ipsec_offload.h",
+        "usr/include/net/kext_net.h",
+        "usr/include/net/ndrv.h",
+        "usr/include/net/pfkeyv2.h",
+        "usr/include/netinet/bootp.h",
+        "usr/include/netinet/icmp_var.h",
+        "usr/include/netinet/igmp.h",
+        "usr/include/netinet/igmp_var.h",
+        "usr/include/netinet/in_pcb.h",
+        "usr/include/sys/socketvar.h",
+        "usr/include/netinet/tcp_fsm.h",
+        "usr/include/netinet/tcp_seq.h",
+        "usr/include/netinet/tcp_timer.h",
+        "usr/include/netinet/tcp_var.h",
+        "usr/include/netinet/tcpip.h",
+        "usr/include/netinet6/ah.h",
+        "usr/include/netinet6/esp.h",
+        "usr/include/netinet6/ipcomp.h",
+        "usr/include/netinet6/ipsec.h",
+        "usr/include/netinet6/nd6.h",
+        "usr/include/netinet6/raw_ip6.h",
+        "usr/include/netkey/keysock.h",
+        "usr/include/networkext/ne_socket.h",
+        "usr/include/nfs/nfs.h",
+        "usr/include/nfs/rpcv2.h",
+        "usr/include/nfs/nfsproto.h",
+        "usr/include/nfs/xdr_subs.h",
+        "usr/include/objc/objc-auto.h",
+        "usr/include/os/atomic.h",
+        "usr/include/os/lockdown_mode.h",
+        "usr/include/os/os_sync_wait_on_address.h",
+        "usr/include/os/proc.h",
+        "usr/include/os/security_config.h",
+        "usr/include/protocols/routed.h",
+        "usr/include/protocols/rwhod.h",
+        "usr/include/protocols/talkd.h",
+        "usr/include/protocols/timed.h",
+        "usr/include/pthread/introspection.h",
+        "usr/include/pthread/pthread_spis.h",
+        "usr/include/pthread/spawn.h",
+        "usr/include/pthread/stack_np.h",
+        "usr/include/security/audit/audit_ioctl.h",
+        "usr/include/servers/ls_defs.h",
+        "usr/include/servers/netname.h",
+        "usr/include/servers/netname_defs.h",
+        "usr/include/servers/nm_defs.h",
+        "usr/include/sys/netport.h",
+        "usr/include/sys/acct.h",
+        "usr/include/sys/clonefile.h",
+        "usr/include/sys/commpage.h",
+        "usr/include/sys/conf.h",
+        "usr/include/sys/dir.h",
+        "usr/include/sys/dkstat.h",
+        "usr/include/sys/domain.h",
+        "usr/include/sys/endian.h",
+        "usr/include/sys/ev.h",
+        "usr/include/sys/fasttrap.h",
+        "usr/include/sys/fasttrap_isa.h",
+        "usr/include/sys/filedesc.h",
+        "usr/include/sys/fileport.h",
+        "usr/include/sys/fsgetpath.h",
+        "usr/include/sys/gmon.h",
+        "usr/include/sys/kdebug.h",
+        "usr/include/sys/kdebug_signpost.h",
+        "usr/include/sys/kernel.h",
+        "usr/include/sys/lctx.h",
+        "usr/include/sys/loadable_fs.h",
+        "usr/include/sys/lockf.h",
+        "usr/include/sys/lockstat.h",
+        "usr/include/sys/log_data.h",
+        "usr/include/sys/malloc.h",
+        "usr/include/sys/mbuf.h",
+        "usr/include/sys/msg.h",
+        "usr/include/sys/msgbuf.h",
+        "usr/include/sys/pipe.h",
+        "usr/include/sys/posix_sem.h",
+        "usr/include/sys/posix_shm.h",
+        "usr/include/sys/quota.h",
+        "usr/include/sys/random.h",
+        "usr/include/sys/rbtree.h",
+        "usr/include/sys/reboot.h",
+        "usr/include/sys/resourcevar.h",
+        "usr/include/sys/sbuf.h",
+        "usr/include/sys/sdt.h",
+        "usr/include/sys/sem.h",
+        "usr/include/sys/signalvar.h",
+        "usr/include/sys/snapshot.h",
+        "usr/include/sys/statvfs.h",
+        "usr/include/sys/syscall.h",
+        "usr/include/sys/timeb.h",
+        "usr/include/sys/timex.h",
+        "usr/include/sys/trace.h",
+        "usr/include/sys/unpcb.h",
+        "usr/include/sys/utfconv.h",
+        "usr/include/sys/vadvise.h",
+        "usr/include/sys/vcmd.h",
+        "usr/include/sys/vmmeter.h",
+        "usr/include/sys/vmparam.h",
+        "usr/include/sys/vnode.h",
+        "usr/include/sys/vsock.h",
+        "usr/include/sys/vstat.h",
+        "usr/include/voucher/ipc_pthread_priority_types.h",
+        "usr/include/device/device_port.h",
+        "usr/include/default_pager/default_pager_types.h",
+        "usr/include/dispatch/introspection.h"
+      ],
+      "mode": "native-import",
+      "module": "darwin",
+      "native_imports": [
+        "mach_timebase_info"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/DirectoryService.framework/Versions/A/Headers/DirServicesUtils.h",
+        "System/Library/Frameworks/DirectoryService.framework/Versions/A/Headers/DirServicesTypes.h",
+        "System/Library/Frameworks/DirectoryService.framework/Versions/A/Headers/DirServices.h",
+        "System/Library/Frameworks/DirectoryService.framework/Versions/A/Headers/DirServicesConst.h",
+        "System/Library/Frameworks/DirectoryService.framework/Versions/A/Headers/DirServicesCustom.h",
+        "System/Library/Frameworks/DirectoryService.framework/Versions/A/Headers/DirectoryService.h"
       ],
       "mode": "native-import",
       "module": "directoryservice",
@@ -189,12 +521,52 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreBurn.h"
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreBurn.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreObject.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreTrack.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreDevice.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentFile.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentObject.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentFolder.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentProperties.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRContentTrack.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreCDText.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreErase.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreErrors.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreNotifications.h",
+        "System/Library/Frameworks/DiscRecording.framework/Versions/A/Headers/DRCoreStatus.h"
       ],
       "mode": "native-import",
       "module": "discrecording",
       "native_imports": [
         "DRBurnGetTypeID"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DRBurnSession.h",
+        "System/Library/Frameworks/DiscRecordingUI.framework/Versions/A/Headers/DREraseSession.h"
+      ],
+      "mode": "native-import",
+      "module": "discrecordingui",
+      "native_imports": [
+        "DREraseSessionGetTypeID"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/DVDPlayback.framework/Versions/A/Headers/DVDPlayback.h"
+      ],
+      "mode": "native-import",
+      "module": "dvdplayback",
+      "native_imports": [
+        "DVDHasMedia"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -208,6 +580,23 @@
       "module": "editline",
       "native_imports": [
         "rl_library_version"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/EndpointSecurity/EndpointSecurity.h",
+        "usr/include/EndpointSecurity/ESTypes.h",
+        "usr/include/EndpointSecurity/ESMessage.h",
+        "usr/include/EndpointSecurity/ESMessageCore.h",
+        "usr/include/EndpointSecurity/ESClient.h"
+      ],
+      "mode": "native-import",
+      "module": "endpointsecurity",
+      "native_imports": [
+        "es_retain_message"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -245,7 +634,8 @@
       "included_headers": [
         "usr/include/ffi/ffi.h",
         "usr/include/ffi/ffitarget.h",
-        "usr/include/ffi/ffitarget_arm64.h"
+        "usr/include/ffi/ffitarget_arm64.h",
+        "usr/include/ffi/tramp.h"
       ],
       "mode": "native-import",
       "module": "ffi",
@@ -257,14 +647,141 @@
       "status": "generated-compiled-linked"
     },
     {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.firewire#nodeAddressLayoutMatches(){}kotlin.Boolean"
+      ],
+      "included_headers": [
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/firewire/IOFireWireFamilyCommon.h",
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/firewire/IOFWIsoch.h",
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/firewire/IOFireWireLib.h",
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/firewire/IOFireWireLibIsoch.h",
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/avc/IOFireWireAVCConsts.h",
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/avc/IOFireWireAVCLib.h",
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/sbp2/IOFireWireSBP2Lib.h",
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/storage/IOFireWireStorageCharacteristics.h"
+      ],
+      "mode": "layout-only",
+      "module": "firewire",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
+    },
+    {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/CarbonEventsCore.h"
+        "usr/include/gssapi/gssapi_generic.h",
+        "usr/include/gssapi/gssapi_krb5.h",
+        "usr/include/krb5/locate_plugin.h",
+        "usr/include/krb5/preauth_plugin.h"
+      ],
+      "mode": "native-import",
+      "module": "gssapi",
+      "native_imports": [
+        "gss_mech_krb5"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/CarbonEventsCore.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIGeometry.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIToolbox.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIObject.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIArchive.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIToolbar.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Menus.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Appearance.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Events.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIView.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Controls.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/TextEdit.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Drag.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/CarbonEvents.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/MacWindows.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HITheme.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HITextUtils.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIAccessibility.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Notification.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Dialogs.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/TextServices.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/AEInteraction.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Scrap.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/MacTextEditor.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/MacHelp.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIButtonViews.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIClockView.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HICocoaView.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIComboBox.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIContainerViews.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIDataBrowser.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIDisclosureViews.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIImageViews.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HILittleArrows.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIMenuView.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIPopupButton.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIProgressViews.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIRelevanceBar.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIScrollView.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HISearchField.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HISegmentedView.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HISeparator.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HISlider.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HITabbedView.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HITextViews.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIWindowViews.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HITextLengthFilter.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/ControlDefinitions.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Lists.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/TranslationExtensions.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Translation.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/TypeSelect.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/MacApplication.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/Keyboards.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/IBCarbonRuntime.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/TextInputSources.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/HIToolboxDebugging.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/IMKInputSession.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/Headers/TSMTE.h"
       ],
       "mode": "native-import",
       "module": "hitoolbox",
       "native_imports": [
         "GetCurrentEventTime"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/hvf/RenderContext.h",
+        "usr/include/hvf/Types.h",
+        "usr/include/hvf/Scaler.h"
+      ],
+      "mode": "native-import",
+      "module": "hvf",
+      "native_imports": [
+        "HVF_part_renderer_storage_size"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/ICADevices.framework/Versions/A/Headers/ICADevices.h",
+        "System/Library/Frameworks/ICADevices.framework/Versions/A/Headers/ICD_CameraCalls.h",
+        "System/Library/Frameworks/ICADevices.framework/Versions/A/Headers/ICADevice.h",
+        "System/Library/Frameworks/ICADevices.framework/Versions/A/Headers/ICAApplication.h",
+        "System/Library/Frameworks/ICADevices.framework/Versions/A/Headers/ICD_ScannerCalls.h",
+        "System/Library/Frameworks/ICADevices.framework/Versions/A/Headers/ICACamera.h"
+      ],
+      "mode": "native-import",
+      "module": "icadevices",
+      "native_imports": [
+        "ICAGetDeviceList"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -292,7 +809,9 @@
         "usr/include/unicode/uiter.h",
         "usr/include/unicode/uregex.h",
         "usr/include/unicode/utext.h",
-        "usr/include/unicode/parseerr.h"
+        "usr/include/unicode/parseerr.h",
+        "usr/include/unicode/localpointer.h",
+        "usr/include/unicode/uidna.h"
       ],
       "mode": "native-import",
       "module": "icu",
@@ -311,9 +830,34 @@
       "status": "generated-compiled-linked"
     },
     {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.iokitextra#smartLogLayoutMatches(){}kotlin.Boolean"
+      ],
+      "included_headers": [
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/storage/nvme/NVMeSMARTLibExternal.h",
+        "System/Library/Frameworks/IOKit.framework/Versions/A/Headers/video/IOVideoDeviceUserClient.h"
+      ],
+      "mode": "layout-only",
+      "module": "iokitextra",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
+    },
+    {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/krb5.h"
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/krb5.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/com_err.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/Kerberos.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/CredentialsCache.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/profile.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/gssapi.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/gssapi_generic.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/gssapi_krb5.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/KerberosLogin.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/CredentialsCache2.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/locate_plugin.h",
+        "System/Library/Frameworks/Kerberos.framework/Versions/A/Headers/preauth_plugin.h"
       ],
       "mode": "native-import",
       "module": "kerberos",
@@ -326,7 +870,8 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "usr/include/ldap.h"
+        "usr/include/ldap.h",
+        "usr/include/ldap_features.h"
       ],
       "mode": "native-import",
       "module": "ldap",
@@ -381,12 +926,40 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "usr/include/mach-o/utils.h"
+        "usr/include/mach-o/utils.h",
+        "usr/include/mach-o/arch.h",
+        "usr/include/mach-o/arm/reloc.h",
+        "usr/include/mach-o/arm64/reloc.h",
+        "usr/include/mach-o/compact_unwind_encoding.h",
+        "usr/include/mach-o/dyld.h",
+        "usr/include/mach-o/dyld_images.h",
+        "usr/include/mach-o/fixup-chains.h",
+        "usr/include/mach-o/getsect.h",
+        "usr/include/mach-o/ldsyms.h",
+        "usr/include/mach-o/nlist.h",
+        "usr/include/mach-o/ranlib.h",
+        "usr/include/mach-o/reloc.h",
+        "usr/include/mach-o/stab.h",
+        "usr/include/mach-o/swap.h",
+        "usr/include/mach-o/x86_64/reloc.h"
       ],
       "mode": "native-import",
       "module": "macho",
       "native_imports": [
         "macho_cpu_type_for_arch_name"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/libmanagedconfigurationfiles.h"
+      ],
+      "mode": "native-import",
+      "module": "managedconfigurationfiles",
+      "native_imports": [
+        "mcf_service_path_for_service_type"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -410,7 +983,9 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/NetFS.framework/Versions/A/Headers/NetFS.h"
+        "System/Library/Frameworks/NetFS.framework/Versions/A/Headers/NetFS.h",
+        "System/Library/Frameworks/NetFS.framework/Versions/A/Headers/NetFSPlugin.h",
+        "System/Library/Frameworks/NetFS.framework/Versions/A/Headers/NetFSUtil.h"
       ],
       "mode": "native-import",
       "module": "netfs",
@@ -424,13 +999,136 @@
       "defined_symbols": [],
       "included_headers": [
         "usr/include/net-snmp/net-snmp-config.h",
-        "usr/include/net-snmp/system/darwin.h",
-        "usr/include/net-snmp/system/freebsd4.h",
-        "usr/include/net-snmp/system/freebsd.h",
-        "usr/include/net-snmp/system/bsd.h",
-        "usr/include/net-snmp/system/generic.h",
         "usr/include/net-snmp/machine/generic.h",
-        "usr/include/net-snmp/version.h"
+        "usr/include/net-snmp/version.h",
+        "usr/include/net-snmp/net-snmp-includes.h",
+        "usr/include/net-snmp/definitions.h",
+        "usr/include/net-snmp/types.h",
+        "usr/include/net-snmp/library/oid.h",
+        "usr/include/net-snmp/library/types.h",
+        "usr/include/net-snmp/library/snmp_api.h",
+        "usr/include/net-snmp/varbind_api.h",
+        "usr/include/net-snmp/library/snmp_client.h",
+        "usr/include/net-snmp/pdu_api.h",
+        "usr/include/net-snmp/library/asn1.h",
+        "usr/include/net-snmp/output_api.h",
+        "usr/include/net-snmp/library/snmp_debug.h",
+        "usr/include/net-snmp/library/snmp_logging.h",
+        "usr/include/net-snmp/session_api.h",
+        "usr/include/net-snmp/library/callback.h",
+        "usr/include/net-snmp/library/snmp_transport.h",
+        "usr/include/net-snmp/library/snmp_service.h",
+        "usr/include/net-snmp/library/snmpCallbackDomain.h",
+        "usr/include/net-snmp/library/snmpUnixDomain.h",
+        "usr/include/net-snmp/library/snmpUDPDomain.h",
+        "usr/include/net-snmp/library/snmpUDPIPv4BaseDomain.h",
+        "usr/include/net-snmp/library/snmpIPv4BaseDomain.h",
+        "usr/include/net-snmp/library/snmpUDPBaseDomain.h",
+        "usr/include/net-snmp/library/snmpTCPDomain.h",
+        "usr/include/net-snmp/library/snmpUDPIPv6Domain.h",
+        "usr/include/net-snmp/library/snmpIPv6BaseDomain.h",
+        "usr/include/net-snmp/library/snmpTCPIPv6Domain.h",
+        "usr/include/net-snmp/library/ucd_compat.h",
+        "usr/include/net-snmp/library/mib.h",
+        "usr/include/net-snmp/mib_api.h",
+        "usr/include/net-snmp/library/parse.h",
+        "usr/include/net-snmp/library/oid_stash.h",
+        "usr/include/net-snmp/library/snmp_impl.h",
+        "usr/include/net-snmp/library/snmp.h",
+        "usr/include/net-snmp/library/snmp-tc.h",
+        "usr/include/net-snmp/library/getopt.h",
+        "usr/include/net-snmp/utilities.h",
+        "usr/include/net-snmp/library/system.h",
+        "usr/include/net-snmp/library/tools.h",
+        "usr/include/net-snmp/library/int64.h",
+        "usr/include/net-snmp/library/mt_support.h",
+        "usr/include/net-snmp/library/snmp_alarm.h",
+        "usr/include/net-snmp/library/data_list.h",
+        "usr/include/net-snmp/library/check_varbind.h",
+        "usr/include/net-snmp/library/container.h",
+        "usr/include/net-snmp/library/factory.h",
+        "usr/include/net-snmp/library/container_binary_array.h",
+        "usr/include/net-snmp/library/container_list_ssll.h",
+        "usr/include/net-snmp/library/container_iterator.h",
+        "usr/include/net-snmp/library/snmp_assert.h",
+        "usr/include/net-snmp/config_api.h",
+        "usr/include/net-snmp/library/read_config.h",
+        "usr/include/net-snmp/library/default_store.h",
+        "usr/include/net-snmp/library/snmp_parse_args.h",
+        "usr/include/net-snmp/library/snmp_enum.h",
+        "usr/include/net-snmp/library/vacm.h",
+        "usr/include/net-snmp/snmpv3_api.h",
+        "usr/include/net-snmp/library/snmpv3.h",
+        "usr/include/net-snmp/library/transform_oids.h",
+        "usr/include/net-snmp/library/keytools.h",
+        "usr/include/net-snmp/library/scapi.h",
+        "usr/include/net-snmp/library/lcd_time.h",
+        "usr/include/net-snmp/library/snmp_secmod.h",
+        "usr/include/net-snmp/library/snmpv3-security-includes.h",
+        "usr/include/net-snmp/library/snmpusm.h",
+        "usr/include/net-snmp/agent/net-snmp-agent-includes.h",
+        "usr/include/net-snmp/agent/mib_module_config.h",
+        "usr/include/net-snmp/agent/agent_module_config.h",
+        "usr/include/net-snmp/agent/snmp_agent.h",
+        "usr/include/net-snmp/agent/snmp_vars.h",
+        "usr/include/net-snmp/agent/agent_handler.h",
+        "usr/include/net-snmp/agent/var_struct.h",
+        "usr/include/net-snmp/agent/agent_registry.h",
+        "usr/include/net-snmp/library/fd_event_manager.h",
+        "usr/include/net-snmp/agent/ds_agent.h",
+        "usr/include/net-snmp/agent/agent_read_config.h",
+        "usr/include/net-snmp/agent/agent_trap.h",
+        "usr/include/net-snmp/agent/all_helpers.h",
+        "usr/include/net-snmp/agent/instance.h",
+        "usr/include/net-snmp/agent/baby_steps.h",
+        "usr/include/net-snmp/agent/scalar.h",
+        "usr/include/net-snmp/agent/scalar_group.h",
+        "usr/include/net-snmp/agent/watcher.h",
+        "usr/include/net-snmp/agent/multiplexer.h",
+        "usr/include/net-snmp/agent/null.h",
+        "usr/include/net-snmp/agent/debug_handler.h",
+        "usr/include/net-snmp/agent/cache_handler.h",
+        "usr/include/net-snmp/agent/old_api.h",
+        "usr/include/net-snmp/agent/read_only.h",
+        "usr/include/net-snmp/agent/row_merge.h",
+        "usr/include/net-snmp/agent/serialize.h",
+        "usr/include/net-snmp/agent/bulk_to_next.h",
+        "usr/include/net-snmp/agent/mode_end_call.h",
+        "usr/include/net-snmp/agent/table.h",
+        "usr/include/net-snmp/agent/table_data.h",
+        "usr/include/net-snmp/agent/table_dataset.h",
+        "usr/include/net-snmp/agent/table_tdata.h",
+        "usr/include/net-snmp/agent/table_iterator.h",
+        "usr/include/net-snmp/agent/table_container.h",
+        "usr/include/net-snmp/agent/table_array.h",
+        "usr/include/net-snmp/agent/mfd.h",
+        "usr/include/net-snmp/agent/snmp_get_statistic.h",
+        "usr/include/net-snmp/agent/agent_callbacks.h",
+        "usr/include/net-snmp/agent/agent_index.h",
+        "usr/include/net-snmp/agent/agent_sysORTable.h",
+        "usr/include/net-snmp/agent/auto_nlist.h",
+        "usr/include/net-snmp/agent/mib_modules.h",
+        "usr/include/net-snmp/agent/stash_cache.h",
+        "usr/include/net-snmp/agent/stash_to_next.h",
+        "usr/include/net-snmp/agent/struct.h",
+        "usr/include/net-snmp/agent/sysORTable.h",
+        "usr/include/net-snmp/agent/util_funcs/Exit.h",
+        "usr/include/net-snmp/agent/util_funcs/MIB_STATS_CACHE_TIMEOUT.h",
+        "usr/include/net-snmp/agent/util_funcs/header_generic.h",
+        "usr/include/net-snmp/agent/util_funcs/header_simple_table.h",
+        "usr/include/net-snmp/agent/util_funcs/restart.h",
+        "usr/include/net-snmp/agent/util_funcs.h",
+        "usr/include/net-snmp/library/cert_util.h",
+        "usr/include/net-snmp/library/cmu_compat.h",
+        "usr/include/net-snmp/library/container_null.h",
+        "usr/include/net-snmp/library/dir_utils.h",
+        "usr/include/net-snmp/library/file_utils.h",
+        "usr/include/net-snmp/library/large_fd_set.h",
+        "usr/include/net-snmp/library/md5.h",
+        "usr/include/net-snmp/library/snmpAliasDomain.h",
+        "usr/include/net-snmp/library/snmpSocketBaseDomain.h",
+        "usr/include/net-snmp/library/snmpTCPBaseDomain.h",
+        "usr/include/net-snmp/library/text_utils.h"
       ],
       "mode": "native-import",
       "module": "netsnmp",
@@ -443,7 +1141,49 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/OpenAL.framework/Versions/A/Headers/al.h"
+        "System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/Headers/lapack_types.h",
+        "System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/Headers/lapack_version.h",
+        "System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/Headers/blas_new.h",
+        "System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/Headers/cblas_new.h",
+        "System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/Headers/lapack.h"
+      ],
+      "mode": "native-import",
+      "module": "newlapack",
+      "native_imports": [
+        "cblas_ddot$NEWLAPACK"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/odmodule/odcore.h",
+        "usr/include/odmodule/odtypes.h",
+        "usr/include/odmodule/odconstants.h",
+        "usr/include/odmodule/odmodule.h",
+        "usr/include/odmodule/odmoduleconfig.h",
+        "usr/include/odmodule/odrequest.h",
+        "usr/include/odmodule/odconnection.h",
+        "usr/include/odmodule/odcredential.h",
+        "usr/include/odmodule/odcstr.h"
+      ],
+      "mode": "native-import",
+      "module": "odmodule",
+      "native_imports": [
+        "od_cstr_from_cfstring"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/OpenAL.framework/Versions/A/Headers/al.h",
+        "System/Library/Frameworks/OpenAL.framework/Versions/A/Headers/MacOSX_OALExtensions.h",
+        "System/Library/Frameworks/OpenAL.framework/Versions/A/Headers/alc.h",
+        "System/Library/Frameworks/OpenAL.framework/Versions/A/Headers/OpenAL.h",
+        "System/Library/Frameworks/OpenAL.framework/Versions/A/Headers/alut.h"
       ],
       "mode": "native-import",
       "module": "openal",
@@ -456,7 +1196,14 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/cl.h"
+        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/cl.h",
+        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/cl_platform.h",
+        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/opencl.h",
+        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/cl_gl.h",
+        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/cl_gl_ext.h",
+        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/cl_ext.h",
+        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/gcl.h",
+        "System/Library/Frameworks/OpenCL.framework/Versions/A/Headers/gcl_priv.h"
       ],
       "mode": "native-import",
       "module": "opencl",
@@ -469,7 +1216,87 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "System/Library/Frameworks/PCSC.framework/Versions/A/Headers/pcsclite.h"
+        "System/Library/Frameworks/OpenGL.framework/Versions/A/Headers/CGLContext.h",
+        "System/Library/Frameworks/OpenGL.framework/Versions/A/Headers/gliContext.h",
+        "System/Library/Frameworks/OpenGL.framework/Versions/A/Headers/gliDispatch.h",
+        "System/Library/Frameworks/OpenGL.framework/Versions/A/Headers/gluContext.h"
+      ],
+      "mode": "native-import",
+      "module": "openglcontext",
+      "native_imports": [
+        "gluPerspectiveCTX"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/OpenScripting.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/OSA.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/OSAComp.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/OSAGeneric.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/AppleScript.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/ASDebugging.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/ASRegistry.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/FinderRegistry.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/Headers/DigitalHubRegistry.h"
+      ],
+      "mode": "native-import",
+      "module": "openscripting",
+      "native_imports": [
+        "OSAGetStorageType"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/security/pam_types.h",
+        "usr/include/security/pam_constants.h",
+        "usr/include/security/openpam_version.h",
+        "usr/include/security/pam_appl.h",
+        "usr/include/security/openpam_attr.h",
+        "usr/include/security/pam_modules.h",
+        "usr/include/security/openpam.h"
+      ],
+      "mode": "native-import",
+      "module": "pam",
+      "native_imports": [
+        "pam_strerror"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.pcapextra#linkHeaderLayoutMatches(){}kotlin.Boolean"
+      ],
+      "included_headers": [
+        "usr/include/pcap/bluetooth.h",
+        "usr/include/pcap/can_socketcan.h",
+        "usr/include/pcap/ipnet.h",
+        "usr/include/pcap/nflog.h",
+        "usr/include/pcap/sll.h",
+        "usr/include/pcap/usb.h",
+        "usr/include/pcap/vlan.h"
+      ],
+      "mode": "layout-only",
+      "module": "pcapextra",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/PCSC.framework/Versions/A/Headers/pcsclite.h",
+        "System/Library/Frameworks/PCSC.framework/Versions/A/Headers/wintypes.h",
+        "System/Library/Frameworks/PCSC.framework/Versions/A/Headers/winscard.h",
+        "System/Library/Frameworks/PCSC.framework/Versions/A/Headers/mscdefines.h",
+        "System/Library/Frameworks/PCSC.framework/Versions/A/Headers/musclecard.h",
+        "System/Library/Frameworks/PCSC.framework/Versions/A/Headers/PCSC.h"
       ],
       "mode": "native-import",
       "module": "pcsc",
@@ -480,15 +1307,112 @@
       "status": "generated-compiled-linked"
     },
     {
+      "defined_symbols": [
+        "kfun:dev.pyrlyn.macos.rdma#globalIdLayoutMatches(){}kotlin.Boolean"
+      ],
+      "included_headers": [
+        "usr/include/infiniband/verbs.h"
+      ],
+      "mode": "layout-only",
+      "module": "rdma",
+      "native_imports": [],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked-layout-fixture"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/rpcsvc/bootparam_prot.h",
+        "usr/include/rpcsvc/klm_prot.h",
+        "usr/include/rpcsvc/mount.h",
+        "usr/include/rpcsvc/nfs_prot.h",
+        "usr/include/rpcsvc/nlm_prot.h",
+        "usr/include/rpcsvc/rex.h",
+        "usr/include/rpcsvc/rnusers.h",
+        "usr/include/rpcsvc/rquota.h",
+        "usr/include/rpcsvc/rstat.h",
+        "usr/include/rpcsvc/rusers.h",
+        "usr/include/rpcsvc/rwall.h",
+        "usr/include/rpcsvc/sm_inter.h",
+        "usr/include/rpcsvc/spray.h",
+        "usr/include/rpcsvc/yp_prot.h",
+        "usr/include/rpcsvc/ypclnt.h",
+        "usr/include/rpcsvc/yppasswd.h"
+      ],
+      "mode": "native-import",
+      "module": "rpcsvc",
+      "native_imports": [
+        "yperr_string"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/ruby.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/defines.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/backward.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/config.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/debug.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/digest.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/encoding.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/intern.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/io.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/missing.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/onigmo.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/oniguruma.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/re.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/regex.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/st.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/subst.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/thread.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/thread_native.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/util.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/version.h",
+        "System/Library/Frameworks/Ruby.framework/Versions/2.6/Headers/ruby/vm.h"
+      ],
+      "mode": "native-import",
+      "module": "ruby",
+      "native_imports": [
+        "ruby_scan_oct"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
       "defined_symbols": [],
       "included_headers": [
         "usr/include/sasl/sasl.h",
-        "usr/include/sasl/prop.h"
+        "usr/include/sasl/prop.h",
+        "usr/include/sasl/saslplug.h",
+        "usr/include/sasl/md5global.h",
+        "usr/include/sasl/md5.h",
+        "usr/include/sasl/hmac-md5.h",
+        "usr/include/sasl/saslutil.h",
+        "usr/include/sasl/gai.h"
       ],
       "mode": "native-import",
       "module": "saslversion",
       "native_imports": [
         "sasl_version_info"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SecurityHI.framework/Versions/A/Headers/SecurityHI.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SecurityHI.framework/Versions/A/Headers/KeychainHI.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SecurityHI.framework/Versions/A/Headers/URLAccess.h",
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SecurityHI.framework/Versions/A/Headers/SecCertificateSupport.h"
+      ],
+      "mode": "native-import",
+      "module": "securityhi",
+      "native_imports": [
+        "SecDisplayCertificate"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -505,10 +1429,37 @@
         "usr/include/Spatial/SPAngle.h",
         "usr/include/Spatial/Structures.h",
         "usr/include/Spatial/Base.h",
-        "usr/include/Spatial/SPAngleFloat.h",
+        "usr/include/Spatial/Spatial.h",
         "usr/include/Spatial/StructuresFloat.h",
+        "usr/include/Spatial/StucturesPackedFloat.h",
+        "usr/include/Spatial/StructuresPackedDouble.h",
+        "usr/include/Spatial/SPAngleFloat.h",
+        "usr/include/Spatial/SPRotationAxis3D.h",
+        "usr/include/Spatial/SPRotationAxis3DFloat.h",
+        "usr/include/Spatial/SpatialEnumerations.h",
+        "usr/include/Spatial/SPRotation3D.h",
+        "usr/include/Spatial/SPRotation3DFloat.h",
+        "usr/include/Spatial/SPAffineTransform3D.h",
+        "usr/include/Spatial/SPAffineTransform3DFloat.h",
+        "usr/include/Spatial/SPProjectiveTransform3D.h",
+        "usr/include/Spatial/SPProjectiveTransform3DFloat.h",
+        "usr/include/Spatial/SPPoint3D.h",
+        "usr/include/Spatial/SPPoint3DFloat.h",
+        "usr/include/Spatial/SPVector3D.h",
+        "usr/include/Spatial/SPVector3DFloat.h",
+        "usr/include/Spatial/SPRect3D.h",
+        "usr/include/Spatial/SPRect3DFloat.h",
+        "usr/include/Spatial/SPRay3D.h",
+        "usr/include/Spatial/SPRay3DFloat.h",
+        "usr/include/Spatial/SPSize3D.h",
+        "usr/include/Spatial/SPSize3DFloat.h",
+        "usr/include/Spatial/SPPose3D.h",
+        "usr/include/Spatial/SPPose3DFloat.h",
+        "usr/include/Spatial/SPScaledPose3D.h",
+        "usr/include/Spatial/SPScaledPose3DFloat.h",
         "usr/include/Spatial/SPSphericalCoordinates3D.h",
-        "usr/include/Spatial/SPSphericalCoordinates3DFloat.h"
+        "usr/include/Spatial/SPSphericalCoordinates3DFloat.h",
+        "usr/include/Spatial/SpatialTypeConversion.h"
       ],
       "mode": "defined-bridge",
       "module": "spatial",
@@ -519,7 +1470,21 @@
     {
       "defined_symbols": [],
       "included_headers": [
-        "usr/include/sqlite3.h"
+        "System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SpeechRecognition.framework/Versions/A/Headers/SpeechRecognition.h"
+      ],
+      "mode": "native-import",
+      "module": "speechrecognition",
+      "native_imports": [
+        "SRCountItems"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/sqlite3.h",
+        "usr/include/sqlite3ext.h"
       ],
       "mode": "native-import",
       "module": "sqlite",
@@ -534,9 +1499,35 @@
     {
       "defined_symbols": [],
       "included_headers": [
+        "usr/include/rpc/rpc.h",
+        "usr/include/rpc/types.h",
+        "usr/include/rpc/xdr.h",
+        "usr/include/rpc/auth.h",
+        "usr/include/rpc/clnt.h",
+        "usr/include/rpc/rpc_msg.h",
+        "usr/include/rpc/auth_unix.h",
+        "usr/include/rpc/svc.h",
+        "usr/include/rpc/svc_auth.h",
+        "usr/include/rpc/pmap_clnt.h",
+        "usr/include/rpc/pmap_prot.h",
+        "usr/include/rpc/pmap_rmt.h"
+      ],
+      "mode": "native-import",
+      "module": "sunrpc",
+      "native_imports": [
+        "clnt_sperrno"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
         "System/Library/Frameworks/Tcl.framework/Versions/8.5/Headers/tcl.h",
         "System/Library/Frameworks/Tcl.framework/Versions/8.5/Headers/tclDecls.h",
-        "System/Library/Frameworks/Tcl.framework/Versions/8.5/Headers/tclPlatDecls.h"
+        "System/Library/Frameworks/Tcl.framework/Versions/8.5/Headers/tclPlatDecls.h",
+        "System/Library/Frameworks/Tcl.framework/Versions/8.5/Headers/tclTomMath.h",
+        "System/Library/Frameworks/Tcl.framework/Versions/8.5/Headers/tclTomMathDecls.h"
       ],
       "mode": "native-import",
       "module": "tcl",
@@ -551,7 +1542,8 @@
       "included_headers": [
         "usr/include/tidy/tidy.h",
         "usr/include/tidy/platform.h",
-        "usr/include/tidy/tidyenum.h"
+        "usr/include/tidy/tidyenum.h",
+        "usr/include/tidy/buffio.h"
       ],
       "mode": "native-import",
       "module": "tidy",
@@ -559,6 +1551,45 @@
         "tidyCreate",
         "tidyReleaseDate",
         "tidyRelease"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/tk.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/Xlib.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/X.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/Xfuncproto.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/tkIntXlibDecls.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/Xutil.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/tkDecls.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/Xatom.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/cursorfont.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/keysym.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/keysymdef.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/X11/xbytes.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/tkMacOSX.h",
+        "System/Library/Frameworks/Tk.framework/Versions/8.5/Headers/tkPlatDecls.h"
+      ],
+      "mode": "native-import",
+      "module": "tk",
+      "native_imports": [
+        "Tk_GetUid"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "System/Library/Frameworks/TWAIN.framework/Versions/A/Headers/TWAIN.h"
+      ],
+      "mode": "native-import",
+      "module": "twain",
+      "native_imports": [
+        "DSM_Entry"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -586,6 +1617,19 @@
       "native_imports": [
         "xar_iter_new",
         "xar_iter_free"
+      ],
+      "runtime": "not-assessed-by-this-matrix",
+      "status": "generated-compiled-linked"
+    },
+    {
+      "defined_symbols": [],
+      "included_headers": [
+        "usr/include/xcselect.h"
+      ],
+      "mode": "native-import",
+      "module": "xcselect",
+      "native_imports": [
+        "xcselect_host_sdk_path"
       ],
       "runtime": "not-assessed-by-this-matrix",
       "status": "generated-compiled-linked"
@@ -628,7 +1672,18 @@
         "usr/include/libxml/xmlschemastypes.h",
         "usr/include/libxml/schemasInternals.h",
         "usr/include/libxml/HTMLtree.h",
-        "usr/include/libxml/schematron.h"
+        "usr/include/libxml/schematron.h",
+        "usr/include/libxml/DOCBparser.h",
+        "usr/include/libxml/parserInternals.h",
+        "usr/include/libxml/SAX.h",
+        "usr/include/libxml/catalog.h",
+        "usr/include/libxml/debugXML.h",
+        "usr/include/libxml/nanoftp.h",
+        "usr/include/libxml/nanohttp.h",
+        "usr/include/libxml/xinclude.h",
+        "usr/include/libxml/xmlmodule.h",
+        "usr/include/libxml/xpathInternals.h",
+        "usr/include/libxml/xpointer.h"
       ],
       "mode": "native-import",
       "module": "xmltree",
@@ -717,7 +1772,26 @@
       "defined_symbols": [],
       "included_headers": [
         "usr/include/libxslt/xslt.h",
-        "usr/include/libxslt/xsltexports.h"
+        "usr/include/libxslt/xsltexports.h",
+        "usr/include/libxslt/attributes.h",
+        "usr/include/libxslt/xsltInternals.h",
+        "usr/include/libxslt/xsltconfig.h",
+        "usr/include/libxslt/xsltlocale.h",
+        "usr/include/libxslt/numbersInternals.h",
+        "usr/include/libxslt/documents.h",
+        "usr/include/libxslt/extensions.h",
+        "usr/include/libxslt/extra.h",
+        "usr/include/libxslt/functions.h",
+        "usr/include/libxslt/imports.h",
+        "usr/include/libxslt/keys.h",
+        "usr/include/libxslt/namespaces.h",
+        "usr/include/libxslt/pattern.h",
+        "usr/include/libxslt/preproc.h",
+        "usr/include/libxslt/security.h",
+        "usr/include/libxslt/templates.h",
+        "usr/include/libxslt/transform.h",
+        "usr/include/libxslt/variables.h",
+        "usr/include/libxslt/xsltutils.h"
       ],
       "mode": "native-import",
       "module": "xslt",

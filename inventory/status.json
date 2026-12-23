@@ -1,0 +1,6704 @@
+{
+  "frameworks": [
+    {
+      "headers": {
+        "waiting": 28
+      },
+      "modules": [],
+      "name": "ARKit",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 28
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 45
+      },
+      "modules": [],
+      "name": "AVFAudio",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 160
+      },
+      "modules": [],
+      "name": "AVFoundation",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "alias_of": "AVFAudio",
+      "headers": {
+        "platform": 45
+      },
+      "modules": [],
+      "name": "AVFoundation/AVFAudio",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 11
+      },
+      "modules": [],
+      "name": "AVKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 7
+      },
+      "modules": [],
+      "name": "AVRouting",
+      "reasons": {
+        "not-bindable": {
+          "Not available on macOS: the SDK marks its classes API_UNAVAILABLE(macos)": 7
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "Accelerate",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 12
+      },
+      "modules": [],
+      "name": "Accelerate/vImage",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 5,
+        "not-bindable": 1,
+        "platform": 33
+      },
+      "modules": [
+        "newlapack"
+      ],
+      "name": "Accelerate/vecLib",
+      "reasons": {
+        "not-bindable": {
+          "Only macros without a constant value, so cinterop has nothing to declare": 1
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 14
+      },
+      "modules": [],
+      "name": "Accessibility",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "AccessoryAccess",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "Accounts",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "ActivityKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "AdServices",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "AdSupport",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 4,
+        "platform": 16
+      },
+      "modules": [
+        "addressbookc"
+      ],
+      "name": "AddressBook",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "AppIntentsTypeSupport",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 2,
+        "platform": 302
+      },
+      "modules": [],
+      "name": "AppKit",
+      "reasons": {
+        "not-bindable": {
+          "Forwards to a header that another framework already provides": 2
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "AppTrackingTransparency",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "AppleScriptKit",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "AppleScriptObjC",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ApplicationServices",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "ApplicationServices/ATS",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 3,
+        "platform": 6
+      },
+      "modules": [],
+      "name": "ApplicationServices/ATSUI",
+      "reasons": {
+        "not-bindable": {
+          "32-bit only: empty in a 64-bit build": 3
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "alias_of": "ColorSync",
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "ApplicationServices/ColorSync",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "ApplicationServices/ColorSyncLegacy",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "alias_of": "CoreGraphics",
+      "headers": {
+        "platform": 52
+      },
+      "modules": [],
+      "name": "ApplicationServices/CoreGraphics",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "alias_of": "CoreText",
+      "headers": {
+        "platform": 21
+      },
+      "modules": [],
+      "name": "ApplicationServices/CoreText",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 20
+      },
+      "modules": [],
+      "name": "ApplicationServices/HIServices",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "alias_of": "ImageIO",
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "ApplicationServices/ImageIO",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 8
+      },
+      "modules": [],
+      "name": "ApplicationServices/PrintCore",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 8,
+        "platform": 5
+      },
+      "modules": [],
+      "name": "ApplicationServices/QD",
+      "reasons": {
+        "not-bindable": {
+          "32-bit only: empty in a 64-bit build": 8
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ApplicationServices/SpeechSynthesis",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "AudioAccessoryKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 1,
+        "platform": 33
+      },
+      "modules": [
+        "audiounitcarbonview"
+      ],
+      "name": "AudioToolbox",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 2,
+        "platform": 11
+      },
+      "modules": [],
+      "name": "AudioUnit",
+      "reasons": {
+        "not-bindable": {
+          "Forwards to a header that another framework already provides": 1,
+          "Second copy of declarations that another header provides": 1
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "waiting": 15
+      },
+      "modules": [],
+      "name": "AudioVideoBridging",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 15
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 103
+      },
+      "modules": [],
+      "name": "AuthenticationServices",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 13
+      },
+      "modules": [],
+      "name": "AutomaticAssessmentConfiguration",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "AutomaticAssessmentConfiguration/AACClient",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "AutomaticAssessmentConfiguration/AACDependencies",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "waiting": 11
+      },
+      "modules": [],
+      "name": "Automator",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 11
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 16,
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "BackgroundAssets",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 5
+      },
+      "modules": [],
+      "name": "BackgroundTasks",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "waiting": 5
+      },
+      "modules": [],
+      "name": "BrowserEngineCore",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 5
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "waiting": 34
+      },
+      "modules": [],
+      "name": "BrowserEngineKit",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 34
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "BusinessChat",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 12
+      },
+      "modules": [],
+      "name": "CFNetwork",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "waiting": 10
+      },
+      "modules": [],
+      "name": "CalendarStore",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 10
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 24,
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "CallKit",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CarKey",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "Carbon",
+      "reasons": {
+        "not-bindable": {
+          "Forwards to a header that another framework already provides": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 4
+      },
+      "modules": [
+        "commonpanels"
+      ],
+      "name": "Carbon/CommonPanels",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 59
+      },
+      "modules": [
+        "hitoolbox"
+      ],
+      "name": "Carbon/HIToolbox",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 2
+      },
+      "modules": [
+        "carbonhelp"
+      ],
+      "name": "Carbon/Help",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "Carbon/ImageCapture",
+      "reasons": {
+        "not-bindable": {
+          "Forwards to a header that another framework already provides": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "Carbon/Ink",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 9
+      },
+      "modules": [
+        "openscripting"
+      ],
+      "name": "Carbon/OpenScripting",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 4
+      },
+      "modules": [
+        "securityhi"
+      ],
+      "name": "Carbon/SecurityHI",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "speechrecognition"
+      ],
+      "name": "Carbon/SpeechRecognition",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "Charts",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 12
+      },
+      "modules": [],
+      "name": "Cinematic",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 13
+      },
+      "modules": [],
+      "name": "ClassKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "ClassKitUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 54
+      },
+      "modules": [],
+      "name": "CloudKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "Cocoa",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "Collaboration",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "ColorSync",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "Combine",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "waiting": 16
+      },
+      "modules": [],
+      "name": "CompositorServices",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 16
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 16
+      },
+      "modules": [],
+      "name": "ComputeGraph",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 31
+      },
+      "modules": [],
+      "name": "Contacts",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "ContactsUI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CoreAI",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 1,
+        "platform": 7,
+        "waiting": 2
+      },
+      "modules": [
+        "audiodriverplugin"
+      ],
+      "name": "CoreAudio",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 2
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 9
+      },
+      "modules": [],
+      "name": "CoreAudioKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "CoreAudioTypes",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 19
+      },
+      "modules": [],
+      "name": "CoreBluetooth",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 58
+      },
+      "modules": [],
+      "name": "CoreData",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CoreDisplay",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 47
+      },
+      "modules": [],
+      "name": "CoreFoundation",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 52
+      },
+      "modules": [],
+      "name": "CoreGraphics",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CoreHID",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 8
+      },
+      "modules": [],
+      "name": "CoreHaptics",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 25
+      },
+      "modules": [],
+      "name": "CoreImage",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 29
+      },
+      "modules": [],
+      "name": "CoreLocation",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 18
+      },
+      "modules": [],
+      "name": "CoreMIDI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CoreMIDIServer",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 72
+      },
+      "modules": [],
+      "name": "CoreML",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 21
+      },
+      "modules": [],
+      "name": "CoreMedia",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 8,
+        "waiting": 6
+      },
+      "modules": [
+        "coremediaio"
+      ],
+      "name": "CoreMediaIO",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 6
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 37
+      },
+      "modules": [],
+      "name": "CoreMotion",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1,
+        "platform": 1
+      },
+      "modules": [],
+      "name": "CoreServices",
+      "reasons": {
+        "not-bindable": {
+          "Only macros without a constant value, so cinterop has nothing to declare": 1
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 9
+      },
+      "modules": [],
+      "name": "CoreServices/AE",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 48
+      },
+      "modules": [],
+      "name": "CoreServices/CarbonCore",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "CoreServices/DictionaryServices",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "CoreServices/FSEvents",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 10
+      },
+      "modules": [],
+      "name": "CoreServices/LaunchServices",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 6
+      },
+      "modules": [],
+      "name": "CoreServices/Metadata",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 12
+      },
+      "modules": [],
+      "name": "CoreServices/OSServices",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 6
+      },
+      "modules": [],
+      "name": "CoreServices/SearchKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "CoreServices/SharedFileList",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 20
+      },
+      "modules": [],
+      "name": "CoreSpotlight",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 13
+      },
+      "modules": [],
+      "name": "CoreTelephony",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 21
+      },
+      "modules": [],
+      "name": "CoreText",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "CoreTransferable",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 19
+      },
+      "modules": [],
+      "name": "CoreVideo",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 10
+      },
+      "modules": [],
+      "name": "CoreWLAN",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CrashReportExtension",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CreateML",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CreateMLComponents",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "CryptoKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 13
+      },
+      "modules": [],
+      "name": "CryptoTokenKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "dvdplayback"
+      ],
+      "name": "DVDPlayback",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "DataDetection",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "DeclaredAgeRange",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "DeveloperToolsSupport",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "DeviceActivity",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "DeviceCheck",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 6
+      },
+      "modules": [],
+      "name": "DeviceDiscoveryExtension",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 6
+      },
+      "modules": [
+        "directoryservice"
+      ],
+      "name": "DirectoryService",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 14,
+        "waiting": 15
+      },
+      "modules": [
+        "discrecording"
+      ],
+      "name": "DiscRecording",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 15
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "generated": 2,
+        "waiting": 7
+      },
+      "modules": [
+        "discrecordingui"
+      ],
+      "name": "DiscRecordingUI",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 7
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "DiskArbitration",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "DiskImageKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "DockKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 87
+      },
+      "modules": [],
+      "name": "DriverKit",
+      "reasons": {
+        "not-bindable": {
+          "Kernel extension or driver API, not callable from a process": 87
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 19
+      },
+      "modules": [],
+      "name": "EventKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "ExceptionHandling",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "ExecutionPolicy",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 2
+      },
+      "modules": [],
+      "name": "ExtensionFoundation",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 2
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "waiting": 3
+      },
+      "modules": [],
+      "name": "ExtensionKit",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 3
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "ExternalAccessory",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 24
+      },
+      "modules": [],
+      "name": "FSKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "FamilyControls",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 18
+      },
+      "modules": [],
+      "name": "FileProvider",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "FileProviderUI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "FinanceKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "FinanceKitUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "FinderSync",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "ForceFeedback",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1,
+        "platform": 172
+      },
+      "modules": [],
+      "name": "Foundation",
+      "reasons": {
+        "not-bindable": {
+          "Forwards to a header that another framework already provides": 1
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "FoundationModels",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "FoundationModelsCore",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 25
+      },
+      "modules": [],
+      "name": "GLKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 16
+      },
+      "modules": [],
+      "name": "GLUT",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "GSS",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 65
+      },
+      "modules": [],
+      "name": "GameController",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 50
+      },
+      "modules": [],
+      "name": "GameKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "GameSave",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 38
+      },
+      "modules": [],
+      "name": "GameplayKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "GeoToolbox",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "GroupActivities",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "waiting": 96
+      },
+      "modules": [],
+      "name": "HealthKit",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 96
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "not-bindable": 7,
+        "platform": 15
+      },
+      "modules": [],
+      "name": "Hypervisor",
+      "reasons": {
+        "not-bindable": {
+          "Intel-only declarations": 7
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 6
+      },
+      "modules": [
+        "icadevices"
+      ],
+      "name": "ICADevices",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 27
+      },
+      "modules": [],
+      "name": "IOBluetooth",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "waiting": 7
+      },
+      "modules": [],
+      "name": "IOBluetoothUI",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 7
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "generated": 10,
+        "not-bindable": 4,
+        "platform": 130
+      },
+      "modules": [
+        "firewire",
+        "iokitextra"
+      ],
+      "name": "IOKit",
+      "reasons": {
+        "not-bindable": {
+          "32-bit only: empty in a 64-bit build": 1,
+          "Only macros without a constant value, so cinterop has nothing to declare": 1,
+          "Redefines MacTypes.h declarations and cannot be compiled next to them": 2
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 6
+      },
+      "modules": [],
+      "name": "IOSurface",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 16
+      },
+      "modules": [],
+      "name": "IOUSBHost",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "IdentityDocumentServices",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "IdentityDocumentServicesUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 21
+      },
+      "modules": [],
+      "name": "IdentityLookup",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 12
+      },
+      "modules": [],
+      "name": "ImageCaptureCore",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "ImageIO",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "ImagePlayground",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "ImmersiveMediaSupport",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "waiting": 4
+      },
+      "modules": [],
+      "name": "InputMethodKit",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 4
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "waiting": 4
+      },
+      "modules": [],
+      "name": "InstallerPlugins",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 4
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "waiting": 3
+      },
+      "modules": [],
+      "name": "InstantMessage",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 3
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 405
+      },
+      "modules": [],
+      "name": "Intents",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 5
+      },
+      "modules": [],
+      "name": "IntentsUI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "JavaNativeFoundation",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 20
+      },
+      "modules": [],
+      "name": "JavaRuntimeSupport",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 15
+      },
+      "modules": [],
+      "name": "JavaScriptCore",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 12
+      },
+      "modules": [
+        "kerberos"
+      ],
+      "name": "Kerberos",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 1001
+      },
+      "modules": [],
+      "name": "Kernel",
+      "reasons": {
+        "not-bindable": {
+          "Kernel extension or driver API, not callable from a process": 1001
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "KernelManagement",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 2
+      },
+      "modules": [],
+      "name": "LDAP",
+      "reasons": {
+        "not-bindable": {
+          "Forwards to usr/include, which the ldap module binds": 2
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "lsm"
+      ],
+      "name": "LatentSemanticMapping",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "LightweightCodeRequirements",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 6
+      },
+      "modules": [],
+      "name": "LinkPresentation",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "LinkSecurity",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "LiveCommunicationKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 20
+      },
+      "modules": [],
+      "name": "LocalAuthentication",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "LocalAuthenticationEmbeddedUI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 59
+      },
+      "modules": [],
+      "name": "MLCompute",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 23
+      },
+      "modules": [],
+      "name": "MailKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "ManagedApp",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "ManagedAppDistribution",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "ManagedSettings",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 77
+      },
+      "modules": [],
+      "name": "MapKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 61
+      },
+      "modules": [],
+      "name": "Matter",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "MatterSupport",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 8
+      },
+      "modules": [],
+      "name": "MediaAccessibility",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 6
+      },
+      "modules": [],
+      "name": "MediaExtension",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "MediaIntelligence",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "MediaIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 6
+      },
+      "modules": [],
+      "name": "MediaLibrary",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 34
+      },
+      "modules": [],
+      "name": "MediaPlayer",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "MediaToolbox",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "Message",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 96
+      },
+      "modules": [],
+      "name": "Metal",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "waiting": 10
+      },
+      "modules": [],
+      "name": "MetalFX",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 10
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 5
+      },
+      "modules": [],
+      "name": "MetalKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 3
+      },
+      "modules": [],
+      "name": "MetalPerformancePrimitives",
+      "reasons": {
+        "not-bindable": {
+          "Metal shader language, not C": 3
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "MetalPerformanceShaders",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSBenchmarkLoop",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 11
+      },
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSCore",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1,
+        "platform": 4
+      },
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSFunctions",
+      "reasons": {
+        "not-bindable": {
+          "Metal shader language, not C": 1
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSHost",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 20
+      },
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSImage",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 9
+      },
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSMatrix",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 10
+      },
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSNDArray",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 33
+      },
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSNeuralNetwork",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 11
+      },
+      "modules": [],
+      "name": "MetalPerformanceShaders/MPSRayIntersector",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 43
+      },
+      "modules": [],
+      "name": "MetalPerformanceShadersGraph",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 35
+      },
+      "modules": [],
+      "name": "MetricKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 21
+      },
+      "modules": [],
+      "name": "ModelIO",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 8
+      },
+      "modules": [],
+      "name": "MultipeerConnectivity",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "MusicKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "MusicUnderstanding",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 11
+      },
+      "modules": [],
+      "name": "NaturalLanguage",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1,
+        "platform": 9
+      },
+      "modules": [],
+      "name": "NearbyInteraction",
+      "reasons": {
+        "not-bindable": {
+          "Not available on macOS: the header is empty for this target": 1
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 3
+      },
+      "modules": [
+        "netfs"
+      ],
+      "name": "NetFS",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 32
+      },
+      "modules": [],
+      "name": "Network",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 62
+      },
+      "modules": [],
+      "name": "NetworkExtension",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 5
+      },
+      "modules": [],
+      "name": "NotificationCenter",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "NowPlaying",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "waiting": 6
+      },
+      "modules": [],
+      "name": "OSAKit",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 6
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 10
+      },
+      "modules": [],
+      "name": "OSLog",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 5
+      },
+      "modules": [
+        "openal"
+      ],
+      "name": "OpenAL",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 8
+      },
+      "modules": [
+        "opencl"
+      ],
+      "name": "OpenCL",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 1,
+        "platform": 11
+      },
+      "modules": [],
+      "name": "OpenDirectory",
+      "reasons": {
+        "not-bindable": {
+          "Forwards to a header that another framework already provides": 1
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "OpenDirectory/CFOpenDirectory",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 4,
+        "not-bindable": 2,
+        "platform": 13
+      },
+      "modules": [
+        "openglcontext"
+      ],
+      "name": "OpenGL",
+      "reasons": {
+        "not-bindable": {
+          "Only macros without a constant value, so cinterop has nothing to declare": 2
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 6
+      },
+      "modules": [
+        "pcsc"
+      ],
+      "name": "PCSC",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 33
+      },
+      "modules": [],
+      "name": "PDFKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 23
+      },
+      "modules": [],
+      "name": "PHASE",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "PaperKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 5
+      },
+      "modules": [],
+      "name": "ParavirtualizedGraphics",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 2,
+        "platform": 65
+      },
+      "modules": [],
+      "name": "PassKit",
+      "reasons": {
+        "not-bindable": {
+          "Not available on macOS: the header is empty for this target": 2
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 17
+      },
+      "modules": [],
+      "name": "PencilKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "PermissionKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 36
+      },
+      "modules": [],
+      "name": "Photos",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 14,
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "PhotosUI",
+      "reasons": {
+        "waiting": {
+          "New in SDK 27.3, while CI generates against 27.2": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "PreferencePanes",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "ProximityReaderStub",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 6
+      },
+      "modules": [],
+      "name": "PushKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 9
+      },
+      "modules": [],
+      "name": "PushToTalk",
+      "reasons": {
+        "not-bindable": {
+          "Not available on macOS: the header is empty for this target": 9
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "QTKit",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "Quartz",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 17
+      },
+      "modules": [],
+      "name": "Quartz/ImageKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "alias_of": "PDFKit",
+      "headers": {
+        "platform": 33
+      },
+      "modules": [],
+      "name": "Quartz/PDFKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 13
+      },
+      "modules": [],
+      "name": "Quartz/QuartzComposer",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "Quartz/QuartzFilters",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "alias_of": "QuickLookUI",
+      "headers": {
+        "platform": 8
+      },
+      "modules": [],
+      "name": "Quartz/QuickLookUI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 27,
+        "platform": 32
+      },
+      "modules": [],
+      "name": "QuartzCore",
+      "reasons": {
+        "not-bindable": {
+          "Forwards to a header that another framework already provides": 14,
+          "Second copy of declarations that another header provides": 13
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 5
+      },
+      "modules": [],
+      "name": "QuickLook",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 9
+      },
+      "modules": [],
+      "name": "QuickLookThumbnailing",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 8
+      },
+      "modules": [],
+      "name": "QuickLookUI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "RealityFoundation",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 7
+      },
+      "modules": [],
+      "name": "RealityKit",
+      "reasons": {
+        "not-bindable": {
+          "Metal shader language, not C": 7
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "RelevanceKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "ReplayKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 22,
+        "not-bindable": 3
+      },
+      "modules": [
+        "ruby"
+      ],
+      "name": "Ruby",
+      "reasons": {
+        "not-bindable": {
+          "Internal to the Ruby JIT; the header stops with #error": 3
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 20
+      },
+      "modules": [],
+      "name": "SafariServices",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "SafetyKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 41
+      },
+      "modules": [],
+      "name": "SceneKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 10
+      },
+      "modules": [],
+      "name": "ScreenCaptureKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "ScreenSaver",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "ScreenTime",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "ScriptingBridge",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 82,
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "Security",
+      "reasons": {
+        "waiting": {
+          "New in SDK 27.3, while CI generates against 27.2": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "SecurityFoundation",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 10
+      },
+      "modules": [],
+      "name": "SecurityInterface",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "SecurityUI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "SensitiveContentAnalysis",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 31
+      },
+      "modules": [],
+      "name": "SensorKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 4
+      },
+      "modules": [],
+      "name": "ServiceManagement",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "waiting": 17
+      },
+      "modules": [],
+      "name": "SharedWithYou",
+      "reasons": {
+        "waiting": {
+          "New in SDK 27.3, while CI generates against 27.2": 2,
+          "Objective-C: waiting for the Natigen objc driver (T19)": 15
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "waiting": 15
+      },
+      "modules": [],
+      "name": "SharedWithYouCore",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 15
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 14
+      },
+      "modules": [],
+      "name": "ShazamKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 5
+      },
+      "modules": [],
+      "name": "Social",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 10
+      },
+      "modules": [],
+      "name": "SoundAnalysis",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "SpatialPreview",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 12
+      },
+      "modules": [],
+      "name": "Speech",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 42
+      },
+      "modules": [],
+      "name": "SpriteKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "StateReporting",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "StickerFoundation",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 2
+      },
+      "modules": [],
+      "name": "StickerKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 2
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 27
+      },
+      "modules": [],
+      "name": "StoreKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "SuggestedActions",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "SwiftData",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 2
+      },
+      "modules": [],
+      "name": "SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 2
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 2
+      },
+      "modules": [],
+      "name": "SwiftUICore",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 2
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "Symbols",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "waiting": 14
+      },
+      "modules": [],
+      "name": "SyncServices",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 14
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "System",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 15
+      },
+      "modules": [],
+      "name": "SystemConfiguration",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "SystemExtensions",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "twain"
+      ],
+      "name": "TWAIN",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "TabularData",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 5
+      },
+      "modules": [
+        "tcl"
+      ],
+      "name": "Tcl",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "TelephonyMessagingKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 3,
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "ThreadNetwork",
+      "reasons": {
+        "waiting": {
+          "New in SDK 27.3, while CI generates against 27.2": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "TipKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 14
+      },
+      "modules": [
+        "tk"
+      ],
+      "name": "Tk",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "Translation",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "USDKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 7
+      },
+      "modules": [],
+      "name": "UniformTypeIdentifiers",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 17
+      },
+      "modules": [],
+      "name": "UserNotifications",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "UserNotificationsUI",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "vda"
+      ],
+      "name": "VideoDecodeAcceleration",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 17
+      },
+      "modules": [],
+      "name": "VideoSubscriberAccount",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 34
+      },
+      "modules": [],
+      "name": "VideoToolbox",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 140
+      },
+      "modules": [],
+      "name": "Virtualization",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 53
+      },
+      "modules": [],
+      "name": "Vision",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 2
+      },
+      "modules": [],
+      "name": "VisionKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 2
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "VisualIntelligence",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "WeatherKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 221
+      },
+      "modules": [],
+      "name": "WebKit",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "WebKit/WebCore",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "WebKit/WebKitLegacy",
+      "reasons": {
+        "not-bindable": {
+          "The SDK ships no public header, only a link stub or an umbrella folder": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "WiFiAware",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "not-bindable": 2
+      },
+      "modules": [],
+      "name": "WidgetKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift glue: the header only imports other frameworks, the API is Swift-only": 2
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "WorkoutKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift-only framework without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_ARKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_AVKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_AppIntents_AppKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_AppIntents_HealthKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_AppIntents_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_AuthenticationServices_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_CompositorServices_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_Contacts_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_CoreData_CloudKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_CoreSpotlight_FoundationModels",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_DataDetection_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_DeviceActivity_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_FinanceKit_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_FoundationModels_AppKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_FoundationModels_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_GeoToolbox_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_GroupActivities_AppKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_Intents_TipKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_LinkPresentation_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_LocalAuthentication_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_LocationEssentials",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_ManagedAppDistribution_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_MapKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_MediaIntents_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_MediaPlayer_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_MusicKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_NowPlaying_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_PassKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_PermissionKit_AppKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_PermissionKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_PhotosUI_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_PhotosUI_WidgetKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_Photos_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_QuickLook_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_RealityKit_ComputeGraph",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_RealityKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_SceneKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_ScreenCaptureKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_SharedWithYou_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_SpatialPreview_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_SpatialPreview_USDKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_SpriteKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_StoreKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_SwiftData_CoreData",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_SwiftData_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_Translation_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_USDKit_RealityKit",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_UserNotifications_AppIntents",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_Vision_FoundationModels",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_WebKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {},
+      "modules": [],
+      "name": "_WorkoutKit_SwiftUI",
+      "reasons": {
+        "not-bindable": {
+          "Swift overlay module without a C or Objective-C header": 0
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 10
+      },
+      "modules": [],
+      "name": "iTunesLibrary",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "alias_of": "Accelerate/vecLib",
+      "headers": {
+        "generated": 5,
+        "not-bindable": 1,
+        "platform": 33
+      },
+      "modules": [
+        "newlapack"
+      ],
+      "name": "vecLib",
+      "reasons": {
+        "not-bindable": {
+          "Only macros without a constant value, so cinterop has nothing to declare": 1
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "vmnet",
+      "reasons": {},
+      "status": "platform"
+    }
+  ],
+  "schema": 1,
+  "scope": "Final binding status by header; generated means the whole header went through cinterop, not that every call was run",
+  "sdk": "27.3",
+  "standalone": [
+    {
+      "headers": {
+        "generated": 19
+      },
+      "modules": [
+        "applearchive"
+      ],
+      "name": "AppleArchive",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "appleexr"
+      ],
+      "name": "AppleEXR.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "AppleTextureEncoder.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "AssertMacros.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "Availability.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "AvailabilityInternal.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "AvailabilityInternalLegacy.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "AvailabilityMacros.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "AvailabilityVersions.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "Block.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 8
+      },
+      "modules": [],
+      "name": "CommonCrypto",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ConditionalMacros.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 5
+      },
+      "modules": [
+        "endpointsecurity"
+      ],
+      "name": "EndpointSecurity",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "MacTypes.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "NSSystemDirectories.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 34
+      },
+      "modules": [
+        "spatial"
+      ],
+      "name": "Spatial",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "SystemHealthClient.h",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "waiting": 1
+      },
+      "modules": [],
+      "name": "SystemHealthManager.h",
+      "reasons": {
+        "waiting": {
+          "Objective-C: waiting for the Natigen objc driver (T19)": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "TargetConditionals.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "Xplugin.h",
+      "reasons": {
+        "not-bindable": {
+          "Needs a source file that the SDK does not ship": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "aio.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "aliasdb.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "alloca.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 116
+      },
+      "modules": [],
+      "name": "apache2",
+      "reasons": {
+        "not-bindable": {
+          "Plug-in API of a host program; no linkable library exports it": 116
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 76
+      },
+      "modules": [
+        "apr"
+      ],
+      "name": "apr-1",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ar.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 18,
+        "platform": 1
+      },
+      "modules": [],
+      "name": "architecture",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 18
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 4,
+        "platform": 6
+      },
+      "modules": [],
+      "name": "arm",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 4
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1,
+        "platform": 1
+      },
+      "modules": [],
+      "name": "arm64",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 1
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 4,
+        "platform": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "arpa",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "asl.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "assert.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "atm",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "bank",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "bitstring.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "bootparams.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "bootstrap.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 9,
+        "platform": 3
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "bsm",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "bzlib.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 18
+      },
+      "modules": [],
+      "name": "c++",
+      "reasons": {
+        "not-bindable": {
+          "C++ library header": 18
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "cache.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "cache_callbacks.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "checkint.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "com_err.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "complex.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "compression.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "copyfile.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "corpses",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "cpio.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "crt_externs.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ctype.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 5,
+        "platform": 10
+      },
+      "modules": [
+        "cupsextra"
+      ],
+      "name": "cups",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 11
+      },
+      "modules": [
+        "curl"
+      ],
+      "name": "curl",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "curses.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "db.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "default_pager",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1,
+        "platform": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "device",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "dirent.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "disktab.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1,
+        "platform": 14
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "dispatch",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "dlfcn.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "dns.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "dns_sd.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "dns_util.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "dtrace.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "editline"
+      ],
+      "name": "editline",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "err.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "errno.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "eti.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "execinfo.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "expat.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "expat_config.h",
+      "reasons": {
+        "not-bindable": {
+          "Only macros of the compiler or the C standard": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "expat_external.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "fcntl.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "fenv.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 4,
+        "not-bindable": 2
+      },
+      "modules": [
+        "ffi"
+      ],
+      "name": "ffi",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 2
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "float.h",
+      "reasons": {
+        "not-bindable": {
+          "Only macros of the compiler or the C standard": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "fmtmsg.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "fnmatch.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "form.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "fsproperties.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "fstab.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "fts.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "fts_compat.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "fts_new.h",
+      "reasons": {
+        "not-bindable": {
+          "Repeats the declarations of a newer header": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ftw.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "get_compat.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "gethostuuid.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "getopt.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "glob.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "grp.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 2,
+        "platform": 1
+      },
+      "modules": [
+        "gssapi"
+      ],
+      "name": "gssapi",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "gssapi.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 3
+      },
+      "modules": [],
+      "name": "hfs",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "histedit.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 3
+      },
+      "modules": [
+        "hvf"
+      ],
+      "name": "hvf",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 10
+      },
+      "modules": [],
+      "name": "i386",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 10
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "iconv.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ifaddrs.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "rdma"
+      ],
+      "name": "infiniband",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "inttypes.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "iso646.h",
+      "reasons": {
+        "not-bindable": {
+          "Only macros of the compiler or the C standard": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 2,
+        "platform": 2
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "kern",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 2,
+        "platform": 1
+      },
+      "modules": [
+        "gssapi"
+      ],
+      "name": "krb5",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "krb5.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "langinfo.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "launch.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "lber.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "lber_types.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "ldap"
+      ],
+      "name": "ldap.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ldap_cdefs.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "ldap"
+      ],
+      "name": "ldap_features.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "ldapschema"
+      ],
+      "name": "ldap_schema.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "ldaputf8"
+      ],
+      "name": "ldap_utf8.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ldif.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 2
+      },
+      "modules": [],
+      "name": "libDER",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "libc.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "libcharset.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 3
+      },
+      "modules": [
+        "exslt"
+      ],
+      "name": "libexslt",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "libgen.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 4,
+        "not-bindable": 2,
+        "platform": 8
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "libkern",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 2
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "managedconfigurationfiles"
+      ],
+      "name": "libmanagedconfigurationfiles.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "libproc.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "libunwind.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 47
+      },
+      "modules": [
+        "xmltree"
+      ],
+      "name": "libxml",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 21
+      },
+      "modules": [
+        "xslt"
+      ],
+      "name": "libxslt",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "limits.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "localcharset.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "locale.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 25,
+        "not-bindable": 25,
+        "platform": 79
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "mach",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 23,
+          "Needs a source file that the SDK does not ship": 1,
+          "Repeats the declarations of a newer header": 1
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 17,
+        "platform": 1
+      },
+      "modules": [
+        "fat",
+        "macho"
+      ],
+      "name": "mach-o",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 1,
+        "platform": 7
+      },
+      "modules": [],
+      "name": "mach_debug",
+      "reasons": {
+        "not-bindable": {
+          "Only includes other headers": 1
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 4,
+        "platform": 5
+      },
+      "modules": [],
+      "name": "machine",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 4
+        }
+      },
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "malloc",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "math.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "membership.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "memory.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "menu"
+      ],
+      "name": "menu.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "not-bindable": 3
+      },
+      "modules": [],
+      "name": "miscfs",
+      "reasons": {
+        "not-bindable": {
+          "Kernel declarations; user processes cannot link them": 3
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "monetary.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "monitor.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "mpool.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "nameser.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "nc_tparm.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ncurses_dll.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ndbm.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 12,
+        "platform": 7
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "net",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 131,
+        "not-bindable": 60
+      },
+      "modules": [
+        "netsnmp"
+      ],
+      "name": "net-snmp",
+      "reasons": {
+        "not-bindable": {
+          "Configuration macros for another operating system or an older one": 58,
+          "Needs a source file that the SDK does not ship": 2
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "netdb.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 13,
+        "platform": 9
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "netinet",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 8,
+        "platform": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "netinet6",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "netkey",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "networkext",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 4
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "nfs",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "nl_types.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "nlist.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "notify.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "notify_keys.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ntsid.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1,
+        "platform": 16
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "objc",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 9
+      },
+      "modules": [
+        "odmodule"
+      ],
+      "name": "odmodule",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 5,
+        "not-bindable": 1,
+        "platform": 16,
+        "waiting": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "os",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 1
+        },
+        "waiting": {
+          "New in SDK 27.3, while CI generates against 27.2": 1
+        }
+      },
+      "status": "waiting"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "panel.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "paths.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 7,
+        "platform": 8
+      },
+      "modules": [
+        "pcapextra"
+      ],
+      "name": "pcap",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "pcap-bpf.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "pcap-namedb.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "pcap.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 8
+      },
+      "modules": [],
+      "name": "pexpert",
+      "reasons": {
+        "not-bindable": {
+          "Kernel declarations; user processes cannot link them": 8
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "poll.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "printerdb.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "printf.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "profile.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 4
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "protocols",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 4,
+        "platform": 4
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "pthread",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "pwd.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ranlib.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "readpassphrase.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "regex.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "removefile.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "resolv.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 12
+      },
+      "modules": [
+        "sunrpc"
+      ],
+      "name": "rpc",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 16,
+        "not-bindable": 1
+      },
+      "modules": [
+        "rpcsvc"
+      ],
+      "name": "rpcsvc",
+      "reasons": {
+        "not-bindable": {
+          "Repeats the declarations of a newer header": 1
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "rune.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "runetype.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "sandbox.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 8
+      },
+      "modules": [
+        "saslversion"
+      ],
+      "name": "sasl",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "search.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 8
+      },
+      "modules": [
+        "darwin",
+        "pam"
+      ],
+      "name": "security",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "semaphore.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 4,
+        "not-bindable": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "servers",
+      "reasons": {
+        "not-bindable": {
+          "Its key_t conflicts with sys/types.h": 1
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "setjmp.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "sgtty.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "signal.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 16
+      },
+      "modules": [],
+      "name": "simd",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "slapi-plugin.h",
+      "reasons": {
+        "not-bindable": {
+          "Plug-in API of a host program; no linkable library exports it": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "spawn.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "sqlite"
+      ],
+      "name": "sqlite3.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "sqlite"
+      ],
+      "name": "sqlite3ext.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "stab.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "standards.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "stddef.h",
+      "reasons": {
+        "not-bindable": {
+          "Only macros of the compiler or the C standard": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "stdint.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "stdio.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "stdlib.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "strhash.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "string.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "string_x86.h",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "stringlist.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "strings.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "struct.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 61,
+        "not-bindable": 5,
+        "platform": 62
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "sys",
+      "reasons": {
+        "not-bindable": {
+          "Kernel declarations; user processes cannot link them": 5
+        }
+      },
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "sysdir.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "sysexits.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "syslog.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "tar.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "term.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "term_entry.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "termcap.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "termios.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "tgmath.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "tic.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 4
+      },
+      "modules": [
+        "tidy"
+      ],
+      "name": "tidy",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "time.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "timeconv.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "timingsafe.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ttyent.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "tzfile.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "ucontext.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "ulimit.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "unctrl.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 23
+      },
+      "modules": [
+        "icu"
+      ],
+      "name": "unicode",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "unistd.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "unwind.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "unwind_arm_ehabi.h",
+      "reasons": {
+        "not-bindable": {
+          "Intel, 32-bit or assembler details without declarations for arm64 processes": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "unwind_itanium.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "usbuf.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "util.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "utime.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "utmp.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "utmpx.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "uuid",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "not-bindable": 1
+      },
+      "modules": [],
+      "name": "vfs",
+      "reasons": {
+        "not-bindable": {
+          "Kernel declarations; user processes cannot link them": 1
+        }
+      },
+      "status": "not-bindable"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "vis.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "darwin"
+      ],
+      "name": "voucher",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "vproc.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "wchar.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "wctype.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "wordexp.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "xar"
+      ],
+      "name": "xar",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "xattr_flags.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "generated": 1
+      },
+      "modules": [
+        "xcselect"
+      ],
+      "name": "xcselect.h",
+      "reasons": {},
+      "status": "generated"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "xlocale.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 11
+      },
+      "modules": [],
+      "name": "xpc",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "zconf.h",
+      "reasons": {},
+      "status": "platform"
+    },
+    {
+      "headers": {
+        "platform": 1
+      },
+      "modules": [],
+      "name": "zlib.h",
+      "reasons": {},
+      "status": "platform"
+    }
+  ],
+  "summary": {
+    "frameworks": {
+      "headers": {
+        "generated": 219,
+        "not-bindable": 1209,
+        "platform": 4710,
+        "waiting": 335
+      },
+      "rows": 383,
+      "status": {
+        "generated": 26,
+        "not-bindable": 140,
+        "platform": 188,
+        "waiting": 29
+      }
+    },
+    "standalone": {
+      "headers": {
+        "generated": 651,
+        "not-bindable": 290,
+        "platform": 471,
+        "waiting": 3
+      },
+      "rows": 256,
+      "status": {
+        "generated": 61,
+        "not-bindable": 15,
+        "platform": 177,
+        "waiting": 3
+      }
+    }
+  }
+}

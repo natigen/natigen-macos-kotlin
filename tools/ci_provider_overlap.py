@@ -7,15 +7,7 @@ from pathlib import Path
 import re
 import zipfile
 
-
-def identity(path):
-    if path.startswith('usr/include/'):
-        return ('standalone', 'usr/include', path.removeprefix('usr/include/'))
-    if path.startswith('System/Library/Frameworks/') and '/Headers/' in path:
-        owner = '/'.join(re.findall(r'(?:^|/)([^/]+)\.framework/', path))
-        if owner:
-            return ('framework', owner, path.rsplit('/Headers/', 1)[1])
-    return None
+from header_identity import sdk_header_identity as identity
 
 
 def fields(text):

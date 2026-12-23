@@ -12,6 +12,14 @@
     "header": "pcsclite.h",
     "link_symbols": [
       "pcsc_stringify_error"
+    ],
+    "headers": [
+      "pcsclite.h",
+      "wintypes.h",
+      "winscard.h",
+      "mscdefines.h",
+      "musclecard.h",
+      "PCSC.h"
     ]
   },
   "openal": {
@@ -19,6 +27,13 @@
     "header": "al.h",
     "link_symbols": [
       "alGetError"
+    ],
+    "headers": [
+      "al.h",
+      "MacOSX_OALExtensions.h",
+      "OpenAL.h",
+      "alc.h",
+      "alut.h"
     ]
   },
   "opencl": {
@@ -26,6 +41,19 @@
     "header": "cl.h",
     "link_symbols": [
       "clGetPlatformIDs"
+    ],
+    "headers": [
+      "cl.h",
+      "opencl.h",
+      "cl_platform.h",
+      "cl_ext.h",
+      "cl_gl.h",
+      "cl_gl_ext.h",
+      "gcl.h",
+      "gcl_priv.h"
+    ],
+    "compiler_opts": [
+      "-fblocks"
     ]
   },
   "discrecording": {
@@ -33,6 +61,22 @@
     "header": "DRCoreBurn.h",
     "link_symbols": [
       "DRBurnGetTypeID"
+    ],
+    "headers": [
+      "DRCoreBurn.h",
+      "DRContentFile.h",
+      "DRContentFolder.h",
+      "DRContentObject.h",
+      "DRContentProperties.h",
+      "DRContentTrack.h",
+      "DRCoreCDText.h",
+      "DRCoreDevice.h",
+      "DRCoreErase.h",
+      "DRCoreErrors.h",
+      "DRCoreNotifications.h",
+      "DRCoreObject.h",
+      "DRCoreStatus.h",
+      "DRCoreTrack.h"
     ]
   },
   "ldap": {
@@ -44,6 +88,10 @@
     ],
     "link_symbols": [
       "ldap_err2string"
+    ],
+    "headers": [
+      "ldap.h",
+      "ldap_features.h"
     ]
   },
   "kerberos": {
@@ -51,6 +99,20 @@
     "header": "krb5.h",
     "link_symbols": [
       "krb5_string_to_deltat"
+    ],
+    "headers": [
+      "krb5.h",
+      "Kerberos.h",
+      "CredentialsCache.h",
+      "CredentialsCache2.h",
+      "KerberosLogin.h",
+      "com_err.h",
+      "gssapi.h",
+      "gssapi_generic.h",
+      "gssapi_krb5.h",
+      "locate_plugin.h",
+      "preauth_plugin.h",
+      "profile.h"
     ]
   },
   "tcl": {
@@ -58,6 +120,13 @@
     "header": "tcl.h",
     "link_symbols": [
       "Tcl_GetVersion"
+    ],
+    "headers": [
+      "tcl.h",
+      "tclDecls.h",
+      "tclPlatDecls.h",
+      "tclTomMath.h",
+      "tclTomMathDecls.h"
     ]
   },
   "directoryservice": {
@@ -65,6 +134,14 @@
     "header": "DirServicesUtils.h",
     "link_symbols": [
       "dsCopyDirStatusName"
+    ],
+    "headers": [
+      "DirServicesUtils.h",
+      "DirServices.h",
+      "DirServicesConst.h",
+      "DirServicesCustom.h",
+      "DirServicesTypes.h",
+      "DirectoryService.h"
     ]
   },
   "hitoolbox": {
@@ -76,6 +153,67 @@
     ],
     "link_symbols": [
       "GetCurrentEventTime"
+    ],
+    "headers": [
+      "CarbonEventsCore.h",
+      "HIToolbox.h",
+      "AEInteraction.h",
+      "Appearance.h",
+      "CarbonEvents.h",
+      "ControlDefinitions.h",
+      "Controls.h",
+      "Dialogs.h",
+      "Drag.h",
+      "Events.h",
+      "HIAccessibility.h",
+      "HIArchive.h",
+      "HIButtonViews.h",
+      "HIClockView.h",
+      "HICocoaView.h",
+      "HIComboBox.h",
+      "HIContainerViews.h",
+      "HIDataBrowser.h",
+      "HIDisclosureViews.h",
+      "HIGeometry.h",
+      "HIImageViews.h",
+      "HILittleArrows.h",
+      "HIMenuView.h",
+      "HIObject.h",
+      "HIPopupButton.h",
+      "HIProgressViews.h",
+      "HIRelevanceBar.h",
+      "HIScrollView.h",
+      "HISearchField.h",
+      "HISegmentedView.h",
+      "HISeparator.h",
+      "HISlider.h",
+      "HITabbedView.h",
+      "HITextLengthFilter.h",
+      "HITextUtils.h",
+      "HITextViews.h",
+      "HITheme.h",
+      "HIToolbar.h",
+      "HIToolboxDebugging.h",
+      "HIView.h",
+      "HIWindowViews.h",
+      "IBCarbonRuntime.h",
+      "IMKInputSession.h",
+      "Keyboards.h",
+      "Lists.h",
+      "MacApplication.h",
+      "MacHelp.h",
+      "MacTextEditor.h",
+      "MacWindows.h",
+      "Menus.h",
+      "Notification.h",
+      "Scrap.h",
+      "TSMTE.h",
+      "TextEdit.h",
+      "TextInputSources.h",
+      "TextServices.h",
+      "Translation.h",
+      "TranslationExtensions.h",
+      "TypeSelect.h"
     ]
   },
   "coremediaio": {
@@ -84,6 +222,16 @@
     "link_symbols": [
       "CMIOSampleBufferCreateNoDataMarker",
       "CMIOSampleBufferGetSequenceNumber"
+    ],
+    "headers": [
+      "CMIOSampleBuffer.h",
+      "CMIOHardware.h",
+      "CMIOHardwareControl.h",
+      "CMIOHardwareDevice.h",
+      "CMIOHardwareObject.h",
+      "CMIOHardwarePlugIn.h",
+      "CMIOHardwareStream.h",
+      "CMIOHardwareSystem.h"
     ]
   },
   "vda": {
@@ -101,6 +249,11 @@
     ],
     "link_symbols": [
       "NetFSCopyURLForRemountingVolume"
+    ],
+    "headers": [
+      "NetFS.h",
+      "NetFSPlugin.h",
+      "NetFSUtil.h"
     ]
   },
   "sqlite": {
@@ -114,273 +267,10 @@
       "sqlite3_libversion_number",
       "sqlite3_open",
       "sqlite3_close"
-    ]
-  },
-  "xslt": {
-    "framework": "libxslt",
-    "header": "libxslt/xslt.h",
-    "header_root": "sdk_include",
-    "sdk_include_dirs": [
-      "libxml2"
-    ],
-    "linker_opts": [
-      "-lxslt"
-    ],
-    "link_symbols": [
-      "xsltLibxsltVersion"
-    ]
-  },
-  "editline": {
-    "framework": "libedit",
-    "header": "editline/readline.h",
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-ledit"
-    ],
-    "link_symbols": [
-      "rl_library_version"
-    ]
-  },
-  "menu": {
-    "framework": "libmenu",
-    "header": "menu.h",
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-lmenu"
-    ],
-    "link_symbols": [
-      "new_item",
-      "item_name",
-      "item_description",
-      "free_item"
-    ]
-  },
-  "applearchive": {
-    "framework": "AppleArchive",
-    "header": "AppleArchive/AppleArchive.h",
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-lAppleArchive"
-    ],
-    "link_symbols": [
-      "AAHeaderCreate",
-      "AAHeaderDestroy",
-      "AAHeaderGetFieldCount",
-      "AAHeaderGetPayloadSize"
-    ]
-  },
-  "tidy": {
-    "framework": "libtidy",
-    "header": "tidy/tidy.h",
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-ltidy"
-    ],
-    "link_symbols": [
-      "tidyCreate",
-      "tidyReleaseDate",
-      "tidyRelease"
-    ]
-  },
-  "exslt": {
-    "framework": "libexslt",
-    "header": "libexslt/exslt.h",
-    "header_root": "sdk_include",
-    "sdk_include_dirs": [
-      "libxml2"
-    ],
-    "linker_opts": [
-      "-lexslt"
-    ],
-    "link_symbols": [
-      "exsltLibexsltVersion"
-    ]
-  },
-  "curl": {
-    "framework": "libcurl",
-    "header": "curl/curl.h",
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-lcurl"
-    ],
-    "link_symbols": [
-      "curl_version"
-    ]
-  },
-  "icu": {
-    "framework": "ICU",
-    "header": "unicode/uversion.h",
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-licucore"
-    ],
-    "link_symbols": [
-      "u_getVersion",
-      "u_versionToString",
-      "u_toupper",
-      "u_strlen",
-      "u_strToUpper",
-      "uregex_open",
-      "uregex_setText",
-      "uregex_matches",
-      "uregex_close"
     ],
     "headers": [
-      "unicode/uversion.h",
-      "unicode/uchar.h",
-      "unicode/ustring.h",
-      "unicode/uregex.h"
-    ]
-  },
-  "ffi": {
-    "framework": "libffi",
-    "header": "ffi/ffi.h",
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-lffi"
-    ],
-    "link_symbols": [
-      "ffi_prep_cif",
-      "ffi_type_void"
-    ]
-  },
-  "apr": {
-    "framework": "APR/APR-util",
-    "header": "apr-1/apu_version.h",
-    "headers": [
-      "apr-1/apu_version.h",
-      "apr-1/apr_base64.h",
-      "apr-1/apr_fnmatch.h",
-      "apr-1/apr_date.h",
-      "apr-1/apr_cstr.h",
-      "apr-1/apr_escape.h",
-      "apr-1/apr_strmatch.h",
-      "apr-1/apr_strings.h",
-      "apr-1/apr_hash.h",
-      "apr-1/apr_uuid.h",
-      "apr-1/apr_atomic.h",
-      "apr-1/apr_xlate.h",
-      "apr-1/apr_xml.h",
-      "apr-1/apr_queue.h",
-      "apr-1/apr_getopt.h"
-    ],
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-lapr-1",
-      "-laprutil-1"
-    ],
-    "link_symbols": [
-      "apr_version_string",
-      "apu_version_string",
-      "apr_base64_encode_len",
-      "apr_base64_encode",
-      "apr_base64_decode_len",
-      "apr_base64_decode",
-      "apr_fnmatch",
-      "apr_date_parse_http",
-      "apr_cstr_casecmp",
-      "apr_cstr_atoi64",
-      "apr_escape_entity",
-      "apr_initialize",
-      "apr_terminate",
-      "apr_pool_create_ex",
-      "apr_pool_destroy",
-      "apr_strmatch_precompile",
-      "apr_strnatcmp",
-      "apr_strnatcasecmp",
-      "apr_hash_make",
-      "apr_hash_set",
-      "apr_hash_get",
-      "apr_hash_count",
-      "apr_uuid_parse",
-      "apr_uuid_format",
-      "apr_atomic_init",
-      "apr_atomic_read32",
-      "apr_atomic_set32",
-      "apr_atomic_add32",
-      "apr_atomic_inc32",
-      "apr_atomic_dec32",
-      "apr_xlate_open",
-      "apr_xlate_conv_buffer",
-      "apr_xlate_close",
-      "apr_xml_parser_create",
-      "apr_xml_parser_feed",
-      "apr_xml_parser_done",
-      "apr_queue_create",
-      "apr_queue_trypush",
-      "apr_queue_trypop",
-      "apr_queue_size",
-      "apr_getopt_init",
-      "apr_getopt"
-    ]
-  },
-  "macho": {
-    "framework": "Mach-O utilities",
-    "header": "mach-o/utils.h",
-    "header_root": "sdk_include",
-    "linker_opts": [],
-    "link_symbols": [
-      "macho_cpu_type_for_arch_name"
-    ]
-  },
-  "fat": {
-    "framework": "Mach-O fat layout",
-    "header": "mach-o/fat.h",
-    "header_root": "sdk_include",
-    "linker_opts": [],
-    "link_mode": "layout-only",
-    "defined_symbols": [
-      "kfun:dev.pyrlyn.macos.fat#layoutMatches(){}kotlin.Boolean"
-    ]
-  },
-  "spatial": {
-    "framework": "Spatial",
-    "header": "Spatial/SPAngle.h",
-    "header_root": "sdk_include",
-    "linker_opts": [],
-    "link_mode": "defined-bridge",
-    "defined_symbols": [
-      "knifunptr_dev_pyrlyn_macos_spatial_SPAngleMakeWithDegrees_0",
-      "knifunptr_dev_pyrlyn_macos_spatial_SPAngleGetDegrees_0",
-      "knifunptr_dev_pyrlyn_macos_spatial_SPAngleFloatMakeWithDegrees_0",
-      "knifunptr_dev_pyrlyn_macos_spatial_SPAngleFloatGetDegrees_0",
-      "knifunptr_dev_pyrlyn_macos_spatial_SPSphericalCoordinates3DFloatMakeWithCartesianPoint_0"
-    ],
-    "headers": [
-      "Spatial/SPAngle.h",
-      "Spatial/SPAngleFloat.h",
-      "Spatial/SPSphericalCoordinates3D.h",
-      "Spatial/SPSphericalCoordinates3DFloat.h"
-    ]
-  },
-  "netsnmp": {
-    "framework": "Net-SNMP version",
-    "header": "net-snmp/version.h",
-    "headers": [
-      "net-snmp/net-snmp-config.h",
-      "net-snmp/version.h"
-    ],
-    "header_root": "sdk_include",
-    "linker_opts": [
-      "-lnetsnmp"
-    ],
-    "link_symbols": [
-      "netsnmp_get_version"
-    ]
-  },
-  "appleexr": {
-    "framework": "AppleEXR",
-    "header": "AppleEXR.h",
-    "header_root": "sdk_include",
-    "compiler_opts": [
-      "-fblocks"
-    ],
-    "linker_opts": [
-      "-lAppleEXR"
-    ],
-    "link_symbols": [
-      "axr_get_version",
-      "axr_type_get_size"
+      "sqlite3.h",
+      "sqlite3ext.h"
     ]
   },
   "xmltree": {
@@ -485,7 +375,648 @@
       "libxml/c14n.h",
       "libxml/xmlschemastypes.h",
       "libxml/HTMLtree.h",
-      "libxml/schematron.h"
+      "libxml/schematron.h",
+      "libxml/DOCBparser.h",
+      "libxml/SAX.h",
+      "libxml/SAX2.h",
+      "libxml/catalog.h",
+      "libxml/debugXML.h",
+      "libxml/dict.h",
+      "libxml/encoding.h",
+      "libxml/entities.h",
+      "libxml/globals.h",
+      "libxml/hash.h",
+      "libxml/list.h",
+      "libxml/nanoftp.h",
+      "libxml/nanohttp.h",
+      "libxml/parser.h",
+      "libxml/parserInternals.h",
+      "libxml/relaxng.h",
+      "libxml/schemasInternals.h",
+      "libxml/threads.h",
+      "libxml/valid.h",
+      "libxml/xinclude.h",
+      "libxml/xlink.h",
+      "libxml/xmlIO.h",
+      "libxml/xmlautomata.h",
+      "libxml/xmlerror.h",
+      "libxml/xmlexports.h",
+      "libxml/xmlmemory.h",
+      "libxml/xmlmodule.h",
+      "libxml/xmlregexp.h",
+      "libxml/xmlschemas.h",
+      "libxml/xmlstring.h",
+      "libxml/xmlversion.h",
+      "libxml/xpathInternals.h",
+      "libxml/xpointer.h"
+    ]
+  },
+  "xslt": {
+    "framework": "libxslt",
+    "header": "libxslt/xslt.h",
+    "header_root": "sdk_include",
+    "sdk_include_dirs": [
+      "libxml2"
+    ],
+    "linker_opts": [
+      "-lxslt"
+    ],
+    "link_symbols": [
+      "xsltLibxsltVersion"
+    ],
+    "headers": [
+      "libxslt/xslt.h",
+      "libxslt/attributes.h",
+      "libxslt/documents.h",
+      "libxslt/extensions.h",
+      "libxslt/extra.h",
+      "libxslt/functions.h",
+      "libxslt/imports.h",
+      "libxslt/keys.h",
+      "libxslt/namespaces.h",
+      "libxslt/numbersInternals.h",
+      "libxslt/pattern.h",
+      "libxslt/preproc.h",
+      "libxslt/security.h",
+      "libxslt/templates.h",
+      "libxslt/transform.h",
+      "libxslt/variables.h",
+      "libxslt/xsltInternals.h",
+      "libxslt/xsltconfig.h",
+      "libxslt/xsltexports.h",
+      "libxslt/xsltlocale.h",
+      "libxslt/xsltutils.h"
+    ],
+    "depends": [
+      "xmltree"
+    ]
+  },
+  "editline": {
+    "framework": "libedit",
+    "header": "editline/readline.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-ledit"
+    ],
+    "link_symbols": [
+      "rl_library_version"
+    ]
+  },
+  "menu": {
+    "framework": "libmenu",
+    "header": "menu.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lmenu"
+    ],
+    "link_symbols": [
+      "new_item",
+      "item_name",
+      "item_description",
+      "free_item"
+    ]
+  },
+  "applearchive": {
+    "framework": "AppleArchive",
+    "header": "AppleArchive/AppleArchive.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lAppleArchive"
+    ],
+    "link_symbols": [
+      "AAHeaderCreate",
+      "AAHeaderDestroy",
+      "AAHeaderGetFieldCount",
+      "AAHeaderGetPayloadSize"
+    ],
+    "headers": [
+      "AppleArchive/AppleArchive.h",
+      "AppleArchive/AAArchiveStream.h",
+      "AppleArchive/AAByteStream.h",
+      "AppleArchive/AACustomArchiveStream.h",
+      "AppleArchive/AACustomByteStream.h",
+      "AppleArchive/AADefs.h",
+      "AppleArchive/AAEntryACLBlob.h",
+      "AppleArchive/AAEntryAttributes.h",
+      "AppleArchive/AAEntryMessage.h",
+      "AppleArchive/AAEntryXATBlob.h",
+      "AppleArchive/AAFieldKeys.h",
+      "AppleArchive/AAFlagSet.h",
+      "AppleArchive/AAHeader.h",
+      "AppleArchive/AAPathList.h",
+      "AppleArchive/AEAAuthData.h",
+      "AppleArchive/AEAContext.h",
+      "AppleArchive/AEADefs.h",
+      "AppleArchive/AEAStreams.h",
+      "AppleArchive/AppleEncryptedArchive.h"
+    ]
+  },
+  "tidy": {
+    "framework": "libtidy",
+    "header": "tidy/tidy.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-ltidy"
+    ],
+    "link_symbols": [
+      "tidyCreate",
+      "tidyReleaseDate",
+      "tidyRelease"
+    ],
+    "headers": [
+      "tidy/tidy.h",
+      "tidy/buffio.h",
+      "tidy/platform.h",
+      "tidy/tidyenum.h"
+    ]
+  },
+  "exslt": {
+    "framework": "libexslt",
+    "header": "libexslt/exslt.h",
+    "header_root": "sdk_include",
+    "sdk_include_dirs": [
+      "libxml2"
+    ],
+    "linker_opts": [
+      "-lexslt"
+    ],
+    "link_symbols": [
+      "exsltLibexsltVersion"
+    ],
+    "headers": [
+      "libexslt/exslt.h",
+      "libexslt/exsltconfig.h",
+      "libexslt/exsltexports.h"
+    ],
+    "depends": [
+      "xmltree",
+      "xslt"
+    ]
+  },
+  "curl": {
+    "framework": "libcurl",
+    "header": "curl/curl.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lcurl"
+    ],
+    "link_symbols": [
+      "curl_version"
+    ],
+    "headers": [
+      "curl/curl.h",
+      "curl/curlver.h",
+      "curl/easy.h",
+      "curl/header.h",
+      "curl/mprintf.h",
+      "curl/multi.h",
+      "curl/options.h",
+      "curl/system.h",
+      "curl/typecheck-gcc.h",
+      "curl/urlapi.h",
+      "curl/websockets.h"
+    ]
+  },
+  "icu": {
+    "framework": "ICU",
+    "header": "unicode/uversion.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-licucore"
+    ],
+    "link_symbols": [
+      "u_getVersion",
+      "u_versionToString",
+      "u_toupper",
+      "u_strlen",
+      "u_strToUpper",
+      "uregex_open",
+      "uregex_setText",
+      "uregex_matches",
+      "uregex_close"
+    ],
+    "headers": [
+      "unicode/uversion.h",
+      "unicode/uchar.h",
+      "unicode/ustring.h",
+      "unicode/uregex.h",
+      "unicode/localpointer.h",
+      "unicode/parseerr.h",
+      "unicode/platform.h",
+      "unicode/ptypes.h",
+      "unicode/putil.h",
+      "unicode/stringoptions.h",
+      "unicode/uconfig.h",
+      "unicode/ucpmap.h",
+      "unicode/uidna.h",
+      "unicode/uiter.h",
+      "unicode/umachine.h",
+      "unicode/urename.h",
+      "unicode/utext.h",
+      "unicode/utf.h",
+      "unicode/utf16.h",
+      "unicode/utf8.h",
+      "unicode/utf_old.h",
+      "unicode/utypes.h",
+      "unicode/uvernum.h"
+    ]
+  },
+  "ffi": {
+    "framework": "libffi",
+    "header": "ffi/ffi.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lffi"
+    ],
+    "link_symbols": [
+      "ffi_prep_cif",
+      "ffi_type_void"
+    ],
+    "headers": [
+      "ffi/ffi.h",
+      "ffi/ffitarget.h",
+      "ffi/ffitarget_arm64.h",
+      "ffi/tramp.h"
+    ]
+  },
+  "apr": {
+    "framework": "APR/APR-util",
+    "header": "apr-1/apu_version.h",
+    "headers": [
+      "apr-1/apu_version.h",
+      "apr-1/apr_base64.h",
+      "apr-1/apr_fnmatch.h",
+      "apr-1/apr_date.h",
+      "apr-1/apr_cstr.h",
+      "apr-1/apr_escape.h",
+      "apr-1/apr_strmatch.h",
+      "apr-1/apr_strings.h",
+      "apr-1/apr_hash.h",
+      "apr-1/apr_uuid.h",
+      "apr-1/apr_atomic.h",
+      "apr-1/apr_xlate.h",
+      "apr-1/apr_xml.h",
+      "apr-1/apr_queue.h",
+      "apr-1/apr_getopt.h",
+      "apr-1/apr.h",
+      "apr-1/apr_allocator.h",
+      "apr-1/apr_anylock.h",
+      "apr-1/apr_buckets.h",
+      "apr-1/apr_crypto.h",
+      "apr-1/apr_dbd.h",
+      "apr-1/apr_dbm.h",
+      "apr-1/apr_dso.h",
+      "apr-1/apr_encode.h",
+      "apr-1/apr_env.h",
+      "apr-1/apr_errno.h",
+      "apr-1/apr_file_info.h",
+      "apr-1/apr_file_io.h",
+      "apr-1/apr_general.h",
+      "apr-1/apr_global_mutex.h",
+      "apr-1/apr_hooks.h",
+      "apr-1/apr_inherit.h",
+      "apr-1/apr_ldap.h",
+      "apr-1/apr_ldap_init.h",
+      "apr-1/apr_ldap_option.h",
+      "apr-1/apr_ldap_rebind.h",
+      "apr-1/apr_ldap_url.h",
+      "apr-1/apr_lib.h",
+      "apr-1/apr_md4.h",
+      "apr-1/apr_md5.h",
+      "apr-1/apr_memcache.h",
+      "apr-1/apr_mmap.h",
+      "apr-1/apr_network_io.h",
+      "apr-1/apr_optional.h",
+      "apr-1/apr_optional_hooks.h",
+      "apr-1/apr_perms_set.h",
+      "apr-1/apr_poll.h",
+      "apr-1/apr_pools.h",
+      "apr-1/apr_portable.h",
+      "apr-1/apr_proc_mutex.h",
+      "apr-1/apr_random.h",
+      "apr-1/apr_redis.h",
+      "apr-1/apr_reslist.h",
+      "apr-1/apr_ring.h",
+      "apr-1/apr_rmm.h",
+      "apr-1/apr_sdbm.h",
+      "apr-1/apr_sha1.h",
+      "apr-1/apr_shm.h",
+      "apr-1/apr_signal.h",
+      "apr-1/apr_siphash.h",
+      "apr-1/apr_skiplist.h",
+      "apr-1/apr_support.h",
+      "apr-1/apr_tables.h",
+      "apr-1/apr_thread_cond.h",
+      "apr-1/apr_thread_mutex.h",
+      "apr-1/apr_thread_pool.h",
+      "apr-1/apr_thread_proc.h",
+      "apr-1/apr_thread_rwlock.h",
+      "apr-1/apr_time.h",
+      "apr-1/apr_uri.h",
+      "apr-1/apr_user.h",
+      "apr-1/apr_version.h",
+      "apr-1/apr_want.h",
+      "apr-1/apu.h",
+      "apr-1/apu_errno.h",
+      "apr-1/apu_want.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lapr-1",
+      "-laprutil-1"
+    ],
+    "link_symbols": [
+      "apr_version_string",
+      "apu_version_string",
+      "apr_base64_encode_len",
+      "apr_base64_encode",
+      "apr_base64_decode_len",
+      "apr_base64_decode",
+      "apr_fnmatch",
+      "apr_date_parse_http",
+      "apr_cstr_casecmp",
+      "apr_cstr_atoi64",
+      "apr_escape_entity",
+      "apr_initialize",
+      "apr_terminate",
+      "apr_pool_create_ex",
+      "apr_pool_destroy",
+      "apr_strmatch_precompile",
+      "apr_strnatcmp",
+      "apr_strnatcasecmp",
+      "apr_hash_make",
+      "apr_hash_set",
+      "apr_hash_get",
+      "apr_hash_count",
+      "apr_uuid_parse",
+      "apr_uuid_format",
+      "apr_atomic_init",
+      "apr_atomic_read32",
+      "apr_atomic_set32",
+      "apr_atomic_add32",
+      "apr_atomic_inc32",
+      "apr_atomic_dec32",
+      "apr_xlate_open",
+      "apr_xlate_conv_buffer",
+      "apr_xlate_close",
+      "apr_xml_parser_create",
+      "apr_xml_parser_feed",
+      "apr_xml_parser_done",
+      "apr_queue_create",
+      "apr_queue_trypush",
+      "apr_queue_trypop",
+      "apr_queue_size",
+      "apr_getopt_init",
+      "apr_getopt"
+    ]
+  },
+  "fat": {
+    "framework": "Mach-O fat layout",
+    "header": "mach-o/fat.h",
+    "header_root": "sdk_include",
+    "linker_opts": [],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.fat#layoutMatches(){}kotlin.Boolean"
+    ]
+  },
+  "macho": {
+    "framework": "Mach-O utilities",
+    "header": "mach-o/utils.h",
+    "header_root": "sdk_include",
+    "linker_opts": [],
+    "link_symbols": [
+      "macho_cpu_type_for_arch_name"
+    ],
+    "headers": [
+      "mach-o/utils.h",
+      "mach-o/arch.h",
+      "mach-o/arm/reloc.h",
+      "mach-o/arm64/reloc.h",
+      "mach-o/compact_unwind_encoding.h",
+      "mach-o/dyld.h",
+      "mach-o/dyld_images.h",
+      "mach-o/fixup-chains.h",
+      "mach-o/getsect.h",
+      "mach-o/ldsyms.h",
+      "mach-o/nlist.h",
+      "mach-o/ranlib.h",
+      "mach-o/reloc.h",
+      "mach-o/stab.h",
+      "mach-o/swap.h",
+      "mach-o/x86_64/reloc.h"
+    ],
+    "depends": [
+      "fat"
+    ]
+  },
+  "spatial": {
+    "framework": "Spatial",
+    "header": "Spatial/SPAngle.h",
+    "header_root": "sdk_include",
+    "linker_opts": [],
+    "link_mode": "defined-bridge",
+    "defined_symbols": [
+      "knifunptr_dev_pyrlyn_macos_spatial_SPAngleMakeWithDegrees_0",
+      "knifunptr_dev_pyrlyn_macos_spatial_SPAngleGetDegrees_0",
+      "knifunptr_dev_pyrlyn_macos_spatial_SPAngleFloatMakeWithDegrees_0",
+      "knifunptr_dev_pyrlyn_macos_spatial_SPAngleFloatGetDegrees_0",
+      "knifunptr_dev_pyrlyn_macos_spatial_SPSphericalCoordinates3DFloatMakeWithCartesianPoint_0"
+    ],
+    "headers": [
+      "Spatial/SPAngle.h",
+      "Spatial/Spatial.h",
+      "Spatial/Base.h",
+      "Spatial/SPAffineTransform3D.h",
+      "Spatial/SPAffineTransform3DFloat.h",
+      "Spatial/SPAngleFloat.h",
+      "Spatial/SPPoint3D.h",
+      "Spatial/SPPoint3DFloat.h",
+      "Spatial/SPPose3D.h",
+      "Spatial/SPPose3DFloat.h",
+      "Spatial/SPProjectiveTransform3D.h",
+      "Spatial/SPProjectiveTransform3DFloat.h",
+      "Spatial/SPRay3D.h",
+      "Spatial/SPRay3DFloat.h",
+      "Spatial/SPRect3D.h",
+      "Spatial/SPRect3DFloat.h",
+      "Spatial/SPRotation3D.h",
+      "Spatial/SPRotation3DFloat.h",
+      "Spatial/SPRotationAxis3D.h",
+      "Spatial/SPRotationAxis3DFloat.h",
+      "Spatial/SPScaledPose3D.h",
+      "Spatial/SPScaledPose3DFloat.h",
+      "Spatial/SPSize3D.h",
+      "Spatial/SPSize3DFloat.h",
+      "Spatial/SPSphericalCoordinates3D.h",
+      "Spatial/SPSphericalCoordinates3DFloat.h",
+      "Spatial/SPVector3D.h",
+      "Spatial/SPVector3DFloat.h",
+      "Spatial/SpatialEnumerations.h",
+      "Spatial/SpatialTypeConversion.h",
+      "Spatial/Structures.h",
+      "Spatial/StructuresFloat.h",
+      "Spatial/StructuresPackedDouble.h",
+      "Spatial/StucturesPackedFloat.h"
+    ]
+  },
+  "netsnmp": {
+    "framework": "Net-SNMP version",
+    "header": "net-snmp/net-snmp-config.h",
+    "headers": [
+      "net-snmp/net-snmp-config.h",
+      "net-snmp/version.h",
+      "net-snmp/net-snmp-includes.h",
+      "net-snmp/agent/net-snmp-agent-includes.h",
+      "net-snmp/agent/agent_callbacks.h",
+      "net-snmp/agent/agent_handler.h",
+      "net-snmp/agent/agent_index.h",
+      "net-snmp/agent/agent_module_config.h",
+      "net-snmp/agent/agent_read_config.h",
+      "net-snmp/agent/agent_registry.h",
+      "net-snmp/agent/agent_sysORTable.h",
+      "net-snmp/agent/agent_trap.h",
+      "net-snmp/agent/all_helpers.h",
+      "net-snmp/agent/auto_nlist.h",
+      "net-snmp/agent/baby_steps.h",
+      "net-snmp/agent/bulk_to_next.h",
+      "net-snmp/agent/cache_handler.h",
+      "net-snmp/agent/debug_handler.h",
+      "net-snmp/agent/ds_agent.h",
+      "net-snmp/agent/instance.h",
+      "net-snmp/agent/mfd.h",
+      "net-snmp/agent/mib_module_config.h",
+      "net-snmp/agent/mib_modules.h",
+      "net-snmp/agent/mode_end_call.h",
+      "net-snmp/agent/multiplexer.h",
+      "net-snmp/agent/null.h",
+      "net-snmp/agent/old_api.h",
+      "net-snmp/agent/read_only.h",
+      "net-snmp/agent/row_merge.h",
+      "net-snmp/agent/scalar.h",
+      "net-snmp/agent/scalar_group.h",
+      "net-snmp/agent/serialize.h",
+      "net-snmp/agent/snmp_agent.h",
+      "net-snmp/agent/snmp_get_statistic.h",
+      "net-snmp/agent/snmp_vars.h",
+      "net-snmp/agent/stash_cache.h",
+      "net-snmp/agent/stash_to_next.h",
+      "net-snmp/agent/struct.h",
+      "net-snmp/agent/sysORTable.h",
+      "net-snmp/agent/table.h",
+      "net-snmp/agent/table_array.h",
+      "net-snmp/agent/table_container.h",
+      "net-snmp/agent/table_data.h",
+      "net-snmp/agent/table_dataset.h",
+      "net-snmp/agent/table_iterator.h",
+      "net-snmp/agent/table_tdata.h",
+      "net-snmp/agent/util_funcs/Exit.h",
+      "net-snmp/agent/util_funcs/MIB_STATS_CACHE_TIMEOUT.h",
+      "net-snmp/agent/util_funcs/header_generic.h",
+      "net-snmp/agent/util_funcs/header_simple_table.h",
+      "net-snmp/agent/util_funcs/restart.h",
+      "net-snmp/agent/util_funcs.h",
+      "net-snmp/agent/var_struct.h",
+      "net-snmp/agent/watcher.h",
+      "net-snmp/config_api.h",
+      "net-snmp/definitions.h",
+      "net-snmp/library/asn1.h",
+      "net-snmp/library/callback.h",
+      "net-snmp/library/cert_util.h",
+      "net-snmp/library/check_varbind.h",
+      "net-snmp/library/cmu_compat.h",
+      "net-snmp/library/container.h",
+      "net-snmp/library/container_binary_array.h",
+      "net-snmp/library/container_iterator.h",
+      "net-snmp/library/container_list_ssll.h",
+      "net-snmp/library/container_null.h",
+      "net-snmp/library/data_list.h",
+      "net-snmp/library/default_store.h",
+      "net-snmp/library/dir_utils.h",
+      "net-snmp/library/factory.h",
+      "net-snmp/library/fd_event_manager.h",
+      "net-snmp/library/file_utils.h",
+      "net-snmp/library/getopt.h",
+      "net-snmp/library/int64.h",
+      "net-snmp/library/keytools.h",
+      "net-snmp/library/large_fd_set.h",
+      "net-snmp/library/lcd_time.h",
+      "net-snmp/library/md5.h",
+      "net-snmp/library/mib.h",
+      "net-snmp/library/mt_support.h",
+      "net-snmp/library/oid.h",
+      "net-snmp/library/oid_stash.h",
+      "net-snmp/library/parse.h",
+      "net-snmp/library/read_config.h",
+      "net-snmp/library/scapi.h",
+      "net-snmp/library/snmp-tc.h",
+      "net-snmp/library/snmp.h",
+      "net-snmp/library/snmpAliasDomain.h",
+      "net-snmp/library/snmpCallbackDomain.h",
+      "net-snmp/library/snmpIPv4BaseDomain.h",
+      "net-snmp/library/snmpIPv6BaseDomain.h",
+      "net-snmp/library/snmpSocketBaseDomain.h",
+      "net-snmp/library/snmpTCPBaseDomain.h",
+      "net-snmp/library/snmpTCPDomain.h",
+      "net-snmp/library/snmpTCPIPv6Domain.h",
+      "net-snmp/library/snmpUDPBaseDomain.h",
+      "net-snmp/library/snmpUDPDomain.h",
+      "net-snmp/library/snmpUDPIPv4BaseDomain.h",
+      "net-snmp/library/snmpUDPIPv6Domain.h",
+      "net-snmp/library/snmpUnixDomain.h",
+      "net-snmp/library/snmp_alarm.h",
+      "net-snmp/library/snmp_api.h",
+      "net-snmp/library/snmp_assert.h",
+      "net-snmp/library/snmp_client.h",
+      "net-snmp/library/snmp_debug.h",
+      "net-snmp/library/snmp_enum.h",
+      "net-snmp/library/snmp_impl.h",
+      "net-snmp/library/snmp_logging.h",
+      "net-snmp/library/snmp_parse_args.h",
+      "net-snmp/library/snmp_secmod.h",
+      "net-snmp/library/snmp_service.h",
+      "net-snmp/library/snmp_transport.h",
+      "net-snmp/library/snmpusm.h",
+      "net-snmp/library/snmpv3-security-includes.h",
+      "net-snmp/library/snmpv3.h",
+      "net-snmp/library/system.h",
+      "net-snmp/library/text_utils.h",
+      "net-snmp/library/tools.h",
+      "net-snmp/library/transform_oids.h",
+      "net-snmp/library/types.h",
+      "net-snmp/library/ucd_compat.h",
+      "net-snmp/library/vacm.h",
+      "net-snmp/machine/generic.h",
+      "net-snmp/mib_api.h",
+      "net-snmp/output_api.h",
+      "net-snmp/pdu_api.h",
+      "net-snmp/session_api.h",
+      "net-snmp/snmpv3_api.h",
+      "net-snmp/types.h",
+      "net-snmp/utilities.h",
+      "net-snmp/varbind_api.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lnetsnmp"
+    ],
+    "link_symbols": [
+      "netsnmp_get_version"
+    ]
+  },
+  "appleexr": {
+    "framework": "AppleEXR",
+    "header": "AppleEXR.h",
+    "header_root": "sdk_include",
+    "compiler_opts": [
+      "-fblocks"
+    ],
+    "linker_opts": [
+      "-lAppleEXR"
+    ],
+    "link_symbols": [
+      "axr_get_version",
+      "axr_type_get_size"
     ]
   },
   "ldaputf8": {
@@ -509,6 +1040,18 @@
     ],
     "link_symbols": [
       "sasl_version_info"
+    ],
+    "headers": [
+      "sasl/sasl.h",
+      "sasl/prop.h",
+      "sasl/saslplug.h",
+      "sasl/saslutil.h",
+      "sasl/gai.h"
+    ],
+    "included_headers": [
+      "sasl/md5global.h",
+      "sasl/md5.h",
+      "sasl/hmac-md5.h"
     ]
   },
   "ldapschema": {
@@ -533,6 +1076,713 @@
     "link_symbols": [
       "xar_iter_new",
       "xar_iter_free"
+    ]
+  },
+  "tk": {
+    "framework": "Tk",
+    "header": "tk.h",
+    "headers": [
+      "tk.h",
+      "X11/Xutil.h",
+      "X11/X.h",
+      "X11/Xatom.h",
+      "X11/Xfuncproto.h",
+      "X11/Xlib.h",
+      "X11/cursorfont.h",
+      "X11/keysym.h",
+      "X11/keysymdef.h",
+      "X11/xbytes.h",
+      "tkDecls.h",
+      "tkIntXlibDecls.h",
+      "tkMacOSX.h",
+      "tkPlatDecls.h"
+    ],
+    "depends": [
+      "tcl"
+    ],
+    "compiler_opts": [
+      "-DTkRegion=Region"
+    ],
+    "link_symbols": [
+      "Tk_GetUid"
+    ]
+  },
+  "dvdplayback": {
+    "framework": "DVDPlayback",
+    "header": "DVDPlayback.h",
+    "link_symbols": [
+      "DVDHasMedia"
+    ]
+  },
+  "icadevices": {
+    "framework": "ICADevices",
+    "header": "ICADevices.h",
+    "headers": [
+      "ICADevices.h",
+      "ICAApplication.h",
+      "ICACamera.h",
+      "ICADevice.h",
+      "ICD_CameraCalls.h",
+      "ICD_ScannerCalls.h"
+    ],
+    "link_symbols": [
+      "ICAGetDeviceList"
+    ]
+  },
+  "twain": {
+    "framework": "TWAIN",
+    "header": "TWAIN.h",
+    "link_symbols": [
+      "DSM_Entry"
+    ]
+  },
+  "ruby": {
+    "framework": "Ruby",
+    "header": "ruby.h",
+    "headers": [
+      "ruby.h",
+      "ruby/backward.h",
+      "ruby/config.h",
+      "ruby/debug.h",
+      "ruby/defines.h",
+      "ruby/digest.h",
+      "ruby/encoding.h",
+      "ruby/intern.h",
+      "ruby/io.h",
+      "ruby/missing.h",
+      "ruby/onigmo.h",
+      "ruby/oniguruma.h",
+      "ruby/re.h",
+      "ruby/regex.h",
+      "ruby/ruby.h",
+      "ruby/st.h",
+      "ruby/subst.h",
+      "ruby/thread.h",
+      "ruby/thread_native.h",
+      "ruby/util.h",
+      "ruby/version.h",
+      "ruby/vm.h"
+    ],
+    "link_symbols": [
+      "ruby_scan_oct"
+    ]
+  },
+  "endpointsecurity": {
+    "framework": "EndpointSecurity",
+    "header": "EndpointSecurity/EndpointSecurity.h",
+    "headers": [
+      "EndpointSecurity/EndpointSecurity.h",
+      "EndpointSecurity/ESClient.h",
+      "EndpointSecurity/ESMessage.h",
+      "EndpointSecurity/ESMessageCore.h",
+      "EndpointSecurity/ESTypes.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lEndpointSecurity"
+    ],
+    "link_symbols": [
+      "es_retain_message"
+    ]
+  },
+  "cupsextra": {
+    "framework": "CUPS",
+    "header": "cups/adminutil.h",
+    "headers": [
+      "cups/adminutil.h",
+      "cups/backend.h",
+      "cups/dir.h",
+      "cups/sidechannel.h",
+      "cups/transcode.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lcups"
+    ],
+    "link_symbols": [
+      "cupsUTF8ToUTF32"
+    ]
+  },
+  "pam": {
+    "framework": "OpenPAM",
+    "header": "security/pam_types.h",
+    "headers": [
+      "security/pam_types.h",
+      "security/pam_constants.h",
+      "security/pam_appl.h",
+      "security/pam_modules.h",
+      "security/openpam.h",
+      "security/openpam_attr.h",
+      "security/openpam_version.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lpam"
+    ],
+    "link_symbols": [
+      "pam_strerror"
+    ]
+  },
+  "gssapi": {
+    "framework": "GSS-API and krb5 plugins",
+    "header": "gssapi/gssapi_generic.h",
+    "headers": [
+      "gssapi/gssapi_generic.h",
+      "gssapi/gssapi_krb5.h",
+      "krb5/locate_plugin.h",
+      "krb5/preauth_plugin.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lgssapi_krb5"
+    ],
+    "link_symbols": [
+      "gss_mech_krb5"
+    ]
+  },
+  "odmodule": {
+    "framework": "OpenDirectory module",
+    "header": "odmodule/odcore.h",
+    "headers": [
+      "odmodule/odcore.h",
+      "odmodule/odtypes.h",
+      "odmodule/odcstr.h",
+      "odmodule/odcredential.h",
+      "odmodule/odrequest.h",
+      "odmodule/odconnection.h",
+      "odmodule/odmoduleconfig.h",
+      "odmodule/odconstants.h",
+      "odmodule/odmodule.h"
+    ],
+    "compiler_opts": [
+      "-fblocks"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lodmodule"
+    ],
+    "link_symbols": [
+      "od_cstr_from_cfstring"
+    ]
+  },
+  "pcapextra": {
+    "framework": "libpcap link types",
+    "header": "pcap/bluetooth.h",
+    "headers": [
+      "pcap/bluetooth.h",
+      "pcap/can_socketcan.h",
+      "pcap/ipnet.h",
+      "pcap/nflog.h",
+      "pcap/sll.h",
+      "pcap/usb.h",
+      "pcap/vlan.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lpcap"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.pcapextra#linkHeaderLayoutMatches(){}kotlin.Boolean"
+    ]
+  },
+  "hvf": {
+    "framework": "HVF",
+    "header": "hvf/RenderContext.h",
+    "headers": [
+      "hvf/RenderContext.h",
+      "hvf/Scaler.h",
+      "hvf/Types.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lhvf"
+    ],
+    "link_symbols": [
+      "HVF_part_renderer_storage_size"
+    ]
+  },
+  "rdma": {
+    "framework": "RDMA verbs",
+    "header": "infiniband/verbs.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lrdma"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.rdma#globalIdLayoutMatches(){}kotlin.Boolean"
+    ]
+  },
+  "sunrpc": {
+    "framework": "Sun RPC",
+    "header": "rpc/rpc.h",
+    "headers": [
+      "rpc/rpc.h",
+      "rpc/auth.h",
+      "rpc/auth_unix.h",
+      "rpc/clnt.h",
+      "rpc/pmap_clnt.h",
+      "rpc/pmap_prot.h",
+      "rpc/pmap_rmt.h",
+      "rpc/rpc_msg.h",
+      "rpc/svc.h",
+      "rpc/svc_auth.h",
+      "rpc/types.h",
+      "rpc/xdr.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [],
+    "link_symbols": [
+      "clnt_sperrno"
+    ]
+  },
+  "rpcsvc": {
+    "framework": "RPC services",
+    "header": "rpcsvc/bootparam_prot.h",
+    "headers": [
+      "rpcsvc/bootparam_prot.h",
+      "rpcsvc/klm_prot.h",
+      "rpcsvc/mount.h",
+      "rpcsvc/nfs_prot.h",
+      "rpcsvc/nlm_prot.h",
+      "rpcsvc/rex.h",
+      "rpcsvc/rnusers.h",
+      "rpcsvc/rquota.h",
+      "rpcsvc/rstat.h",
+      "rpcsvc/rusers.h",
+      "rpcsvc/rwall.h",
+      "rpcsvc/sm_inter.h",
+      "rpcsvc/spray.h",
+      "rpcsvc/yp_prot.h",
+      "rpcsvc/ypclnt.h",
+      "rpcsvc/yppasswd.h"
+    ],
+    "depends": [
+      "sunrpc"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lrpcsvc"
+    ],
+    "link_symbols": [
+      "yperr_string"
+    ]
+  },
+  "xcselect": {
+    "framework": "xcselect",
+    "header": "xcselect.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lxcselect"
+    ],
+    "link_symbols": [
+      "xcselect_host_sdk_path"
+    ]
+  },
+  "managedconfigurationfiles": {
+    "framework": "ManagedConfigurationFiles",
+    "header": "libmanagedconfigurationfiles.h",
+    "header_root": "sdk_include",
+    "linker_opts": [
+      "-lManagedConfigurationFiles"
+    ],
+    "link_symbols": [
+      "mcf_service_path_for_service_type"
+    ]
+  },
+  "commonpanels": {
+    "framework": "Carbon/CommonPanels",
+    "header": "CommonPanels.h",
+    "headers": [
+      "CommonPanels.h",
+      "CMCalibrator.h",
+      "ColorPicker.h",
+      "FontPanel.h"
+    ],
+    "depends": [
+      "hitoolbox"
+    ],
+    "linker_opts": [
+      "-framework",
+      "Carbon"
+    ],
+    "link_symbols": [
+      "FPIsFontPanelVisible"
+    ]
+  },
+  "carbonhelp": {
+    "framework": "Carbon/Help",
+    "header": "Help.h",
+    "headers": [
+      "Help.h",
+      "AppleHelp.h"
+    ],
+    "depends": [
+      "hitoolbox"
+    ],
+    "linker_opts": [
+      "-framework",
+      "Carbon"
+    ],
+    "link_symbols": [
+      "AHSearch"
+    ]
+  },
+  "openscripting": {
+    "framework": "Carbon/OpenScripting",
+    "header": "OpenScripting.h",
+    "headers": [
+      "OpenScripting.h",
+      "ASDebugging.h",
+      "ASRegistry.h",
+      "AppleScript.h",
+      "DigitalHubRegistry.h",
+      "FinderRegistry.h",
+      "OSA.h",
+      "OSAComp.h",
+      "OSAGeneric.h"
+    ],
+    "depends": [
+      "hitoolbox"
+    ],
+    "linker_opts": [
+      "-framework",
+      "Carbon"
+    ],
+    "link_symbols": [
+      "OSAGetStorageType"
+    ]
+  },
+  "securityhi": {
+    "framework": "Carbon/SecurityHI",
+    "header": "SecurityHI.h",
+    "headers": [
+      "SecurityHI.h",
+      "KeychainHI.h",
+      "SecCertificateSupport.h",
+      "URLAccess.h"
+    ],
+    "depends": [
+      "hitoolbox"
+    ],
+    "linker_opts": [
+      "-framework",
+      "Carbon"
+    ],
+    "link_symbols": [
+      "SecDisplayCertificate"
+    ]
+  },
+  "speechrecognition": {
+    "framework": "Carbon/SpeechRecognition",
+    "header": "SpeechRecognition.h",
+    "depends": [
+      "hitoolbox"
+    ],
+    "linker_opts": [
+      "-framework",
+      "Carbon"
+    ],
+    "link_symbols": [
+      "SRCountItems"
+    ]
+  },
+  "addressbookc": {
+    "framework": "AddressBook",
+    "header": "ABAddressBookC.h",
+    "headers": [
+      "ABAddressBookC.h",
+      "ABGlobalsC.h",
+      "ABActionsC.h",
+      "ABPeoplePickerC.h"
+    ],
+    "link_symbols": [
+      "ABMultiValueCount"
+    ]
+  },
+  "audiodriverplugin": {
+    "framework": "CoreAudio",
+    "header": "AudioDriverPlugIn.h",
+    "link_symbols": [
+      "AudioDriverPlugInOpen"
+    ]
+  },
+  "audiounitcarbonview": {
+    "framework": "AudioToolbox",
+    "header": "AudioUnitCarbonView.h",
+    "depends": [
+      "hitoolbox"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.audiounitcarbonview#mouseEventConstants(){}kotlin.collections.List<kotlin.Int>"
+    ]
+  },
+  "firewire": {
+    "framework": "IOKit",
+    "header": "firewire/IOFireWireFamilyCommon.h",
+    "headers": [
+      "firewire/IOFireWireFamilyCommon.h",
+      "firewire/IOFWIsoch.h",
+      "firewire/IOFireWireLib.h",
+      "firewire/IOFireWireLibIsoch.h",
+      "avc/IOFireWireAVCConsts.h",
+      "avc/IOFireWireAVCLib.h",
+      "sbp2/IOFireWireSBP2Lib.h",
+      "storage/IOFireWireStorageCharacteristics.h"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.firewire#nodeAddressLayoutMatches(){}kotlin.Boolean"
+    ]
+  },
+  "openglcontext": {
+    "framework": "OpenGL",
+    "header": "CGLContext.h",
+    "headers": [
+      "CGLContext.h",
+      "gliContext.h",
+      "gliDispatch.h",
+      "gluContext.h"
+    ],
+    "link_symbols": [
+      "gluPerspectiveCTX"
+    ]
+  },
+  "newlapack": {
+    "framework": "Accelerate/vecLib",
+    "header": "lapack_types.h",
+    "headers": [
+      "lapack_types.h",
+      "lapack_version.h",
+      "blas_new.h",
+      "cblas_new.h",
+      "lapack.h"
+    ],
+    "compiler_opts": [
+      "-DACCELERATE_NEW_LAPACK"
+    ],
+    "linker_opts": [
+      "-framework",
+      "Accelerate"
+    ],
+    "link_symbols": [
+      "cblas_ddot$NEWLAPACK"
+    ]
+  },
+  "discrecordingui": {
+    "framework": "DiscRecordingUI",
+    "header": "DRBurnSession.h",
+    "headers": [
+      "DRBurnSession.h",
+      "DREraseSession.h"
+    ],
+    "depends": [
+      "discrecording",
+      "hitoolbox"
+    ],
+    "linker_opts": [
+      "-framework",
+      "DiscRecordingUI"
+    ],
+    "link_symbols": [
+      "DREraseSessionGetTypeID"
+    ]
+  },
+  "iokitextra": {
+    "framework": "IOKit",
+    "header": "storage/nvme/NVMeSMARTLibExternal.h",
+    "headers": [
+      "storage/nvme/NVMeSMARTLibExternal.h",
+      "video/IOVideoDeviceUserClient.h"
+    ],
+    "link_mode": "layout-only",
+    "defined_symbols": [
+      "kfun:dev.pyrlyn.macos.iokitextra#smartLogLayoutMatches(){}kotlin.Boolean"
+    ]
+  },
+  "darwin": {
+    "framework": "Darwin",
+    "header": "net/bpf.h",
+    "headers": [
+      "net/bpf.h",
+      "netinet/udp_var.h",
+      "sys/xattr.h",
+      "spawn.h",
+      "timingsafe.h",
+      "ulimit.h",
+      "usbuf.h",
+      "bsm/audit_domain.h",
+      "bsm/audit_errno.h",
+      "bsm/audit_fcntl.h",
+      "bsm/audit_filter.h",
+      "bsm/audit_internal.h",
+      "bsm/audit_kevents.h",
+      "bsm/audit_session.h",
+      "bsm/audit_socket_type.h",
+      "bsm/audit_uevents.h",
+      "arpa/ftp.h",
+      "arpa/nameser_compat.h",
+      "arpa/telnet.h",
+      "arpa/tftp.h",
+      "libkern/OSCacheControl.h",
+      "libkern/OSDebug.h",
+      "libkern/OSKextLib.h",
+      "libkern/OSThermalNotification.h",
+      "kern/exc_guard.h",
+      "kern/exc_resource.h",
+      "mach/audit_triggers_types.h",
+      "mach/bootstrap.h",
+      "mach/clock.h",
+      "mach/clock_reply.h",
+      "mach/doubleagent_types.h",
+      "mach/dyld_pager.h",
+      "mach/exc.h",
+      "mach/exception.h",
+      "mach/host_reboot.h",
+      "mach/mach_param.h",
+      "mach/mach_right.h",
+      "mach/mach_syscalls.h",
+      "mach/mach_time.h",
+      "mach/mach_vm.h",
+      "mach/mach_voucher.h",
+      "mach/memory_entry.h",
+      "mach/mig_strncpy_zerofill_support.h",
+      "mach/mig_voucher_support.h",
+      "mach/port_obj.h",
+      "mach/sdt.h",
+      "mach/shared_region.h",
+      "mach/sync.h",
+      "mach/thread_state.h",
+      "mach/vm_param.h",
+      "mach/vm_task.h",
+      "malloc/malloc.h",
+      "net/dlil.h",
+      "net/if_dl.h",
+      "net/if_llc.h",
+      "net/if_mib.h",
+      "net/if_types.h",
+      "net/if_utun.h",
+      "net/if_var_status.h",
+      "net/ipsec_offload.h",
+      "net/kext_net.h",
+      "net/ndrv.h",
+      "net/pfkeyv2.h",
+      "netinet/bootp.h",
+      "netinet/icmp_var.h",
+      "netinet/igmp.h",
+      "netinet/igmp_var.h",
+      "netinet/in_pcb.h",
+      "netinet/in_var.h",
+      "netinet/ip_var.h",
+      "netinet/tcp_fsm.h",
+      "netinet/tcp_seq.h",
+      "netinet/tcp_timer.h",
+      "netinet/tcp_var.h",
+      "netinet/tcpip.h",
+      "netinet6/ah.h",
+      "netinet6/esp.h",
+      "netinet6/in6_var.h",
+      "netinet6/ipcomp.h",
+      "netinet6/ipsec.h",
+      "netinet6/nd6.h",
+      "netinet6/raw_ip6.h",
+      "netinet6/scope6_var.h",
+      "netkey/keysock.h",
+      "networkext/ne_socket.h",
+      "nfs/nfs.h",
+      "nfs/nfsproto.h",
+      "nfs/rpcv2.h",
+      "nfs/xdr_subs.h",
+      "objc/objc-auto.h",
+      "os/atomic.h",
+      "os/lockdown_mode.h",
+      "os/os_sync_wait_on_address.h",
+      "os/proc.h",
+      "os/security_config.h",
+      "protocols/routed.h",
+      "protocols/rwhod.h",
+      "protocols/talkd.h",
+      "protocols/timed.h",
+      "pthread/introspection.h",
+      "pthread/pthread_spis.h",
+      "pthread/spawn.h",
+      "pthread/stack_np.h",
+      "security/audit/audit_ioctl.h",
+      "servers/ls_defs.h",
+      "servers/netname.h",
+      "servers/netname_defs.h",
+      "servers/nm_defs.h",
+      "sys/acct.h",
+      "sys/clonefile.h",
+      "sys/commpage.h",
+      "sys/conf.h",
+      "sys/dir.h",
+      "sys/dkstat.h",
+      "sys/domain.h",
+      "sys/endian.h",
+      "sys/ev.h",
+      "sys/fasttrap.h",
+      "sys/fasttrap_isa.h",
+      "sys/filedesc.h",
+      "sys/fileport.h",
+      "sys/fsgetpath.h",
+      "sys/gmon.h",
+      "sys/kdebug.h",
+      "sys/kdebug_signpost.h",
+      "sys/kern_event.h",
+      "sys/kernel.h",
+      "sys/lctx.h",
+      "sys/loadable_fs.h",
+      "sys/lockf.h",
+      "sys/lockstat.h",
+      "sys/log_data.h",
+      "sys/malloc.h",
+      "sys/mbuf.h",
+      "sys/msg.h",
+      "sys/msgbuf.h",
+      "sys/netport.h",
+      "sys/pipe.h",
+      "sys/posix_sem.h",
+      "sys/posix_shm.h",
+      "sys/protosw.h",
+      "sys/quota.h",
+      "sys/random.h",
+      "sys/rbtree.h",
+      "sys/reboot.h",
+      "sys/resourcevar.h",
+      "sys/sbuf.h",
+      "sys/sdt.h",
+      "sys/sem.h",
+      "sys/signalvar.h",
+      "sys/snapshot.h",
+      "sys/socketvar.h",
+      "sys/spawn.h",
+      "sys/statvfs.h",
+      "sys/sys_domain.h",
+      "sys/syscall.h",
+      "sys/timeb.h",
+      "sys/timex.h",
+      "sys/trace.h",
+      "sys/unpcb.h",
+      "sys/utfconv.h",
+      "sys/vadvise.h",
+      "sys/vcmd.h",
+      "sys/vmmeter.h",
+      "sys/vmparam.h",
+      "sys/vnode.h",
+      "sys/vsock.h",
+      "sys/vstat.h",
+      "voucher/ipc_pthread_priority_types.h",
+      "device/device_port.h",
+      "default_pager/default_pager_types.h",
+      "dispatch/introspection.h"
+    ],
+    "header_root": "sdk_include",
+    "linker_opts": [],
+    "link_symbols": [
+      "mach_timebase_info"
     ]
   }
 }

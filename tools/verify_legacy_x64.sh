@@ -11,12 +11,14 @@ cd "$(dirname "$0")/.."
 "$kn/bin/konanc" -list-targets | grep -F 'macos_x64'
 mkdir -p .build/legacy
 libraries=()
-while IFS= read -r module; do
+while read -r module depends; do
+  uses=()
+  for name in $depends; do uses+=(-library ".build/legacy/$name.klib"); done
   python3 tools/generate_framework.py --module "$module" --natigen "$natigen" --target macos_x64 --output ".build/legacy/$module.def"
   python3 tools/generate_framework.py --module "$module" --natigen "$natigen" --target macos_x64 --output ".build/legacy/$module.def" --check
-  "$kn/bin/cinterop" -def ".build/legacy/$module.def" -target macos_x64 -Xoverride-konan-properties airplaneMode=true -o ".build/legacy/$module"
+  "$kn/bin/cinterop" -def ".build/legacy/$module.def" -target macos_x64 -Xoverride-konan-properties airplaneMode=true ${uses[@]+"${uses[@]}"} -o ".build/legacy/$module"
   libraries+=(-library ".build/legacy/$module.klib")
-done < <(python3 -c 'import json; print("\n".join(json.load(open("tools/frameworks.json"))))')
+done < <(python3 -c 'import json; [print(name, *item.get("depends", [])) for name, item in json.load(open("tools/frameworks.json")).items()]')
 tools/generate_permissions.sh "$natigen" x86_64-apple-macos .build/legacy/permissions.def
 "$kn/bin/cinterop" -def .build/legacy/permissions.def -compiler-option "-I$PWD/permissions/src/nativeInterop/cinterop" \
   -target macos_x64 -Xoverride-konan-properties airplaneMode=true -o .build/legacy/permissions
