@@ -53,10 +53,10 @@ To regenerate the metadata-only SDK inventory, using your installed distribution
 python3 tools/inventory_sdk.py \
   --native-home "$HOME/.konan/kotlin-native-prebuilt-macos-aarch64-2.5.0" \
   --natigen .build/natigen/natigen --output .build/inventory.json
-cmp inventory/sdk-27.2.json .build/inventory.json
+cmp inventory/sdk-27.3.json .build/inventory.json  # or sdk-27.2.json, for the Xcode that is selected
 ```
 
-The checked-in snapshot applies specifically to Xcode 27.2 (27B52), SDK 27.2, Kotlin/Native 2.5.0 and Natigen 0.1.0; different SDK/tool versions can legitimately change inventory output. It lists relative header names, module-map names, coarse language hints and framework target status, not header contents or local SDK paths. The 379 framework rows include nested frameworks, of which eight are physical aliases of another SDK framework. After deduplication, 267 candidate frameworks and 6,109 framework header candidates require review. Candidate status does not establish public API documentation, availability, ABI or usable symbols. The standalone `usr/include` root additionally contains 1,414 header candidates, ten header aliases and 61 public-layout module maps; their library grouping and availability remain unreviewed. `PrivateFrameworks`, private-named headers, underscore implementation modules and symlinks outside scope are excluded. Swift-only modules without C-family headers are not claimed as bindable.
+The checked-in snapshots apply to Xcode 27.2 (27B52), the version CI pins, and Xcode 27.3 (27C47), both with Kotlin/Native 2.5.0 and Natigen 0.1.0; the counts here are for 27.2. Different SDK/tool versions can legitimately change inventory output. It lists relative header names, module-map names, coarse language hints and framework target status, not header contents or local SDK paths. The 381 framework rows include nested frameworks, of which eight are physical aliases of another SDK framework. After deduplication, 272 candidate frameworks and 6,468 framework header candidates remain. Public frameworks that the SDK links into the OS cryptex (WebKit, JavaScriptCore, SafariServices, AuthenticationServices) are included, and `headers_without_provider` lists the headers of each framework that no installed `platform.*` library contains. Candidate status does not establish public API documentation, availability, ABI or usable symbols. The standalone `usr/include` root additionally contains 1,414 header candidates, ten header aliases and 61 public-layout module maps; their library grouping and availability remain unreviewed. `PrivateFrameworks`, private-named headers, underscore implementation modules and symlinks outside scope are excluded. Swift-only modules without C-family headers are not claimed as bindable.
 
 ### Optional legacy x64 check
 
@@ -177,7 +177,7 @@ The schema-2 link matrix separates actual external SDK imports from defined inli
 
 ### Framework versus header granularity
 
-`python3 tools/granularity_report.py --check` verifies `inventory/granularity.json`. Current discovery inventory: 267 canonical candidate framework rows, 6,109 framework header candidates and 1,414 standalone header candidates. Generated KLIB manifests actually include 168 unique header paths: 14 framework header candidates across 12 framework owners and 154 standalone header candidates, all matched to discovery identities. Included-header metadata proves inputs to cinterop, not exhaustive declaration or runtime coverage. The 76 measured partial scopes and 73 representative runtime passes are separate units. Do not convert these counts into a full-SDK support percentage.
+`python3 tools/granularity_report.py --check` verifies `inventory/granularity.json`. Current discovery inventory: 272 canonical candidate framework rows, 6,468 framework header candidates and 1,414 standalone header candidates. Generated KLIB manifests actually include 168 unique header paths: 14 framework header candidates across 12 framework owners and 154 standalone header candidates, all matched to discovery identities. Included-header metadata proves inputs to cinterop, not exhaustive declaration or runtime coverage. The 76 measured partial scopes and 73 representative runtime passes are separate units. Do not convert these counts into a full-SDK support percentage.
 
 
 ### Eighth public C batch
