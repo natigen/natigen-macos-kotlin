@@ -6,6 +6,8 @@ import re
 import subprocess
 from pathlib import Path
 
+from header_identity import CRYPTEX, sdk_header_identity
+
 TARGETS = ("macos_arm64", "macos_x64")
 KOTLIN_VERSION = "2.5.0"
 OBJC = re.compile(r"(?m)^\s*@(?:interface|protocol|class|import)\b")
@@ -44,7 +46,7 @@ def platform_libraries(home):
 
 
 def platform_providers(home):
-    """Collect public framework and standalone ownership from installed KLIB manifests once."""
+    """Map each framework and usr/include header to the installed platform KLIBs that contain it."""
     framework_result = {}
     standalone_result = {}
     prefix = "org.jetbrains.kotlin.native.platform."
@@ -58,12 +60,11 @@ def platform_providers(home):
                 if not line.startswith("includedHeaders="):
                     continue
                 for header in line.removeprefix("includedHeaders=").split():
-                    if header.startswith("usr/include/"):
-                        standalone.setdefault(header.removeprefix("usr/include/"), set()).add(provider)
-                    elif header.startswith("System/Library/Frameworks/") and "/PrivateFrameworks/" not in header:
-                        paths = re.findall(r"(?:^|/)([^/]+)\.framework/", header)
-                        if paths:
-                            frameworks.setdefault("/".join(paths), set()).add(provider)
+                    kind, owner, name = sdk_header_identity(header) or (None, None, None)
+                    if kind == "standalone":
+                        standalone.setdefault(name, set()).add(provider)
+                    elif kind == "framework":
+                        frameworks.setdefault(owner, {}).setdefault(name, set()).add(provider)
         framework_result[target] = frameworks
         standalone_result[target] = standalone
     return framework_result, standalone_result
@@ -93,21 +94,27 @@ def module_map_names(root):
 
 def framework_rows(root, builtins, providers=None):
     providers = providers or {target: {} for target in TARGETS}
+    # Some public frameworks are links into the OS cryptex, which is still the public SDK surface.
+    roots = (root, root.parents[2] / CRYPTEX / "System/Library/Frameworks")
+
+    def public(path):
+        return any(inside(path, base) for base in roots)
+
     def visit(container, prefix=""):
-        if not container.is_dir() or not inside(container, root):
+        if not container.is_dir() or not public(container):
             return
         for framework in sorted(container.glob("*.framework")):
             name = framework.stem
             identity = f"{prefix}{name}"
             row = {"framework": identity, "module": name, "headers": [], "module_maps": []}
-            row["builtin_header_providers"] = {target: sorted(providers[target].get(identity, set())) for target in TARGETS}
+            row["builtin_header_providers"] = {target: sorted(set().union(*providers[target].get(identity, {}).values())) for target in TARGETS}
             row["targets"] = {target: ("unsupported-by-toolchain" if builtins[target] is None else "builtin-module-present" if name in builtins[target] else "builtin-transitive-header-present" if row["builtin_header_providers"][target] else "not-tested") for target in TARGETS}
-            if name.startswith("_") or not inside(framework, root):
+            if name.startswith("_") or not public(framework):
                 row.update(status="excluded", reason="underscore implementation module or outside public framework root")
                 row["targets"] = {target: "excluded" for target in TARGETS}
                 yield row
                 continue
-            canonical = "/".join(part.removesuffix(".framework") for part in framework.resolve().relative_to(root.resolve()).parts if part.endswith(".framework"))
+            canonical = "/".join(part.removesuffix(".framework") for part in framework.resolve().parts if part.endswith(".framework"))
             if canonical != identity:
                 row.update(status="alias", alias_of=canonical, reason="framework path resolves to another SDK framework; avoid duplicate generation")
                 row["targets"] = {target: "unsupported-by-toolchain" if builtins[target] is None else "alias-of-canonical" for target in TARGETS}
@@ -118,10 +125,12 @@ def framework_rows(root, builtins, providers=None):
                 # installs) differ between hosts and carry no API: omit them so the snapshot is host-independent.
                 continue
             headers = framework / "Headers"
-            if headers.is_dir() and inside(headers, root):
+            if headers.is_dir() and public(headers):
                 row["headers"] = header_rows(headers)
+                # A provider of one header says nothing about the others, so the gap is listed by header.
+                row["headers_without_provider"] = {target: [h["name"] for h in row["headers"] if h["status"] == "candidate-not-validated" and h["name"] not in providers[target].get(identity, {})] for target in TARGETS if builtins[target] is not None}
             modules = framework / "Modules"
-            if modules.is_dir() and inside(modules, root):
+            if modules.is_dir() and public(modules):
                 row["module_maps"] = [p.name for p in sorted(modules.glob("*.modulemap")) if "private" not in p.name.lower() and p.is_file() and inside(p, modules)]
             if any(h["status"] == "candidate-not-validated" for h in row["headers"]) or row["module_maps"]:
                 row.update(status="candidate", reason="public SDK layout; documentation, availability and symbol coverage not yet validated")
@@ -148,7 +157,7 @@ def inventory(sdk, native_home, natigen):
     for header in standalone_headers:
         header["builtin_header_providers"] = {t: sorted(standalone_providers[t].get(header.get("alias_of", header["name"]), set()) | standalone_providers[t].get(header["name"], set())) for t in TARGETS}
     return {
-        "schema": 4,
+        "schema": 5,
         "scope": "Public framework and usr/include layout candidates; no private frameworks or SDK contents",
         "versions": {"xcode": command("xcodebuild", "-version").splitlines(), "sdk": command("xcrun", "--sdk", "macosx", "--show-sdk-version"), "kotlin_native": KOTLIN_VERSION, "natigen": command(natigen, "--version")},
         "summary": {"framework_rows": len(rows), "candidate_frameworks": sum(r["status"] == "candidate" for r in rows), "framework_aliases": sum(r["status"] == "alias" for r in rows), "header_candidates": sum(h["status"] == "candidate-not-validated" for r in rows for h in r["headers"]), "standalone_header_aliases": sum(h["status"] == "alias" for h in standalone_headers), "standalone_header_candidates": sum(h["status"] == "candidate-not-validated" for h in standalone_headers), "standalone_module_maps": len(standalone_maps), "standalone_builtin_header_rows": {t: sum(bool(h["builtin_header_providers"][t]) for h in standalone_headers) if libs[t] is not None else None for t in TARGETS}, "platform_libraries": {t: len(libs[t]) if libs[t] is not None else None for t in TARGETS}, "transitive_framework_rows": {t: sum(r["targets"][t] == "builtin-transitive-header-present" for r in rows) if libs[t] is not None else None for t in TARGETS}},
