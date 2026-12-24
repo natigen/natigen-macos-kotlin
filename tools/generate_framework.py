@@ -109,8 +109,8 @@ def generate(module, natigen, target, output, check=False):
     headers = [root / name for name in selected.get("headers", [selected["header"]])]
     if not root.resolve().is_relative_to(boundary.resolve()) or not boundary.resolve().is_relative_to(sdk.resolve()) or not headers or any(not header.is_file() or not header.resolve().is_relative_to(root.resolve()) for header in headers):
         raise RuntimeError(f"Reviewed public header missing: {module}")
-    if subprocess.check_output([natigen, "--version"], text=True).strip() != "natigen 0.1.0":
-        raise RuntimeError("Expected Natigen 0.1.0")
+    if subprocess.check_output([natigen, "--version"], text=True).strip() != "natigen 0.2.0":
+        raise RuntimeError("Expected Natigen 0.2.0")
     output.parent.mkdir(parents=True, exist_ok=True)
     compiler_opts = ["-isysroot", str(sdk), f"-F{frameworks}", *selected.get("compiler_opts", [])]
     include_root = sdk / "usr" / "include"

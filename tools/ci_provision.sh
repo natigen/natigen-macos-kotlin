@@ -13,8 +13,8 @@ fetch() {
 }
 
 # Digests verified against official release asset metadata or Gradle distribution checksum.
-fetch 'https://github.com/natigen/natigen-kotlin/releases/download/v0.1.0/natigen-0.1.0-aarch64-apple-darwin.tar.gz' \
-  712747b90e4866012f222b31c37a0bcebeb7c044e0850110ddc68abebe68484a "$root/natigen.tgz"
+fetch 'https://github.com/natigen/natigen-kotlin/releases/download/v0.2.0/natigen-0.2.0-aarch64-apple-darwin.tar.gz' \
+  681fd0a86b6fc1a503f52aacf5c9fc6710bde4cf15c934d67a084441913f83f1 "$root/natigen.tgz"
 mkdir "$root/natigen"
 test "$(tar -tzf "$root/natigen.tgz")" = natigen
 tar -xzf "$root/natigen.tgz" -C "$root/natigen"
@@ -55,7 +55,7 @@ rm "$root/konan24.tgz"
 "$root/konan24/bin/konanc" -version 2>&1 | grep -F 'Kotlin/Native: 2.4.21'
 "$root/konan25/bin/konanc" -target macos_arm64 -Xcheck-dependencies
 "$root/konan24/bin/konanc" -target macos_x64 -Xcheck-dependencies
-"$root/natigen/natigen" --version | grep -Fx 'natigen 0.1.0'
+"$root/natigen/natigen" --version | grep -Fx 'natigen 0.2.0'
 "$root/gradle-9.9.3/bin/gradle" --version | grep -F 'Gradle 9.9.3'
 {
   printf 'JAVA_HOME=%s\n' "$JAVA_HOME"

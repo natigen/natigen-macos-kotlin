@@ -2,7 +2,7 @@
 
 Every definition comes from `natigen --worker`. 24 new modules bind the Objective-C frameworks that `platform.*` lacks, and ten existing modules moved to cinterop's Objective-C mode, which adds functions that take a block and the Objective-C headers of CoreMediaIO, DiscRecording and DiscRecordingUI. The catalog now has 89 modules and 1,202 headers. Only six headers are still `waiting`, all new in SDK 27.3 while CI pins 27.2.
 
-The generator was a local build of `natigen-kotlin` commit `6ceebd7` (pull request 11 there, not merged or released). Natigen 0.1.0 cannot generate this, so CI fails until a release has the `objc` driver and the pin in `tools/ci_provision.sh` moves.
+The generator is Natigen 0.2.0, the first release with the `objc` driver. The work was first done with a local build of `natigen-kotlin` commit `6ceebd7`.
 
 Found on the way:
 

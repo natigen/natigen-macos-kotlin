@@ -3,7 +3,7 @@
 # Usage: tools/verify_publication.sh <natigen> [gradle] [extra Gradle arguments]
 set -euo pipefail
 cd "$(dirname "$0")/.."
-natigen="${1:?Natigen 0.1.0 executable}"
+natigen="${1:?Natigen 0.2.0 executable}"
 gradle="${2:-gradle}"
 shift $(( $# > 1 ? 2 : 1 ))
 version=$(sed -n 's/^releaseVersion=//p' gradle.properties)

@@ -72645,7 +72645,7 @@
   },
   "versions": {
     "kotlin_native": "2.5.0",
-    "natigen": "natigen 0.1.0",
+    "natigen": "natigen 0.2.0",
     "sdk": "27.3",
     "xcode": [
       "Xcode 27.3",

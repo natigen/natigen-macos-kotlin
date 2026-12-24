@@ -4,8 +4,7 @@
 | --- | --- | --- | --- |
 | Xcode 27.2 (27B52), macOS SDK 27.2 | Apple Xcode | Licensed local SDK and linker | https://developer.apple.com/xcode/ |
 | Xcode 27.3 (27C47), macOS SDK 27.3 | Apple Xcode | Second inventory snapshot; CI stays on 27.2 | https://developer.apple.com/xcode/ |
-| Natigen 0.1.0 | Verified release archive | Generate cinterop definitions | https://github.com/natigen/natigen-kotlin/releases/tag/v0.1.0 |
-| Natigen with the `objc` driver, commit 6ceebd7 | Local build until it is released | Generate every definition since T19 | https://github.com/natigen/natigen-kotlin |
+| Natigen 0.2.0 | Verified release archive | Generate cinterop definitions | https://github.com/natigen/natigen-kotlin/releases/tag/v0.2.0 |
 | Python 3 | Local interpreter | Deterministic inventory and orchestration | https://www.python.org/ |
 | Gradle 9.9.3 / Temurin 21.0.13.1 | mise | KMP build | https://gradle.org/ / https://adoptium.net/ |
 
