@@ -30,6 +30,13 @@ class LinkMatrixTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 verify_scope('sample', {**item, 'link_symbols': ['pretend']}, fields, set(), 'macos_arm64', {'_fixture'})
 
+    def test_arm64_only_scope_needs_no_symbol_on_intel(self):
+        item = {'link_symbols': ['fixture'], 'arm64_only': True}
+        fields = {'native_targets': 'macos_x64', 'interop': 'true', 'includedHeaders': 'usr/include/fixture.h'}
+        self.assertEqual(verify_scope('sample', item, fields, set(), 'macos_x64')['status'], 'generated-compiled-empty')
+        with self.assertRaises(ValueError):
+            verify_scope('sample', item, {**fields, 'native_targets': 'macos_arm64'}, set(), 'macos_arm64')
+
 
 if __name__ == '__main__':
     unittest.main()

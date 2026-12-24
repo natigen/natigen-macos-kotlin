@@ -16,7 +16,8 @@ allprojects {
     }
 }
 val frameworkCatalog = file("tools/frameworks.json")
-val generatedModules = (JsonSlurper().parse(frameworkCatalog) as Map<*, *>).keys
+val catalog = JsonSlurper().parse(frameworkCatalog) as Map<*, *>
+val generatedModules = catalog.keys
 // The other modules only re-export a few platform.* calls for the sample, so publishing them would add nothing.
 // permissions is outside the catalog: Natigen reads a header of this repository there, and it has a hand-written API.
 val publishedModules = generatedModules + "permissions"
@@ -88,7 +89,11 @@ subprojects {
                 doLast { directory.get().file("Package.kt").asFile.writeText("package dev.pyrlyn.macos.$module\n") }
             }
             extensions.configure<KotlinMultiplatformExtension> {
-                sourceSets.named { it == "macosArm64Main" }.configureEach { kotlin.srcDir(placeholder) }
+                sourceSets.named { it == "macosArm64Main" }.configureEach {
+                    kotlin.srcDir(placeholder)
+                    // cinterop reuses the types of these modules instead of declaring them again.
+                    dependencies { ((catalog[module] as Map<*, *>)["depends"] as List<*>?)?.forEach { api(project(":$it")) } }
+                }
                 macosArm64 {
                     compilations.getByName("main") {
                         cinterops.create(module) { definitionFile.set(definition) }

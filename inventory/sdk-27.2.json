@@ -148,6 +148,38 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ARKit.h",
+          "ARKitCore.h",
+          "accessory_tracking.h",
+          "anchor.h",
+          "authorization.h",
+          "barcode_detection.h",
+          "camera_frame_provider.h",
+          "camera_region.h",
+          "data.h",
+          "data_provider.h",
+          "environment_light_estimation.h",
+          "error.h",
+          "hand_skeleton.h",
+          "hand_tracking.h",
+          "identifiers.h",
+          "image_tracking.h",
+          "object.h",
+          "object_tracking.h",
+          "plane_detection.h",
+          "room_tracking.h",
+          "scene_reconstruction.h",
+          "session.h",
+          "shared_coordinate_space.h",
+          "skeleton_joint.h",
+          "stereo_properties.h",
+          "strings_collection.h",
+          "transform_correction.h",
+          "world_tracking.h"
+        ]
+      },
       "module": "ARKit",
       "module_maps": [
         "module.modulemap"
@@ -394,6 +426,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AVFAudio",
       "module_maps": [
         "module.modulemap"
@@ -1215,6 +1250,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AVFoundation",
       "module_maps": [
         "module.modulemap"
@@ -1308,6 +1346,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AVKit",
       "module_maps": [
         "module.modulemap"
@@ -1362,6 +1403,17 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AVCustomDeviceRoute.h",
+          "AVCustomRoutingActionItem.h",
+          "AVCustomRoutingController.h",
+          "AVCustomRoutingEvent.h",
+          "AVRouting.h",
+          "AVRoutingDefines.h",
+          "AVRoutingPlaybackArbiter.h"
+        ]
+      },
       "module": "AVRouting",
       "module_maps": [
         "module.modulemap"
@@ -1388,6 +1440,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Accelerate",
       "module_maps": [
         "module.modulemap"
@@ -1469,6 +1524,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "vImage",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -1683,6 +1741,16 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "blas_new.h",
+          "cblas_new.h",
+          "lapack.h",
+          "lapack_types.h",
+          "lapack_version.h",
+          "vDSP_translate.h"
+        ]
+      },
       "module": "vecLib",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -1772,6 +1840,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Accessibility",
       "module_maps": [
         "module.modulemap"
@@ -1828,6 +1899,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AccessoryAccess",
       "module_maps": [
         "module.modulemap"
@@ -1884,6 +1958,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Accounts",
       "module_maps": [
         "module.modulemap"
@@ -1908,6 +1985,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ActivityKit.h"
+        ]
+      },
       "module": "ActivityKit",
       "module_maps": [
         "module.modulemap"
@@ -1939,6 +2021,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AdServices",
       "module_maps": [
         "module.modulemap"
@@ -1970,6 +2055,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AdSupport",
       "module_maps": [
         "module.modulemap"
@@ -2091,6 +2179,14 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ABActionsC.h",
+          "ABAddressBookC.h",
+          "ABGlobalsC.h",
+          "ABPeoplePickerC.h"
+        ]
+      },
       "module": "AddressBook",
       "module_maps": [
         "module.modulemap"
@@ -2115,6 +2211,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AppIntents.h"
+        ]
+      },
       "module": "AppIntents",
       "module_maps": [
         "module.modulemap"
@@ -2139,6 +2240,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AppIntentsTypeSupport.h"
+        ]
+      },
       "module": "AppIntentsTypeSupport",
       "module_maps": [
         "module.modulemap"
@@ -3680,6 +3786,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "NSFileWrapper.h",
+          "NSSpellServer.h"
+        ]
+      },
       "module": "AppKit",
       "module_maps": [
         "module.modulemap"
@@ -3711,6 +3823,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AppTrackingTransparency",
       "module_maps": [
         "module.modulemap"
@@ -3735,6 +3850,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ASKPluginObject.h"
+        ]
+      },
       "module": "AppleScriptKit",
       "module_maps": [
         "module.modulemap"
@@ -3759,6 +3879,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AppleScriptObjC.h"
+        ]
+      },
       "module": "AppleScriptObjC",
       "module_maps": [
         "module.modulemap"
@@ -3785,6 +3910,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ApplicationServices",
       "module_maps": [
         "module.modulemap"
@@ -3841,6 +3969,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ATS",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -3905,6 +4036,13 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ATSUnicodeDrawing.h",
+          "ATSUnicodeFonts.h",
+          "ATSUnicodeObjects.h"
+        ]
+      },
       "module": "ATSUI",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -4091,6 +4229,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "HIServices",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -4167,6 +4308,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "PrintCore",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -4251,6 +4395,18 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ATSUnicode.h",
+          "ATSUnicodeDirectAccess.h",
+          "ATSUnicodeDrawing.h",
+          "ATSUnicodeFlattening.h",
+          "ATSUnicodeFonts.h",
+          "ATSUnicodeGlyphs.h",
+          "ATSUnicodeObjects.h",
+          "ATSUnicodeTypes.h"
+        ]
+      },
       "module": "QD",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -4275,6 +4431,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SpeechSynthesis",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -4480,6 +4639,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AudioUnitCarbonView.h"
+        ]
+      },
       "module": "AudioToolbox",
       "module_maps": [
         "module.modulemap"
@@ -4566,6 +4730,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AUCocoaUIView.h",
+          "AudioUnitCarbonView.h"
+        ]
+      },
       "module": "AudioUnit",
       "module_maps": [
         "module.modulemap"
@@ -4660,6 +4830,25 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AVB17221ACMPInterface.h",
+          "AVB17221ACMPMessage.h",
+          "AVB17221AECPInterface.h",
+          "AVB17221AECPMessage.h",
+          "AVB17221Entity.h",
+          "AVB17221EntityDiscovery.h",
+          "AVB17221EntityDiscoveryDelegate.h",
+          "AVB1722ControlInterface.h",
+          "AVBCentralManager.h",
+          "AVBConstants.h",
+          "AVBEthernetInterface.h",
+          "AVBIPAddress.h",
+          "AVBInterface.h",
+          "AVBMACAddress.h",
+          "AudioVideoBridging.h"
+        ]
+      },
       "module": "AudioVideoBridging",
       "module_maps": [
         "module.modulemap"
@@ -4673,18 +4862,541 @@
     },
     {
       "builtin_header_providers": {
-        "macos_arm64": [],
+        "macos_arm64": [
+          "AuthenticationServices"
+        ],
         "macos_x64": []
       },
       "framework": "AuthenticationServices",
-      "headers": [],
+      "headers": [
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAccountAuthenticationModificationController.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAccountAuthenticationModificationExtensionContext.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAccountAuthenticationModificationReplacePasswordWithSignInWithAppleRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAccountAuthenticationModificationRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAccountAuthenticationModificationUpgradePasswordToStrongPasswordRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAccountAuthenticationModificationViewController.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorization.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationAppleIDButton.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationAppleIDCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationAppleIDProvider.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationAppleIDRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationController.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "ASAuthorizationCustomMethod.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "ASAuthorizationError.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationOpenIDRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPasswordProvider.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPasswordRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPlatformPublicKeyCredentialAssertion.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPlatformPublicKeyCredentialAssertionRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPlatformPublicKeyCredentialDescriptor.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPlatformPublicKeyCredentialProvider.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPlatformPublicKeyCredentialRegistration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPlatformPublicKeyCredentialRegistrationRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationProvider.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationProviderExtensionAuthorizationRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationProviderExtensionAuthorizationResult.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationProviderExtensionLoginConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationProviderExtensionLoginManager.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationProviderExtensionRegistrationHandler.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationProviderExtensionUserLoginConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialAssertion.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialAssertionRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialConstants.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialDescriptor.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialLargeBlobAssertionInput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialLargeBlobAssertionOutput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialLargeBlobRegistrationInput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialLargeBlobRegistrationOutput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialPRFAssertionInput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialPRFAssertionOutput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialPRFRegistrationInput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialPRFRegistrationOutput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialParameters.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialRegistration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationPublicKeyCredentialRegistrationRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSecurityKeyPublicKeyCredentialAssertion.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSecurityKeyPublicKeyCredentialAssertionRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSecurityKeyPublicKeyCredentialDescriptor.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSecurityKeyPublicKeyCredentialProvider.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSecurityKeyPublicKeyCredentialRegistration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSecurityKeyPublicKeyCredentialRegistrationRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSingleSignOnCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSingleSignOnProvider.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationSingleSignOnRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserExternallyAuthenticatableRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserPlatformPublicKeyCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserPlatformPublicKeyCredentialAssertionRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserPlatformPublicKeyCredentialProvider.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserPlatformPublicKeyCredentialRegistrationRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserPublicKeyCredentialManager.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserSecurityKeyPublicKeyCredentialAssertionRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserSecurityKeyPublicKeyCredentialProvider.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASAuthorizationWebBrowserSecurityKeyPublicKeyCredentialRegistrationRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "ASCOSEConstants.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASCredentialIdentity.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASCredentialIdentityStore.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASCredentialIdentityStoreState.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASCredentialProviderExtensionContext.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASCredentialProviderViewController.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASCredentialRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASCredentialServiceIdentifier.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "ASExtensionErrors.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "ASFoundation.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASGeneratePasswordsRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASGeneratedPassword.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "ASGeneratedPasswordKind.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASOneTimeCodeCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASOneTimeCodeCredentialIdentity.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASOneTimeCodeCredentialRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyAssertionCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyAssertionCredentialExtensionInput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyAssertionCredentialExtensionOutput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyCredentialIdentity.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyCredentialRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyCredentialRequestParameters.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyRegistrationCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyRegistrationCredentialExtensionInput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasskeyRegistrationCredentialExtensionOutput.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasswordCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasswordCredentialIdentity.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPasswordCredentialRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPublicKeyCredential.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASPublicKeyCredentialClientData.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASSavePasswordRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASSettingsHelper.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASWebAuthenticationSession.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASWebAuthenticationSessionCallback.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASWebAuthenticationSessionRequest.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASWebAuthenticationSessionWebBrowserSessionHandling.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "ASWebAuthenticationSessionWebBrowserSessionManager.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "AuthenticationServices.h",
+          "status": "candidate-not-validated"
+        }
+      ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AuthenticationServices",
-      "module_maps": [],
-      "reason": "underscore implementation module or outside public framework root",
-      "status": "excluded",
+      "module_maps": [
+        "module.modulemap"
+      ],
+      "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
+      "status": "candidate",
       "targets": {
-        "macos_arm64": "excluded",
-        "macos_x64": "excluded"
+        "macos_arm64": "builtin-module-present",
+        "macos_x64": "unsupported-by-toolchain"
       }
     },
     {
@@ -4762,6 +5474,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AutomaticAssessmentConfiguration",
       "module_maps": [
         "module.modulemap"
@@ -4868,6 +5583,21 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AMAction.h",
+          "AMAppleScriptAction.h",
+          "AMAttributesForAnalyzer.h",
+          "AMBundleAction.h",
+          "AMShellScriptAction.h",
+          "AMWorkflow.h",
+          "AMWorkflowController.h",
+          "AMWorkflowView.h",
+          "AMWorkspace.h",
+          "Automator.h",
+          "AutomatorErrors.h"
+        ]
+      },
       "module": "Automator",
       "module_maps": [
         "module.modulemap"
@@ -4974,6 +5704,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "BASizeCalculationMethod.h"
+        ]
+      },
       "module": "BackgroundAssets",
       "module_maps": [
         "module.modulemap"
@@ -5020,6 +5755,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "BackgroundTasks",
       "module_maps": [
         "module.modulemap"
@@ -5064,6 +5802,15 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "BEAudioSession.h",
+          "BEMacros.h",
+          "BEMemory.h",
+          "BEkevent.h",
+          "BrowserEngineCore.h"
+        ]
+      },
       "module": "BrowserEngineCore",
       "module_maps": [
         "module.modulemap"
@@ -5253,6 +6000,44 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "BEAccessibility.h",
+          "BEAccessibilityConstants.h",
+          "BEAccessibilityRemoteElement.h",
+          "BEAccessibilityTextMarker.h",
+          "BEAutoFillTextSuggestion.h",
+          "BECapability.h",
+          "BEContextMenuConfiguration.h",
+          "BEDownloads.h",
+          "BEDragInteraction.h",
+          "BEExtensionProcess.h",
+          "BEKeyEntry.h",
+          "BEKeyEntryContext.h",
+          "BELayerHierarchy.h",
+          "BELayerHierarchyHandle.h",
+          "BELayerHierarchyHostingTransactionCoordinator.h",
+          "BELayerHierarchyHostingView.h",
+          "BEMacros.h",
+          "BEMemory.h",
+          "BENetworkingProcess.h",
+          "BERenderingProcess.h",
+          "BEScrollView.h",
+          "BETextAlternatives.h",
+          "BETextDocumentContext.h",
+          "BETextDocumentRequest.h",
+          "BETextInput.h",
+          "BETextInputDelegate.h",
+          "BETextInteraction.h",
+          "BETextInteractionDelegate.h",
+          "BETextSelectionTypes.h",
+          "BETextSuggestion.h",
+          "BEWebAppManifest.h",
+          "BEWebContentFilter.h",
+          "BEWebContentProcess.h",
+          "BrowserEngineKit.h"
+        ]
+      },
       "module": "BrowserEngineKit",
       "module_maps": [
         "module.modulemap"
@@ -5289,6 +6074,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "BusinessChat",
       "module_maps": [
         "module.modulemap"
@@ -5370,6 +6158,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CFNetwork",
       "module_maps": [
         "module.modulemap"
@@ -5439,6 +6230,20 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CalAlarm.h",
+          "CalAttendee.h",
+          "CalCalendar.h",
+          "CalCalendarItem.h",
+          "CalCalendarStore.h",
+          "CalEvent.h",
+          "CalRecurrenceRule.h",
+          "CalTask.h",
+          "CalendarStore.h",
+          "CalendarStoreErrors.h"
+        ]
+      },
       "module": "CalendarStore",
       "module_maps": [
         "module.modulemap"
@@ -5585,6 +6390,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CXSetTranslatingCallAction.h"
+        ]
+      },
       "module": "CallKit",
       "module_maps": [
         "module.modulemap"
@@ -5625,6 +6435,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "Carbon.h"
+        ]
+      },
       "module": "Carbon",
       "module_maps": [
         "module.modulemap"
@@ -5664,6 +6479,14 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CMCalibrator.h",
+          "ColorPicker.h",
+          "CommonPanels.h",
+          "FontPanel.h"
+        ]
+      },
       "module": "CommonPanels",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -5976,6 +6799,69 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AEInteraction.h",
+          "Appearance.h",
+          "CarbonEvents.h",
+          "CarbonEventsCore.h",
+          "ControlDefinitions.h",
+          "Controls.h",
+          "Dialogs.h",
+          "Drag.h",
+          "Events.h",
+          "HIAccessibility.h",
+          "HIArchive.h",
+          "HIButtonViews.h",
+          "HIClockView.h",
+          "HICocoaView.h",
+          "HIComboBox.h",
+          "HIContainerViews.h",
+          "HIDataBrowser.h",
+          "HIDisclosureViews.h",
+          "HIGeometry.h",
+          "HIImageViews.h",
+          "HILittleArrows.h",
+          "HIMenuView.h",
+          "HIObject.h",
+          "HIPopupButton.h",
+          "HIProgressViews.h",
+          "HIRelevanceBar.h",
+          "HIScrollView.h",
+          "HISearchField.h",
+          "HISegmentedView.h",
+          "HISeparator.h",
+          "HISlider.h",
+          "HITabbedView.h",
+          "HITextLengthFilter.h",
+          "HITextUtils.h",
+          "HITextViews.h",
+          "HITheme.h",
+          "HIToolbar.h",
+          "HIToolbox.h",
+          "HIToolboxDebugging.h",
+          "HIView.h",
+          "HIWindowViews.h",
+          "IBCarbonRuntime.h",
+          "IMKInputSession.h",
+          "Keyboards.h",
+          "Lists.h",
+          "MacApplication.h",
+          "MacHelp.h",
+          "MacTextEditor.h",
+          "MacWindows.h",
+          "Menus.h",
+          "Notification.h",
+          "Scrap.h",
+          "TSMTE.h",
+          "TextEdit.h",
+          "TextInputSources.h",
+          "TextServices.h",
+          "Translation.h",
+          "TranslationExtensions.h",
+          "TypeSelect.h"
+        ]
+      },
       "module": "HIToolbox",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -6003,6 +6889,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AppleHelp.h",
+          "Help.h"
+        ]
+      },
       "module": "Help",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -6025,6 +6917,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ImageCapture.h"
+        ]
+      },
       "module": "ImageCapture",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -6103,6 +7000,19 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ASDebugging.h",
+          "ASRegistry.h",
+          "AppleScript.h",
+          "DigitalHubRegistry.h",
+          "FinderRegistry.h",
+          "OSA.h",
+          "OSAComp.h",
+          "OSAGeneric.h",
+          "OpenScripting.h"
+        ]
+      },
       "module": "OpenScripting",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -6140,6 +7050,14 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "KeychainHI.h",
+          "SecCertificateSupport.h",
+          "SecurityHI.h",
+          "URLAccess.h"
+        ]
+      },
       "module": "SecurityHI",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -6162,6 +7080,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "SpeechRecognition.h"
+        ]
+      },
       "module": "SpeechRecognition",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -6257,6 +7180,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Cinematic",
       "module_maps": [
         "module.modulemap"
@@ -6343,6 +7269,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ClassKit",
       "module_maps": [
         "module.modulemap"
@@ -6367,6 +7296,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ClassKitUI.h"
+        ]
+      },
       "module": "ClassKitUI",
       "module_maps": [
         "module.modulemap"
@@ -6658,6 +7592,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CloudKit",
       "module_maps": [
         "module.modulemap"
@@ -6684,6 +7621,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Cocoa",
       "module_maps": [
         "module.modulemap"
@@ -6725,6 +7665,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Collaboration",
       "module_maps": [
         "module.modulemap"
@@ -6781,6 +7724,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ColorSync",
       "module_maps": [
         "module.modulemap"
@@ -6896,6 +7842,26 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CompositorServices.h",
+          "cp_base.h",
+          "cp_conditionals.h",
+          "cp_error.h",
+          "cp_types.h",
+          "drawable.h",
+          "drawable_render_context.h",
+          "frame.h",
+          "frame_timing.h",
+          "layer_renderer.h",
+          "layer_renderer_capabilities.h",
+          "layer_renderer_configuration.h",
+          "layer_renderer_layout.h",
+          "layer_renderer_properties.h",
+          "tracking_area.h",
+          "view.h"
+        ]
+      },
       "module": "CompositorServices",
       "module_maps": [
         "module.modulemap"
@@ -6997,6 +7963,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ComputeGraph",
       "module_maps": [
         "module.modulemap"
@@ -7173,6 +8142,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Contacts",
       "module_maps": [
         "module.modulemap"
@@ -7214,6 +8186,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ContactsUI",
       "module_maps": [
         "module.modulemap"
@@ -7301,6 +8276,13 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AudioDriverPlugIn.h",
+          "AudioHardwareTapping.h",
+          "CATapDescription.h"
+        ]
+      },
       "module": "CoreAudio",
       "module_maps": [
         "module.modulemap"
@@ -7367,6 +8349,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreAudioKit",
       "module_maps": [
         "module.modulemap"
@@ -7403,6 +8388,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreAudioTypes",
       "module_maps": [
         "module.modulemap"
@@ -7519,6 +8507,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreBluetooth",
       "module_maps": [
         "module.modulemap"
@@ -7830,6 +8821,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreData",
       "module_maps": [
         "module.modulemap"
@@ -8104,6 +9098,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreFoundation",
       "module_maps": [
         "module.modulemap"
@@ -8385,6 +9382,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreGraphics",
       "module_maps": [
         "module.modulemap"
@@ -8462,6 +9462,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreHaptics",
       "module_maps": [
         "module.modulemap"
@@ -8608,6 +9611,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreImage",
       "module_maps": [
         "module.modulemap"
@@ -8774,6 +9780,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreLocation",
       "module_maps": [
         "module.modulemap"
@@ -8885,6 +9894,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreMIDI",
       "module_maps": [
         "module.modulemap"
@@ -9282,6 +10294,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreML",
       "module_maps": [
         "module.modulemap"
@@ -9408,6 +10423,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreMedia",
       "module_maps": [
         "module.modulemap"
@@ -9497,6 +10515,24 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CMIOExtension.h",
+          "CMIOExtensionDevice.h",
+          "CMIOExtensionProperties.h",
+          "CMIOExtensionProvider.h",
+          "CMIOExtensionStream.h",
+          "CMIOHardware.h",
+          "CMIOHardwareControl.h",
+          "CMIOHardwareDevice.h",
+          "CMIOHardwareObject.h",
+          "CMIOHardwarePlugIn.h",
+          "CMIOHardwareStream.h",
+          "CMIOHardwareSystem.h",
+          "CMIOSampleBuffer.h",
+          "CoreMediaIO.h"
+        ]
+      },
       "module": "CoreMediaIO",
       "module_maps": [
         "module.modulemap"
@@ -9703,6 +10739,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreMotion",
       "module_maps": [
         "module.modulemap"
@@ -9734,6 +10773,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "Components.k.h"
+        ]
+      },
       "module": "CoreServices",
       "module_maps": [
         "module.modulemap"
@@ -9800,6 +10844,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "AE",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10059,6 +11106,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CarbonCore",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10083,6 +11133,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "DictionaryServices",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10107,6 +11160,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "FSEvents",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10176,6 +11232,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "LaunchServices",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10225,6 +11284,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Metadata",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10304,6 +11366,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "OSServices",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10353,6 +11418,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SearchKit",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10382,6 +11450,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SharedFileList",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -10501,6 +11572,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreSpotlight",
       "module_maps": [
         "module.modulemap"
@@ -10587,6 +11661,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreTelephony",
       "module_maps": [
         "module.modulemap"
@@ -10713,6 +11790,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreText",
       "module_maps": [
         "module.modulemap"
@@ -10737,6 +11817,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CoreTransferable.h"
+        ]
+      },
       "module": "CoreTransferable",
       "module_maps": [
         "module.modulemap"
@@ -10853,6 +11938,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreVideo",
       "module_maps": [
         "module.modulemap"
@@ -10924,6 +12012,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CoreWLAN",
       "module_maps": [
         "module.modulemap"
@@ -11074,6 +12165,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CryptoTokenKit",
       "module_maps": [
         "module.modulemap"
@@ -11098,6 +12192,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "DVDPlayback.h"
+        ]
+      },
       "module": "DVDPlayback",
       "module_maps": [
         "module.modulemap"
@@ -11134,6 +12233,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "DataDetection",
       "module_maps": [
         "module.modulemap"
@@ -11225,6 +12327,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "DeviceCheck",
       "module_maps": [
         "module.modulemap"
@@ -11276,6 +12381,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "DeviceDiscoveryExtension",
       "module_maps": [
         "module.modulemap"
@@ -11325,6 +12433,16 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "DirServices.h",
+          "DirServicesConst.h",
+          "DirServicesCustom.h",
+          "DirServicesTypes.h",
+          "DirServicesUtils.h",
+          "DirectoryService.h"
+        ]
+      },
       "module": "DirectoryService",
       "module_maps": [
         "module.modulemap"
@@ -11489,6 +12607,39 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "DRBurn.h",
+          "DRBurn_ContentSupport.h",
+          "DRCDText.h",
+          "DRContentFile.h",
+          "DRContentFolder.h",
+          "DRContentObject.h",
+          "DRContentProperties.h",
+          "DRContentTrack.h",
+          "DRCoreBurn.h",
+          "DRCoreCDText.h",
+          "DRCoreDevice.h",
+          "DRCoreErase.h",
+          "DRCoreErrors.h",
+          "DRCoreNotifications.h",
+          "DRCoreObject.h",
+          "DRCoreStatus.h",
+          "DRCoreTrack.h",
+          "DRDevice.h",
+          "DRErase.h",
+          "DRFSObject.h",
+          "DRFile.h",
+          "DRFolder.h",
+          "DRMSF.h",
+          "DRMSFFormatter.h",
+          "DRNotificationCenter.h",
+          "DRStatus.h",
+          "DRTrack.h",
+          "DRTrack_ContentSupport.h",
+          "DiscRecording.h"
+        ]
+      },
       "module": "DiscRecording",
       "module_maps": [
         "module.modulemap"
@@ -11553,6 +12704,19 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "DRBurnProgressPanel.h",
+          "DRBurnSession.h",
+          "DRBurnSetupPanel.h",
+          "DREraseProgressPanel.h",
+          "DREraseSession.h",
+          "DREraseSetupPanel.h",
+          "DRSetupPanel.h",
+          "DiscRecordingUI.h",
+          "DiscRecordingUIResources.h"
+        ]
+      },
       "module": "DiscRecordingUI",
       "module_maps": [
         "module.modulemap"
@@ -11594,6 +12758,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "DiskArbitration",
       "module_maps": [
         "module.modulemap"
@@ -11634,6 +12801,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "DockKit.h"
+        ]
+      },
       "module": "DockKit",
       "module_maps": [
         "module.modulemap"
@@ -12088,6 +13260,97 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "DriverKit.h",
+          "IOBufferMemoryDescriptor.h",
+          "IOCommand.h",
+          "IOCommandPool.h",
+          "IODMACommand.h",
+          "IODataQueueDispatchSource.h",
+          "IODispatchQueue.h",
+          "IODispatchSource.h",
+          "IOEventLink.h",
+          "IOExtensiblePaniclog.h",
+          "IOHistogramReporter.h",
+          "IOInterruptDispatchSource.h",
+          "IOKernelReportStructs.h",
+          "IOKitKeys.h",
+          "IOKitUser/IOBufferMemoryDescriptor.h",
+          "IOKitUser/IODataQueueDispatchSource.h",
+          "IOKitUser/IODispatchQueue.h",
+          "IOKitUser/IODispatchSource.h",
+          "IOKitUser/IOInterruptDispatchSource.h",
+          "IOKitUser/IOMemoryDescriptor.h",
+          "IOKitUser/IOMemoryMap.h",
+          "IOKitUser/IOService.h",
+          "IOKitUser/IOTimerDispatchSource.h",
+          "IOKitUser/IOUserServer.h",
+          "IOKitUser/OSAction.h",
+          "IOKitUser/OSArray.h",
+          "IOKitUser/OSBoolean.h",
+          "IOKitUser/OSCollection.h",
+          "IOKitUser/OSContainer.h",
+          "IOKitUser/OSData.h",
+          "IOKitUser/OSDictionary.h",
+          "IOKitUser/OSNumber.h",
+          "IOKitUser/OSObject.h",
+          "IOKitUser/OSSerialization.h",
+          "IOKitUser/OSString.h",
+          "IOLib.h",
+          "IOMemoryDescriptor.h",
+          "IOMemoryMap.h",
+          "IORPC.h",
+          "IOReportLegend.h",
+          "IOReportTypes.h",
+          "IOReporter.h",
+          "IOReporterDefs.h",
+          "IOReporters.h",
+          "IOReturn.h",
+          "IOService.h",
+          "IOServiceNotificationDispatchSource.h",
+          "IOServiceStateNotificationDispatchSource.h",
+          "IOSimpleReporter.h",
+          "IOStateReporter.h",
+          "IOTimerDispatchSource.h",
+          "IOTypes.h",
+          "IOUserClient.h",
+          "IOUserServer.h",
+          "IOWorkGroup.h",
+          "OSAction.h",
+          "OSAllocation.h",
+          "OSArray.h",
+          "OSBoolean.h",
+          "OSBoundedArray.h",
+          "OSBoundedArrayRef.h",
+          "OSBoundedPtr.h",
+          "OSBoundedPtrFwd.h",
+          "OSBundle.h",
+          "OSCollection.h",
+          "OSCollections.h",
+          "OSContainer.h",
+          "OSData.h",
+          "OSDictionary.h",
+          "OSMappedFile.h",
+          "OSMetaClass.h",
+          "OSNumber.h",
+          "OSObject.h",
+          "OSOrderedSet.h",
+          "OSPtr.h",
+          "OSSerialization.h",
+          "OSSet.h",
+          "OSSharedPtr.h",
+          "OSString.h",
+          "bounded_array.h",
+          "bounded_array_ref.h",
+          "bounded_ptr.h",
+          "bounded_ptr_fwd.h",
+          "macro_help.h",
+          "queue.h",
+          "queue_implementation.h",
+          "safe_allocation.h"
+        ]
+      },
       "module": "DriverKit",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -12202,6 +13465,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "EventKit",
       "module_maps": [
         "module.modulemap"
@@ -12238,6 +13504,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ExceptionHandling",
       "module_maps": [
         "module.modulemap"
@@ -12274,6 +13543,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ExecutionPolicy",
       "module_maps": [
         "module.modulemap"
@@ -12303,6 +13575,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "EXMacros.h",
+          "ExtensionFoundation.h"
+        ]
+      },
       "module": "ExtensionFoundation",
       "module_maps": [
         "module.modulemap"
@@ -12337,6 +13615,13 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "EXAppExtensionBrowserViewController.h",
+          "EXHostViewController.h",
+          "ExtensionKit.h"
+        ]
+      },
       "module": "ExtensionKit",
       "module_maps": [
         "module.modulemap"
@@ -12393,6 +13678,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ExternalAccessory",
       "module_maps": [
         "module.modulemap"
@@ -12534,6 +13822,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "FSKit",
       "module_maps": [
         "module.modulemap"
@@ -12661,6 +13952,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "FileProvider",
       "module_maps": [
         "module.modulemap"
@@ -12702,6 +13996,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "FileProviderUI",
       "module_maps": [
         "module.modulemap"
@@ -12764,6 +14061,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "FinderSync",
       "module_maps": [
         "module.modulemap"
@@ -12800,6 +14100,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ForceFeedback",
       "module_maps": [
         "module.modulemap"
@@ -13686,6 +14989,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "NSItemProviderReadingWriting.h"
+        ]
+      },
       "module": "Foundation",
       "module_maps": [
         "module.modulemap"
@@ -13848,6 +15156,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "GLKit",
       "module_maps": [
         "module.modulemap"
@@ -13949,6 +15260,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "GLUT",
       "module_maps": [
         "module.modulemap"
@@ -14005,6 +15319,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "GSS",
       "module_maps": [
         "module.modulemap"
@@ -14351,6 +15668,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "GameController",
       "module_maps": [
         "module.modulemap"
@@ -14622,6 +15942,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "GameKit",
       "module_maps": [
         "module.modulemap"
@@ -14653,6 +15976,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "GameSave",
       "module_maps": [
         "module.modulemap"
@@ -14864,6 +16190,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "GameplayKit",
       "module_maps": [
         "module.modulemap"
@@ -15397,6 +16726,106 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "HKActivitySummary.h",
+          "HKActivitySummaryQuery.h",
+          "HKAnchoredObjectQuery.h",
+          "HKAppleSleepingBreathingDisturbancesClassification.h",
+          "HKAppleWalkingSteadinessClassification.h",
+          "HKAttachment.h",
+          "HKAttachmentStore.h",
+          "HKAudiogramSample.h",
+          "HKAudiogramSensitivityPoint.h",
+          "HKAudiogramSensitivityPointClampingRange.h",
+          "HKAudiogramSensitivityTest.h",
+          "HKCDADocumentSample.h",
+          "HKCategorySample.h",
+          "HKCategoryValues.h",
+          "HKCharacteristicObjects.h",
+          "HKCharacteristicValues.h",
+          "HKClinicalCoding.h",
+          "HKClinicalRecord.h",
+          "HKClinicalType.h",
+          "HKContactsLensSpecification.h",
+          "HKContactsPrescription.h",
+          "HKCorrelation.h",
+          "HKCorrelationQuery.h",
+          "HKCumulativeQuantitySample.h",
+          "HKCumulativeQuantitySeriesSample.h",
+          "HKDefines.h",
+          "HKDeletedObject.h",
+          "HKDevice.h",
+          "HKDiscreteQuantitySample.h",
+          "HKDocumentQuery.h",
+          "HKDocumentSample.h",
+          "HKElectrocardiogram.h",
+          "HKElectrocardiogramQuery.h",
+          "HKFHIRRelease.h",
+          "HKFHIRResource.h",
+          "HKFHIRVersion.h",
+          "HKGAD7Assessment.h",
+          "HKGlassesLensSpecification.h",
+          "HKGlassesPrescription.h",
+          "HKHealthConceptIdentifier.h",
+          "HKHealthStore.h",
+          "HKHeartbeatSeriesBuilder.h",
+          "HKHeartbeatSeriesQuery.h",
+          "HKHeartbeatSeriesSample.h",
+          "HKLensSpecification.h",
+          "HKLiveWorkoutBuilder.h",
+          "HKLiveWorkoutDataSource.h",
+          "HKLiveWorkoutZoneUpdate.h",
+          "HKMedicationConcept.h",
+          "HKMedicationDoseEvent.h",
+          "HKMetadata.h",
+          "HKMetadataEnums.h",
+          "HKObject.h",
+          "HKObjectType.h",
+          "HKObserverQuery.h",
+          "HKPHQ9Assessment.h",
+          "HKQuantity.h",
+          "HKQuantityAggregationStyle.h",
+          "HKQuantitySample.h",
+          "HKQuantitySeriesSampleBuilder.h",
+          "HKQuantitySeriesSampleQuery.h",
+          "HKQuery.h",
+          "HKQueryAnchor.h",
+          "HKQueryDescriptor.h",
+          "HKSample.h",
+          "HKSampleQuery.h",
+          "HKScoredAssessment.h",
+          "HKSeriesBuilder.h",
+          "HKSeriesSample.h",
+          "HKSource.h",
+          "HKSourceQuery.h",
+          "HKSourceRevision.h",
+          "HKStateOfMind.h",
+          "HKStatistics.h",
+          "HKStatisticsCollectionQuery.h",
+          "HKStatisticsQuery.h",
+          "HKTypeIdentifiers.h",
+          "HKUnit.h",
+          "HKUserAnnotatedMedication.h",
+          "HKUserAnnotatedMedicationQuery.h",
+          "HKVerifiableClinicalRecord.h",
+          "HKVerifiableClinicalRecordQuery.h",
+          "HKVerifiableClinicalRecordSubject.h",
+          "HKVisionPrescription.h",
+          "HKVisionPrism.h",
+          "HKWorkout.h",
+          "HKWorkoutActivity.h",
+          "HKWorkoutActivityType.h",
+          "HKWorkoutBuilder.h",
+          "HKWorkoutConfiguration.h",
+          "HKWorkoutEffortRelationshipQuery.h",
+          "HKWorkoutRoute.h",
+          "HKWorkoutRouteBuilder.h",
+          "HKWorkoutRouteQuery.h",
+          "HKWorkoutSession.h",
+          "HealthKit.h"
+        ]
+      },
       "module": "HealthKit",
       "module_maps": [
         "module.modulemap"
@@ -15528,6 +16957,17 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "hv.h",
+          "hv_arch_vmx.h",
+          "hv_arch_x86.h",
+          "hv_error.h",
+          "hv_intr.h",
+          "hv_types.h",
+          "hv_vmx.h"
+        ]
+      },
       "module": "Hypervisor",
       "module_maps": [
         "module.modulemap"
@@ -15577,6 +17017,16 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ICAApplication.h",
+          "ICACamera.h",
+          "ICADevice.h",
+          "ICADevices.h",
+          "ICD_CameraCalls.h",
+          "ICD_ScannerCalls.h"
+        ]
+      },
       "module": "ICADevices",
       "module_maps": [
         "module.modulemap"
@@ -15733,6 +17183,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "IOBluetooth",
       "module_maps": [
         "module.modulemap"
@@ -15787,6 +17240,17 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "IOBluetoothUI.h",
+          "IOBluetoothUIUserLib.h",
+          "objc/IOBluetoothDeviceSelectorController.h",
+          "objc/IOBluetoothObjectPushUIController.h",
+          "objc/IOBluetoothPairingController.h",
+          "objc/IOBluetoothPasskeyDisplay.h",
+          "objc/IOBluetoothServiceBrowserController.h"
+        ]
+      },
       "module": "IOBluetoothUI",
       "module_maps": [
         "module.modulemap"
@@ -16528,6 +17992,24 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AppleConvergedIPCKeys.h",
+          "avc/IOFireWireAVCConsts.h",
+          "avc/IOFireWireAVCLib.h",
+          "firewire/IOFWIsoch.h",
+          "firewire/IOFireWireFamilyCommon.h",
+          "firewire/IOFireWireLib.h",
+          "firewire/IOFireWireLibIsoch.h",
+          "iokitmig.h",
+          "ndrvsupport/IOMacOSTypes.h",
+          "ndrvsupport/IOMacOSVideo.h",
+          "sbp2/IOFireWireSBP2Lib.h",
+          "storage/IOFireWireStorageCharacteristics.h",
+          "storage/nvme/NVMeSMARTLibExternal.h",
+          "video/IOVideoDeviceUserClient.h"
+        ]
+      },
       "module": "IOKit",
       "module_maps": [
         "module.modulemap"
@@ -16579,6 +18061,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "IOSurface",
       "module_maps": [
         "module.modulemap"
@@ -16680,6 +18165,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "IOUSBHost",
       "module_maps": [
         "module.modulemap"
@@ -16838,6 +18326,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "IdentityLookup",
       "module_maps": [
         "module.modulemap"
@@ -16919,6 +18410,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ImageCaptureCore",
       "module_maps": [
         "module.modulemap"
@@ -16975,6 +18469,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ImageIO",
       "module_maps": [
         "module.modulemap"
@@ -16999,6 +18496,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ImagePlayground.h"
+        ]
+      },
       "module": "ImagePlayground",
       "module_maps": [
         "module.modulemap"
@@ -17056,6 +18558,14 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "IMKCandidates.h",
+          "IMKInputController.h",
+          "IMKServer.h",
+          "InputMethodKit.h"
+        ]
+      },
       "module": "InputMethodKit",
       "module_maps": [
         "module.modulemap"
@@ -17095,6 +18605,14 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "InstallerPane.h",
+          "InstallerPlugins.h",
+          "InstallerSection.h",
+          "InstallerState.h"
+        ]
+      },
       "module": "InstallerPlugins",
       "module_maps": [
         "module.modulemap"
@@ -17129,6 +18647,13 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "IMAVControl.h",
+          "IMAVManager.h",
+          "IMService.h"
+        ]
+      },
       "module": "InstantMessage",
       "module_maps": [
         "module.modulemap"
@@ -19175,6 +20700,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Intents",
       "module_maps": [
         "module.modulemap"
@@ -19221,6 +20749,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "IntentsUI",
       "module_maps": [
         "module.modulemap"
@@ -19358,6 +20889,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "JavaRuntimeSupport",
       "module_maps": [
         "module.modulemap"
@@ -19371,18 +20905,101 @@
     },
     {
       "builtin_header_providers": {
-        "macos_arm64": [],
+        "macos_arm64": [
+          "JavaScriptCore"
+        ],
         "macos_x64": []
       },
       "framework": "JavaScriptCore",
-      "headers": [],
+      "headers": [
+        {
+          "language_hint": "c-candidate",
+          "name": "JSBase.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "JSContext.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "JSContextRef.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "JSExport.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "JSManagedValue.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "JSObjectRef.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "JSStringRef.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "JSStringRefCF.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "JSTypedArray.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "JSValue.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "JSValueRef.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "JSVirtualMachine.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "JavaScript.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "JavaScriptCore.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WebKitAvailability.h",
+          "status": "candidate-not-validated"
+        }
+      ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "JavaScriptCore",
-      "module_maps": [],
-      "reason": "underscore implementation module or outside public framework root",
-      "status": "excluded",
+      "module_maps": [
+        "module.modulemap"
+      ],
+      "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
+      "status": "candidate",
       "targets": {
-        "macos_arm64": "excluded",
-        "macos_x64": "excluded"
+        "macos_arm64": "builtin-module-present",
+        "macos_x64": "unsupported-by-toolchain"
       }
     },
     {
@@ -19453,6 +21070,22 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CredentialsCache.h",
+          "CredentialsCache2.h",
+          "Kerberos.h",
+          "KerberosLogin.h",
+          "com_err.h",
+          "gssapi.h",
+          "gssapi_generic.h",
+          "gssapi_krb5.h",
+          "krb5.h",
+          "locate_plugin.h",
+          "preauth_plugin.h",
+          "profile.h"
+        ]
+      },
       "module": "Kerberos",
       "module_maps": [
         "module.modulemap"
@@ -25169,6 +26802,1010 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "AFKHIDTBDevice/AFKHIDTBDevice.h",
+          "Airship/Airship.h",
+          "Airship/AirshipDevice.hpp",
+          "Airship/AirshipDriver.hpp",
+          "Airship/AirshipPCIDevice.hpp",
+          "Airship/acipc.h",
+          "Airship/base.h",
+          "Airship/buffer.h",
+          "Airship/centauri_alpha.h",
+          "Airship/client.h",
+          "Airship/daleipc.h",
+          "Airship/device_transport.h",
+          "Airship/driver.h",
+          "Airship/interrupt.h",
+          "Airship/keys.h",
+          "Airship/monitor.h",
+          "AirshipDaleBaseband/AirshipDaleBasebandPublic.h",
+          "AppleFirmwareKit/AFKEndpointInterface.h",
+          "AppleFirmwareKit/AFKMemoryDescriptorOptions.h",
+          "AppleFirmwareKit/AFKTightbeamEndpoint.h",
+          "AppleFirmwareKit/AFKUserDataPipe.h",
+          "AppleGPIOUserClientShared.h",
+          "AppleVTL/VTLAdapter.hpp",
+          "AppleVTL/VTLSession.hpp",
+          "AppleVTL/VTLTransportInterface.hpp",
+          "BluetoothDriverKit/BluetoothDriverKit.h",
+          "DriverKit/IOBufferMemoryDescriptor.h",
+          "DriverKit/IODMACommand.h",
+          "DriverKit/IODataQueueDispatchSource.h",
+          "DriverKit/IODispatchQueue.h",
+          "DriverKit/IODispatchSource.h",
+          "DriverKit/IOEventLink.h",
+          "DriverKit/IOExtensiblePaniclog.h",
+          "DriverKit/IOInterruptDispatchSource.h",
+          "DriverKit/IOKernelReportStructs.h",
+          "DriverKit/IOKitKeys.h",
+          "DriverKit/IOMemoryDescriptor.h",
+          "DriverKit/IOMemoryMap.h",
+          "DriverKit/IORPC.h",
+          "DriverKit/IOReportTypes.h",
+          "DriverKit/IOReturn.h",
+          "DriverKit/IOService.h",
+          "DriverKit/IOServiceNotificationDispatchSource.h",
+          "DriverKit/IOServiceStateNotificationDispatchSource.h",
+          "DriverKit/IOTypes.h",
+          "DriverKit/IOUserClient.h",
+          "DriverKit/IOUserServer.h",
+          "DriverKit/IOWorkGroup.h",
+          "DriverKit/OSAction.h",
+          "DriverKit/OSBoundedArray.h",
+          "DriverKit/OSBoundedArrayRef.h",
+          "DriverKit/OSBoundedPtr.h",
+          "DriverKit/OSBoundedPtrFwd.h",
+          "DriverKit/OSObject.h",
+          "DriverKit/bounded_array.h",
+          "DriverKit/bounded_array_ref.h",
+          "DriverKit/bounded_ptr.h",
+          "DriverKit/bounded_ptr_fwd.h",
+          "DriverKit/macro_help.h",
+          "DriverKit/queue_implementation.h",
+          "DriverKit/safe_allocation.h",
+          "Exclaves/Exclaves.h",
+          "Exclaves/IOMemoryStore.h",
+          "HIDDriverKit/IOHIDDevice.h",
+          "HIDDriverKit/IOHIDDeviceTypes.h",
+          "HIDDriverKit/IOHIDEventService.h",
+          "HIDDriverKit/IOHIDInterface.h",
+          "IOHIDPowerSource/IOHIDPowerSource.h",
+          "IOHIDPowerSource/IOHIDTranslationService.h",
+          "IOKit/AppleBasebandBridgeKeys.h",
+          "IOKit/IOBSD.h",
+          "IOKit/IOBufferMemoryDescriptor.h",
+          "IOKit/IOCatalogue.h",
+          "IOKit/IOCircularDataQueue.h",
+          "IOKit/IOCircularDataQueueImplementation.h",
+          "IOKit/IOCommand.h",
+          "IOKit/IOCommandGate.h",
+          "IOKit/IOCommandPool.h",
+          "IOKit/IOConditionLock.h",
+          "IOKit/IODMACommand.h",
+          "IOKit/IODMAController.h",
+          "IOKit/IODMAEventSource.h",
+          "IOKit/IODataQueue.h",
+          "IOKit/IODataQueueShared.h",
+          "IOKit/IODeviceMemory.h",
+          "IOKit/IODeviceTreeSupport.h",
+          "IOKit/IOEventSource.h",
+          "IOKit/IOFilterInterruptEventSource.h",
+          "IOKit/IOGuardPageMemoryDescriptor.h",
+          "IOKit/IOInterleavedMemoryDescriptor.h",
+          "IOKit/IOInterruptController.h",
+          "IOKit/IOInterruptEventSource.h",
+          "IOKit/IOInterrupts.h",
+          "IOKit/IOKernelReportStructs.h",
+          "IOKit/IOKitDebug.h",
+          "IOKit/IOKitDiagnosticsUserClient.h",
+          "IOKit/IOKitKeys.h",
+          "IOKit/IOKitServer.h",
+          "IOKit/IOLib.h",
+          "IOKit/IOLocks.h",
+          "IOKit/IOMapTypes.h",
+          "IOKit/IOMapper.h",
+          "IOKit/IOMemoryCursor.h",
+          "IOKit/IOMemoryDescriptor.h",
+          "IOKit/IOMessage.h",
+          "IOKit/IOMultiMemoryDescriptor.h",
+          "IOKit/IONVRAM.h",
+          "IOKit/IONotifier.h",
+          "IOKit/IOPlatformExpert.h",
+          "IOKit/IOProviderPropertyMerger.h",
+          "IOKit/IORPC.h",
+          "IOKit/IORangeAllocator.h",
+          "IOKit/IORegistryEntry.h",
+          "IOKit/IOReportMacros.h",
+          "IOKit/IOReportTypes.h",
+          "IOKit/IOReturn.h",
+          "IOKit/IOService.h",
+          "IOKit/IOServicePM.h",
+          "IOKit/IOServiceStateNotificationEventSource.h",
+          "IOKit/IOSharedDataQueue.h",
+          "IOKit/IOSharedLock.h",
+          "IOKit/IOSubMemoryDescriptor.h",
+          "IOKit/IOTimeStamp.h",
+          "IOKit/IOTimerEventSource.h",
+          "IOKit/IOTypes.h",
+          "IOKit/IOUserClient.h",
+          "IOKit/IOUserServer.h",
+          "IOKit/IOWorkLoop.h",
+          "IOKit/OSMessageNotification.h",
+          "IOKit/PassthruInterruptController.h",
+          "IOKit/acpi/IOACPIPlatformDevice.h",
+          "IOKit/acpi/IOACPIPlatformExpert.h",
+          "IOKit/acpi/IOACPITypes.h",
+          "IOKit/assert.h",
+          "IOKit/ata/ATADeviceNub.h",
+          "IOKit/ata/ATATimerEventSource.h",
+          "IOKit/ata/IOATABusCommand.h",
+          "IOKit/ata/IOATABusInfo.h",
+          "IOKit/ata/IOATACommand.h",
+          "IOKit/ata/IOATAController.h",
+          "IOKit/ata/IOATADevConfig.h",
+          "IOKit/ata/IOATADevice.h",
+          "IOKit/ata/IOATARegI386.h",
+          "IOKit/ata/IOATATypes.h",
+          "IOKit/ata/IOPCIATA.h",
+          "IOKit/audio/BigNum128.h",
+          "IOKit/audio/IOAudioBlitterLibDispatch.h",
+          "IOKit/audio/IOAudioControl.h",
+          "IOKit/audio/IOAudioControlUserClient.h",
+          "IOKit/audio/IOAudioDebug.h",
+          "IOKit/audio/IOAudioDefines.h",
+          "IOKit/audio/IOAudioDevice.h",
+          "IOKit/audio/IOAudioEngine.h",
+          "IOKit/audio/IOAudioEngineUserClient.h",
+          "IOKit/audio/IOAudioLevelControl.h",
+          "IOKit/audio/IOAudioPort.h",
+          "IOKit/audio/IOAudioSelectorControl.h",
+          "IOKit/audio/IOAudioStream.h",
+          "IOKit/audio/IOAudioTimeIntervalFilter.h",
+          "IOKit/audio/IOAudioToggleControl.h",
+          "IOKit/audio/IOAudioTypes.h",
+          "IOKit/avc/IOFireWireAVCCommand.h",
+          "IOKit/avc/IOFireWireAVCConsts.h",
+          "IOKit/avc/IOFireWireAVCRequestSpace.h",
+          "IOKit/avc/IOFireWireAVCTargetSpace.h",
+          "IOKit/avc/IOFireWireAVCUnit.h",
+          "IOKit/avc/IOFireWireAVCUserClientCommon.h",
+          "IOKit/avc/IOFireWirePCRSpace.h",
+          "IOKit/bluetooth/Bluetooth.h",
+          "IOKit/bluetooth/BluetoothAssignedNumbers.h",
+          "IOKit/bluetooth/IOBluetoothHIDDriver.h",
+          "IOKit/bluetooth/IOBluetoothHIDDriverTypes.h",
+          "IOKit/bluetooth/IOBluetoothTypes.h",
+          "IOKit/firewire/IOConfigDirectory.h",
+          "IOKit/firewire/IOFWAddressSpace.h",
+          "IOKit/firewire/IOFWAsyncStreamListener.h",
+          "IOKit/firewire/IOFWCommand.h",
+          "IOKit/firewire/IOFWDCL.h",
+          "IOKit/firewire/IOFWDCLPool.h",
+          "IOKit/firewire/IOFWDCLProgram.h",
+          "IOKit/firewire/IOFWDCLTranslator.h",
+          "IOKit/firewire/IOFWIsochChannel.h",
+          "IOKit/firewire/IOFWIsochPort.h",
+          "IOKit/firewire/IOFWLocalIsochPort.h",
+          "IOKit/firewire/IOFWPHYPacketListener.h",
+          "IOKit/firewire/IOFWPhysicalAddressSpace.h",
+          "IOKit/firewire/IOFWPseudoAddressSpace.h",
+          "IOKit/firewire/IOFWRegs.h",
+          "IOKit/firewire/IOFWSimpleContiguousPhysicalAddressSpace.h",
+          "IOKit/firewire/IOFWSimplePhysicalAddressSpace.h",
+          "IOKit/firewire/IOFWSyncer.h",
+          "IOKit/firewire/IOFWUserObjectExporter.h",
+          "IOKit/firewire/IOFWUtils.h",
+          "IOKit/firewire/IOFireWireBus.h",
+          "IOKit/firewire/IOFireWireController.h",
+          "IOKit/firewire/IOFireWireDevice.h",
+          "IOKit/firewire/IOFireWireFamilyCommon.h",
+          "IOKit/firewire/IOFireWireIRMAllocation.h",
+          "IOKit/firewire/IOFireWireLocalNode.h",
+          "IOKit/firewire/IOFireWireMultiIsochReceive.h",
+          "IOKit/firewire/IOFireWireNub.h",
+          "IOKit/firewire/IOFireWirePowerManager.h",
+          "IOKit/firewire/IOFireWireUnit.h",
+          "IOKit/firewire/IOLocalConfigDirectory.h",
+          "IOKit/firewire/IORemoteConfigDirectory.h",
+          "IOKit/graphics/GTrace.hpp",
+          "IOKit/graphics/IOAccelClientConnect.h",
+          "IOKit/graphics/IOAccelSurfaceConnect.h",
+          "IOKit/graphics/IOAccelTypes.h",
+          "IOKit/graphics/IOAccelerator.h",
+          "IOKit/graphics/IODisplay.h",
+          "IOKit/graphics/IOFramebuffer.h",
+          "IOKit/graphics/IOFramebufferShared.h",
+          "IOKit/graphics/IOGraphicsDevice.h",
+          "IOKit/graphics/IOGraphicsEngine.h",
+          "IOKit/graphics/IOGraphicsInterfaceTypes.h",
+          "IOKit/graphics/IOGraphicsTypes.h",
+          "IOKit/hid/IOHIDDevice.h",
+          "IOKit/hid/IOHIDDeviceKeys.h",
+          "IOKit/hid/IOHIDDeviceTypes.h",
+          "IOKit/hid/IOHIDElement.h",
+          "IOKit/hid/IOHIDEventServiceKeys.h",
+          "IOKit/hid/IOHIDEventServiceTypes.h",
+          "IOKit/hid/IOHIDInterface.h",
+          "IOKit/hid/IOHIDKeys.h",
+          "IOKit/hid/IOHIDProperties.h",
+          "IOKit/hid/IOHIDUsageTables.h",
+          "IOKit/hidevent/IOFastPathHIDService.h",
+          "IOKit/hidevent/IOFastPathService.h",
+          "IOKit/hidevent/IOFastPathUserClient.h",
+          "IOKit/hidevent/IOHIDEventDriver.h",
+          "IOKit/hidevent/IOHIDEventService.h",
+          "IOKit/hidevent/IOHIDUtility.h",
+          "IOKit/hidsystem/IOHIDDescriptorParser.h",
+          "IOKit/hidsystem/IOHIDParameter.h",
+          "IOKit/hidsystem/IOHIDShared.h",
+          "IOKit/hidsystem/IOHIDSystem.h",
+          "IOKit/hidsystem/IOHIDTypes.h",
+          "IOKit/hidsystem/IOHIDUsageTables.h",
+          "IOKit/hidsystem/IOHIDWorkLoop.h",
+          "IOKit/hidsystem/IOHIDevice.h",
+          "IOKit/hidsystem/IOHIKeyboard.h",
+          "IOKit/hidsystem/IOHIKeyboardMapper.h",
+          "IOKit/hidsystem/IOHIPointing.h",
+          "IOKit/hidsystem/IOLLEvent.h",
+          "IOKit/hidsystem/ev_keymap.h",
+          "IOKit/i2c/IOI2CInterface.h",
+          "IOKit/ndrvsupport/IOMacOSTypes.h",
+          "IOKit/ndrvsupport/IOMacOSVideo.h",
+          "IOKit/ndrvsupport/IONDRVFramebuffer.h",
+          "IOKit/ndrvsupport/IONDRVLibraries.h",
+          "IOKit/ndrvsupport/IONDRVSupport.h",
+          "IOKit/network/IOBasicOutputQueue.h",
+          "IOKit/network/IOEthernetController.h",
+          "IOKit/network/IOEthernetInterface.h",
+          "IOKit/network/IOEthernetStats.h",
+          "IOKit/network/IOGatedOutputQueue.h",
+          "IOKit/network/IOKernelDebugger.h",
+          "IOKit/network/IOMbufMemoryCursor.h",
+          "IOKit/network/IONetworkController.h",
+          "IOKit/network/IONetworkData.h",
+          "IOKit/network/IONetworkInterface.h",
+          "IOKit/network/IONetworkMedium.h",
+          "IOKit/network/IONetworkStats.h",
+          "IOKit/network/IOOutputQueue.h",
+          "IOKit/network/IOPacketQueue.h",
+          "IOKit/nvram/IONVRAMController.h",
+          "IOKit/pci/IOAGPDevice.h",
+          "IOKit/pci/IOPCIBridge.h",
+          "IOKit/pci/IOPCIDevice.h",
+          "IOKit/pci/IOPCIFamilyDefinitions.h",
+          "IOKit/platform/AppleMacIO.h",
+          "IOKit/platform/AppleMacIODevice.h",
+          "IOKit/platform/AppleNMI.h",
+          "IOKit/platform/ApplePlatformExpert.h",
+          "IOKit/platform/IOPlatformIO.h",
+          "IOKit/power/IOPwrController.h",
+          "IOKit/pwr_mgt/IOPM.h",
+          "IOKit/pwr_mgt/IOPMAssertionTypes.h",
+          "IOKit/pwr_mgt/IOPMLibDefs.h",
+          "IOKit/pwr_mgt/IOPMPowerSource.h",
+          "IOKit/pwr_mgt/IOPMPowerSourceList.h",
+          "IOKit/pwr_mgt/IOPMpowerState.h",
+          "IOKit/pwr_mgt/IOPowerConnection.h",
+          "IOKit/pwr_mgt/RootDomain.h",
+          "IOKit/rtc/IORTCController.h",
+          "IOKit/sbp2/IOFireWireSBP2LSIWorkaroundDescriptor.h",
+          "IOKit/sbp2/IOFireWireSBP2LUN.h",
+          "IOKit/sbp2/IOFireWireSBP2Login.h",
+          "IOKit/sbp2/IOFireWireSBP2ManagementORB.h",
+          "IOKit/sbp2/IOFireWireSBP2ORB.h",
+          "IOKit/sbp2/IOFireWireSBP2Target.h",
+          "IOKit/sbp2/IOFireWireSBP2UserClient.h",
+          "IOKit/sbp2/IOFireWireSBP2UserClientCommon.h",
+          "IOKit/sbp2/IOFireWireSerialBusProtocolTransport.h",
+          "IOKit/scsi/IOBDServices.h",
+          "IOKit/scsi/IOBlockStorageServices.h",
+          "IOKit/scsi/IOCompactDiscServices.h",
+          "IOKit/scsi/IODVDServices.h",
+          "IOKit/scsi/IOReducedBlockServices.h",
+          "IOKit/scsi/IOSCSIBlockCommandsDevice.h",
+          "IOKit/scsi/IOSCSIMultimediaCommandsDevice.h",
+          "IOKit/scsi/IOSCSIPeripheralDeviceNub.h",
+          "IOKit/scsi/IOSCSIPeripheralDeviceType00.h",
+          "IOKit/scsi/IOSCSIPeripheralDeviceType05.h",
+          "IOKit/scsi/IOSCSIPeripheralDeviceType07.h",
+          "IOKit/scsi/IOSCSIPeripheralDeviceType0E.h",
+          "IOKit/scsi/IOSCSIPrimaryCommandsDevice.h",
+          "IOKit/scsi/IOSCSIProtocolInterface.h",
+          "IOKit/scsi/IOSCSIProtocolServices.h",
+          "IOKit/scsi/IOSCSIReducedBlockCommandsDevice.h",
+          "IOKit/scsi/SCSICmds_INQUIRY_Definitions.h",
+          "IOKit/scsi/SCSICmds_MODE_Definitions.h",
+          "IOKit/scsi/SCSICmds_READ_CAPACITY_Definitions.h",
+          "IOKit/scsi/SCSICmds_REPORT_LUNS_Definitions.h",
+          "IOKit/scsi/SCSICmds_REQUEST_SENSE_Defs.h",
+          "IOKit/scsi/SCSICommandDefinitions.h",
+          "IOKit/scsi/SCSICommandOperationCodes.h",
+          "IOKit/scsi/SCSIPort.h",
+          "IOKit/scsi/SCSITask.h",
+          "IOKit/scsi/spi/IOSCSIParallelControllerCharacteristics.h",
+          "IOKit/scsi/spi/IOSCSIParallelInterfaceController.h",
+          "IOKit/storage/IOAppleLabelScheme.h",
+          "IOKit/storage/IOApplePartitionScheme.h",
+          "IOKit/storage/IOBDBlockStorageDevice.h",
+          "IOKit/storage/IOBDBlockStorageDriver.h",
+          "IOKit/storage/IOBDMedia.h",
+          "IOKit/storage/IOBDMediaBSDClient.h",
+          "IOKit/storage/IOBDTypes.h",
+          "IOKit/storage/IOBlockStorageDevice.h",
+          "IOKit/storage/IOBlockStorageDriver.h",
+          "IOKit/storage/IOBlockStoragePerfControlExports.h",
+          "IOKit/storage/IOCDBlockStorageDevice.h",
+          "IOKit/storage/IOCDBlockStorageDriver.h",
+          "IOKit/storage/IOCDMedia.h",
+          "IOKit/storage/IOCDMediaBSDClient.h",
+          "IOKit/storage/IOCDPartitionScheme.h",
+          "IOKit/storage/IOCDTypes.h",
+          "IOKit/storage/IODVDBlockStorageDevice.h",
+          "IOKit/storage/IODVDBlockStorageDriver.h",
+          "IOKit/storage/IODVDMedia.h",
+          "IOKit/storage/IODVDMediaBSDClient.h",
+          "IOKit/storage/IODVDTypes.h",
+          "IOKit/storage/IOFDiskPartitionScheme.h",
+          "IOKit/storage/IOFilterScheme.h",
+          "IOKit/storage/IOFireWireStorageCharacteristics.h",
+          "IOKit/storage/IOGUIDPartitionScheme.h",
+          "IOKit/storage/IOMedia.h",
+          "IOKit/storage/IOMediaBSDClient.h",
+          "IOKit/storage/IOPartitionScheme.h",
+          "IOKit/storage/IOStorage.h",
+          "IOKit/storage/IOStorageCardCharacteristics.h",
+          "IOKit/storage/IOStorageControllerCharacteristics.h",
+          "IOKit/storage/IOStorageDeviceCharacteristics.h",
+          "IOKit/storage/IOStorageProtocolCharacteristics.h",
+          "IOKit/storage/ata/IOATAPIProtocolTransport.h",
+          "IOKit/storage/ata/IOATAStorageDefines.h",
+          "IOKit/stream/IOStream.h",
+          "IOKit/stream/IOStreamFamily.h",
+          "IOKit/stream/IOStreamShared.h",
+          "IOKit/stream/IOStreamUserClient.h",
+          "IOKit/system.h",
+          "IOKit/system_management/IOWatchDogTimer.h",
+          "IOKit/usb/AppleUSBDefinitions.h",
+          "IOKit/usb/AppleUSBHostBulkHIDDevice.h",
+          "IOKit/usb/IOUSBHostControllerInterfaceDefinitions.h",
+          "IOKit/usb/IOUSBHostControllerInterfaceHelpers.h",
+          "IOKit/usb/IOUSBHostDevice.h",
+          "IOKit/usb/IOUSBHostFamily.h",
+          "IOKit/usb/IOUSBHostFamilyDefinitions.h",
+          "IOKit/usb/IOUSBHostHIDDevice.h",
+          "IOKit/usb/IOUSBHostIOSource.h",
+          "IOKit/usb/IOUSBHostInterface.h",
+          "IOKit/usb/IOUSBHostPipe.h",
+          "IOKit/usb/IOUSBHostStream.h",
+          "IOKit/usb/StandardUSB.h",
+          "IOKit/usb/USB.h",
+          "IOKit/usb/USBSpec.h",
+          "IOKit/video/IOVideoControlDictionary.h",
+          "IOKit/video/IOVideoDevice.h",
+          "IOKit/video/IOVideoDeviceClientInit.h",
+          "IOKit/video/IOVideoDeviceShared.h",
+          "IOKit/video/IOVideoDeviceUserClient.h",
+          "IOKit/video/IOVideoStream.h",
+          "IOKit/video/IOVideoStreamDictionary.h",
+          "IOKit/video/IOVideoStreamFormatDictionary.h",
+          "IOKit/video/IOVideoTypes.h",
+          "IOKitUser/IOBlockStorageDevice.h",
+          "IOKitUser/IOBufferMemoryDescriptor.h",
+          "IOKitUser/IODataQueueDispatchSource.h",
+          "IOKitUser/IODispatchQueue.h",
+          "IOKitUser/IODispatchSource.h",
+          "IOKitUser/IOInterruptDispatchSource.h",
+          "IOKitUser/IOMemoryDescriptor.h",
+          "IOKitUser/IOMemoryMap.h",
+          "IOKitUser/IOService.h",
+          "IOKitUser/IOTimerDispatchSource.h",
+          "IOKitUser/IOUserServer.h",
+          "IOKitUser/OSAction.h",
+          "IOKitUser/OSArray.h",
+          "IOKitUser/OSBoolean.h",
+          "IOKitUser/OSCollection.h",
+          "IOKitUser/OSContainer.h",
+          "IOKitUser/OSData.h",
+          "IOKitUser/OSDictionary.h",
+          "IOKitUser/OSNumber.h",
+          "IOKitUser/OSObject.h",
+          "IOKitUser/OSSerialization.h",
+          "IOKitUser/OSString.h",
+          "PCIDriverKit/IOPCIDevice.h",
+          "PCIDriverKit/IOPCIFamilyDefinitions.h",
+          "PCIDriverKit/PCIDriverKit.h",
+          "USBDriverKit/IOUSBHostDevice.h",
+          "USBDriverKit/IOUSBHostInterface.h",
+          "USBDriverKit/IOUSBHostPipe.h",
+          "UserNotification/KUNCUserNotifications.h",
+          "UserNotification/UNDTypes.h",
+          "architecture/byte_order.h",
+          "architecture/i386/asm_help.h",
+          "architecture/i386/cpu.h",
+          "architecture/i386/desc.h",
+          "architecture/i386/io.h",
+          "architecture/i386/pio.h",
+          "architecture/i386/reg_help.h",
+          "architecture/i386/sel.h",
+          "architecture/i386/table.h",
+          "architecture/i386/tss.h",
+          "arm/arch.h",
+          "arm/atomic.h",
+          "arm/cpu_capabilities_public.h",
+          "arm/cpuid.h",
+          "arm/cpuid_internal.h",
+          "arm/endian.h",
+          "arm/limits.h",
+          "arm/locks.h",
+          "arm/machine_cpuid.h",
+          "arm/machine_routines.h",
+          "arm/memory_types.h",
+          "arm/pal_routines.h",
+          "arm/param.h",
+          "arm/profile.h",
+          "arm/signal.h",
+          "arm/thread.h",
+          "arm/trap.h",
+          "arm/types.h",
+          "arm/vmparam.h",
+          "arm64/machine_cpuid.h",
+          "arm64/machine_machdep.h",
+          "arm64/mte.h",
+          "atm/atm_types.h",
+          "bank/bank_types.h",
+          "bsm/audit.h",
+          "console/serial_protos.h",
+          "console/video_console.h",
+          "corpses/task_corpse.h",
+          "default_pager/default_pager_types.h",
+          "device/device_port.h",
+          "device/device_types.h",
+          "family/EXDisplayPipeTypes.h",
+          "gssd/gssd_mach.h",
+          "gssd/gssd_mach_types.h",
+          "hfs/hfs_encodings.h",
+          "hfs/hfs_format.h",
+          "hfs/hfs_mount.h",
+          "hfs/hfs_unistr.h",
+          "i386/asm.h",
+          "i386/cpuid.h",
+          "i386/eflags.h",
+          "i386/endian.h",
+          "i386/limits.h",
+          "i386/locks.h",
+          "i386/machine_routines.h",
+          "i386/param.h",
+          "i386/proc_reg.h",
+          "i386/profile.h",
+          "i386/signal.h",
+          "i386/trap.h",
+          "i386/types.h",
+          "i386/vmparam.h",
+          "i386/vmx.h",
+          "ipc/ipc_types.h",
+          "kdp/kdp_callout.h",
+          "kdp/kdp_en_debugger.h",
+          "kern/arithmetic_128.h",
+          "kern/assert.h",
+          "kern/backtrace.h",
+          "kern/bits.h",
+          "kern/block_hint.h",
+          "kern/cambria_layout.h",
+          "kern/circle_queue.h",
+          "kern/clock.h",
+          "kern/coalition.h",
+          "kern/cs_blobs.h",
+          "kern/debug.h",
+          "kern/ecc.h",
+          "kern/energy_perf.h",
+          "kern/exc_guard.h",
+          "kern/exc_resource.h",
+          "kern/ext_paniclog.h",
+          "kern/extmod_statistics.h",
+          "kern/host.h",
+          "kern/hv_support.h",
+          "kern/hv_support_kern.h",
+          "kern/hv_support_kext.h",
+          "kern/hvg_hypercall.h",
+          "kern/ipc_mig.h",
+          "kern/kcdata.h",
+          "kern/kern_cdata.h",
+          "kern/kern_types.h",
+          "kern/kext_alloc.h",
+          "kern/kpc.h",
+          "kern/ledger.h",
+          "kern/llc_error.h",
+          "kern/lock_annotations.h",
+          "kern/lock_attr.h",
+          "kern/lock_group.h",
+          "kern/lock_mtx.h",
+          "kern/lock_rw.h",
+          "kern/lock_sleep.h",
+          "kern/lock_stat.h",
+          "kern/lock_types.h",
+          "kern/locks.h",
+          "kern/macro_help.h",
+          "kern/monotonic.h",
+          "kern/mpqueue.h",
+          "kern/mpsc_queue.h",
+          "kern/panic_call.h",
+          "kern/percpu.h",
+          "kern/policy_internal.h",
+          "kern/priority_queue.h",
+          "kern/processor.h",
+          "kern/queue.h",
+          "kern/remote_time.h",
+          "kern/restartable.h",
+          "kern/sched_prim.h",
+          "kern/sfi.h",
+          "kern/smr_types.h",
+          "kern/socd_client.h",
+          "kern/stackshot_kpi.h",
+          "kern/task.h",
+          "kern/task_ref.h",
+          "kern/task_sanitizer_config.h",
+          "kern/telemetry.h",
+          "kern/thread.h",
+          "kern/thread_call.h",
+          "kern/thread_group.h",
+          "kern/timer_call.h",
+          "kern/trap_telemetry.h",
+          "kern/trustcache.h",
+          "kern/turnstile.h",
+          "kern/waitq.h",
+          "kern/work_interval.h",
+          "kextd/kextd_mach.h",
+          "libkern/Block.h",
+          "libkern/OSAtomic.h",
+          "libkern/OSBase.h",
+          "libkern/OSByteOrder.h",
+          "libkern/OSDebug.h",
+          "libkern/OSKextLib.h",
+          "libkern/OSMalloc.h",
+          "libkern/OSReturn.h",
+          "libkern/OSTypes.h",
+          "libkern/arm/OSByteOrder.h",
+          "libkern/c++/OSAllocation.h",
+          "libkern/c++/OSArray.h",
+          "libkern/c++/OSBoolean.h",
+          "libkern/c++/OSBoundedArray.h",
+          "libkern/c++/OSBoundedArrayRef.h",
+          "libkern/c++/OSBoundedPtr.h",
+          "libkern/c++/OSBoundedPtrFwd.h",
+          "libkern/c++/OSCPPDebug.h",
+          "libkern/c++/OSCollection.h",
+          "libkern/c++/OSCollectionIterator.h",
+          "libkern/c++/OSContainers.h",
+          "libkern/c++/OSData.h",
+          "libkern/c++/OSDictionary.h",
+          "libkern/c++/OSEndianTypes.h",
+          "libkern/c++/OSIterator.h",
+          "libkern/c++/OSKext.h",
+          "libkern/c++/OSLib.h",
+          "libkern/c++/OSMetaClass.h",
+          "libkern/c++/OSNumber.h",
+          "libkern/c++/OSObject.h",
+          "libkern/c++/OSOrderedSet.h",
+          "libkern/c++/OSPtr.h",
+          "libkern/c++/OSSerialize.h",
+          "libkern/c++/OSSet.h",
+          "libkern/c++/OSSharedPtr.h",
+          "libkern/c++/OSString.h",
+          "libkern/c++/OSSymbol.h",
+          "libkern/c++/OSUnserialize.h",
+          "libkern/c++/bounded_array.h",
+          "libkern/c++/bounded_array_ref.h",
+          "libkern/c++/bounded_ptr.h",
+          "libkern/c++/bounded_ptr_fwd.h",
+          "libkern/c++/intrusive_shared_ptr.h",
+          "libkern/c++/safe_allocation.h",
+          "libkern/copyio.h",
+          "libkern/crc.h",
+          "libkern/crypto/crypto.h",
+          "libkern/crypto/md5.h",
+          "libkern/crypto/rand.h",
+          "libkern/crypto/sha1.h",
+          "libkern/i386/OSByteOrder.h",
+          "libkern/libkern.h",
+          "libkern/locks.h",
+          "libkern/machine/OSByteOrder.h",
+          "libkern/sysctl.h",
+          "libkern/tree.h",
+          "libkern/version.h",
+          "libkern/zconf.h",
+          "libkern/zlib.h",
+          "lockd/lockd_mach.h",
+          "lockd/lockd_mach_types.h",
+          "mach/arcade_upcall_server.h",
+          "mach/arm/asm.h",
+          "mach/arm/boolean.h",
+          "mach/arm/exception.h",
+          "mach/arm/kern_return.h",
+          "mach/arm/ndr_def.h",
+          "mach/arm/processor_info.h",
+          "mach/arm/rpc.h",
+          "mach/arm/sdt_isa.h",
+          "mach/arm/syscall_sw.h",
+          "mach/arm/thread_state.h",
+          "mach/arm/thread_status.h",
+          "mach/arm/traps.h",
+          "mach/arm/vm_param.h",
+          "mach/arm/vm_types.h",
+          "mach/arm64/asm.h",
+          "mach/audit_triggers_server.h",
+          "mach/audit_triggers_types.h",
+          "mach/boolean.h",
+          "mach/clock.h",
+          "mach/clock_priv.h",
+          "mach/clock_reply_server.h",
+          "mach/clock_types.h",
+          "mach/coalition_notification_server.h",
+          "mach/doubleagent_mig_server.h",
+          "mach/doubleagent_types.h",
+          "mach/dyld_kernel.h",
+          "mach/dyld_pager.h",
+          "mach/error.h",
+          "mach/exc_server.h",
+          "mach/exception.h",
+          "mach/exception_types.h",
+          "mach/fairplayd_notification_server.h",
+          "mach/host_info.h",
+          "mach/host_notify.h",
+          "mach/host_priv.h",
+          "mach/host_reboot.h",
+          "mach/host_security.h",
+          "mach/host_special_ports.h",
+          "mach/i386/asm.h",
+          "mach/i386/boolean.h",
+          "mach/i386/exception.h",
+          "mach/i386/fp_reg.h",
+          "mach/i386/kern_return.h",
+          "mach/i386/ndr_def.h",
+          "mach/i386/processor_info.h",
+          "mach/i386/rpc.h",
+          "mach/i386/sdt_isa.h",
+          "mach/i386/thread_state.h",
+          "mach/i386/thread_status.h",
+          "mach/i386/vm_param.h",
+          "mach/i386/vm_types.h",
+          "mach/iocompressionstats_notification_server.h",
+          "mach/kern_return.h",
+          "mach/kmod.h",
+          "mach/ktrace_background.h",
+          "mach/mach_exc_server.h",
+          "mach/mach_host.h",
+          "mach/mach_interface.h",
+          "mach/mach_param.h",
+          "mach/mach_port.h",
+          "mach/mach_time.h",
+          "mach/mach_types.h",
+          "mach/mach_vm.h",
+          "mach/mach_voucher.h",
+          "mach/mach_voucher_attr_control.h",
+          "mach/mach_voucher_types.h",
+          "mach/machine/asm.h",
+          "mach/machine/boolean.h",
+          "mach/machine/exception.h",
+          "mach/machine/kern_return.h",
+          "mach/machine/ndr_def.h",
+          "mach/machine/processor_info.h",
+          "mach/machine/rpc.h",
+          "mach/machine/sdt.h",
+          "mach/machine/sdt_isa.h",
+          "mach/machine/thread_state.h",
+          "mach/machine/thread_status.h",
+          "mach/machine/vm_param.h",
+          "mach/machine/vm_types.h",
+          "mach/machine.h",
+          "mach/memory_entry.h",
+          "mach/memory_error_notification_server.h",
+          "mach/memory_object_types.h",
+          "mach/message.h",
+          "mach/mig.h",
+          "mach/mig_errors.h",
+          "mach/mig_strncpy_zerofill_support.h",
+          "mach/mig_voucher_support.h",
+          "mach/ndr.h",
+          "mach/notify.h",
+          "mach/notify_server.h",
+          "mach/policy.h",
+          "mach/port.h",
+          "mach/processor.h",
+          "mach/processor_info.h",
+          "mach/processor_set.h",
+          "mach/rpc.h",
+          "mach/sdt.h",
+          "mach/semaphore.h",
+          "mach/shared_memory_server.h",
+          "mach/shared_region.h",
+          "mach/std_types.h",
+          "mach/sync_policy.h",
+          "mach/sysdiagnose_notification_server.h",
+          "mach/task.h",
+          "mach/task_access.h",
+          "mach/task_access_server.h",
+          "mach/task_info.h",
+          "mach/task_inspect.h",
+          "mach/task_policy.h",
+          "mach/task_special_ports.h",
+          "mach/telemetry_notification_server.h",
+          "mach/thread_act.h",
+          "mach/thread_info.h",
+          "mach/thread_policy.h",
+          "mach/thread_special_ports.h",
+          "mach/thread_status.h",
+          "mach/time_value.h",
+          "mach/upl.h",
+          "mach/vfs_nspace.h",
+          "mach/vfs_nspace_server.h",
+          "mach/vm_attributes.h",
+          "mach/vm_behavior.h",
+          "mach/vm_inherit.h",
+          "mach/vm_map.h",
+          "mach/vm_param.h",
+          "mach/vm_prot.h",
+          "mach/vm_purgable.h",
+          "mach/vm_region.h",
+          "mach/vm_statistics.h",
+          "mach/vm_sync.h",
+          "mach/vm_types.h",
+          "mach/vm_types_unsafe.h",
+          "mach-o/fat.h",
+          "mach-o/fixup-chains.h",
+          "mach-o/loader.h",
+          "mach-o/nlist.h",
+          "mach-o/reloc.h",
+          "mach_debug/hash_info.h",
+          "mach_debug/ipc_info.h",
+          "mach_debug/lockgroup_info.h",
+          "mach_debug/mach_debug.h",
+          "mach_debug/mach_debug_types.h",
+          "mach_debug/page_info.h",
+          "mach_debug/vm_info.h",
+          "mach_debug/zone_info.h",
+          "machine/atomic.h",
+          "machine/byte_order.h",
+          "machine/config.h",
+          "machine/disklabel.h",
+          "machine/endian.h",
+          "machine/limits.h",
+          "machine/locks.h",
+          "machine/machine_cpc.h",
+          "machine/machine_remote_time.h",
+          "machine/machine_routines.h",
+          "machine/memory_types.h",
+          "machine/monotonic.h",
+          "machine/pal_hibernate.h",
+          "machine/pal_routines.h",
+          "machine/param.h",
+          "machine/profile.h",
+          "machine/signal.h",
+          "machine/smp.h",
+          "machine/static_if.h",
+          "machine/trap.h",
+          "machine/types.h",
+          "machine/vmparam.h",
+          "math.h",
+          "miscfs/devfs/devfs.h",
+          "miscfs/fifofs/fifo.h",
+          "miscfs/specfs/specdev.h",
+          "miscfs/union/union.h",
+          "net/bpf.h",
+          "net/dlil.h",
+          "net/ethernet.h",
+          "net/if.h",
+          "net/if_arp.h",
+          "net/if_dl.h",
+          "net/if_ether.h",
+          "net/if_ipsec.h",
+          "net/if_llc.h",
+          "net/if_media.h",
+          "net/if_mib.h",
+          "net/if_types.h",
+          "net/if_utun.h",
+          "net/if_var.h",
+          "net/if_var_status.h",
+          "net/if_vlan_var.h",
+          "net/init.h",
+          "net/ipsec_offload.h",
+          "net/kext_net.h",
+          "net/kpi_interface.h",
+          "net/kpi_interfacefilter.h",
+          "net/kpi_protocol.h",
+          "net/ndrv.h",
+          "net/necp.h",
+          "net/net_kev.h",
+          "net/network_agent.h",
+          "net/pfkeyv2.h",
+          "net/radix.h",
+          "net/route.h",
+          "netinet/bootp.h",
+          "netinet/icmp6.h",
+          "netinet/icmp_var.h",
+          "netinet/if_ether.h",
+          "netinet/igmp.h",
+          "netinet/igmp_var.h",
+          "netinet/in.h",
+          "netinet/in_arp.h",
+          "netinet/in_pcb.h",
+          "netinet/in_stat.h",
+          "netinet/in_systm.h",
+          "netinet/in_var.h",
+          "netinet/ip.h",
+          "netinet/ip6.h",
+          "netinet/ip_icmp.h",
+          "netinet/ip_var.h",
+          "netinet/kpi_ipfilter.h",
+          "netinet/mptcp_var.h",
+          "netinet/tcp.h",
+          "netinet/tcp_fsm.h",
+          "netinet/tcp_seq.h",
+          "netinet/tcp_timer.h",
+          "netinet/tcp_var.h",
+          "netinet/tcpip.h",
+          "netinet/udp.h",
+          "netinet/udp_var.h",
+          "netinet6/ah.h",
+          "netinet6/esp.h",
+          "netinet6/in6.h",
+          "netinet6/in6_var.h",
+          "netinet6/ipcomp.h",
+          "netinet6/ipsec.h",
+          "netinet6/nd6.h",
+          "netinet6/raw_ip6.h",
+          "netinet6/scope6_var.h",
+          "netkey/keysock.h",
+          "nfs/krpc.h",
+          "nfs/nfs.h",
+          "nfs/nfsproto.h",
+          "nfs/rpcv2.h",
+          "nfs/xdr_subs.h",
+          "os/alloc_util.h",
+          "os/atomic.h",
+          "os/base.h",
+          "os/cpp_util.h",
+          "os/log.h",
+          "os/object.h",
+          "os/overflow.h",
+          "os/trace.h",
+          "pexpert/boot.h",
+          "pexpert/device_tree.h",
+          "pexpert/i386/boot.h",
+          "pexpert/i386/efi.h",
+          "pexpert/i386/protos.h",
+          "pexpert/machine/boot.h",
+          "pexpert/machine/protos.h",
+          "pexpert/pexpert.h",
+          "pexpert/protos.h",
+          "platform/sptm/debug_header.h",
+          "platform/sptm/sptm_common.h",
+          "platform/sptm/sptm_xnu.h",
+          "ptrauth.h",
+          "security/audit/audit_ioctl.h",
+          "stdarg.h",
+          "stdatomic.h",
+          "stdbool.h",
+          "stddef.h",
+          "stdint.h",
+          "string.h",
+          "sys/appleapiopts.h",
+          "sys/attr.h",
+          "sys/buf.h",
+          "sys/cdefs.h",
+          "sys/commpage.h",
+          "sys/conf.h",
+          "sys/constrained_ctypes.h",
+          "sys/dir.h",
+          "sys/dirent.h",
+          "sys/disk.h",
+          "sys/disklabel.h",
+          "sys/dkstat.h",
+          "sys/domain.h",
+          "sys/errno.h",
+          "sys/ev.h",
+          "sys/event.h",
+          "sys/fcntl.h",
+          "sys/file.h",
+          "sys/filio.h",
+          "sys/imgact.h",
+          "sys/ioccom.h",
+          "sys/ioctl.h",
+          "sys/ioctl_compat.h",
+          "sys/ipc.h",
+          "sys/kauth.h",
+          "sys/kdebug.h",
+          "sys/kdebug_kernel.h",
+          "sys/kern_control.h",
+          "sys/kern_event.h",
+          "sys/kernel.h",
+          "sys/kernel_types.h",
+          "sys/kpi_mbuf.h",
+          "sys/kpi_socket.h",
+          "sys/kpi_socketfilter.h",
+          "sys/lock.h",
+          "sys/lockf.h",
+          "sys/malloc.h",
+          "sys/mbuf.h",
+          "sys/md5.h",
+          "sys/mman.h",
+          "sys/mount.h",
+          "sys/msg.h",
+          "sys/namei.h",
+          "sys/netport.h",
+          "sys/param.h",
+          "sys/paths.h",
+          "sys/posix_sem.h",
+          "sys/posix_shm.h",
+          "sys/proc.h",
+          "sys/protosw.h",
+          "sys/queue.h",
+          "sys/random.h",
+          "sys/resource.h",
+          "sys/sbuf.h",
+          "sys/select.h",
+          "sys/sem.h",
+          "sys/shm.h",
+          "sys/signal.h",
+          "sys/socket.h",
+          "sys/socketvar.h",
+          "sys/sockio.h",
+          "sys/spawn.h",
+          "sys/stat.h",
+          "sys/stdio.h",
+          "sys/sys_domain.h",
+          "sys/syscall.h",
+          "sys/sysctl.h",
+          "sys/syslimits.h",
+          "sys/syslog.h",
+          "sys/sysproto.h",
+          "sys/systm.h",
+          "sys/termios.h",
+          "sys/time.h",
+          "sys/timex.h",
+          "sys/ttycom.h",
+          "sys/types.h",
+          "sys/ubc.h",
+          "sys/ucontext.h",
+          "sys/ucred.h",
+          "sys/uio.h",
+          "sys/un.h",
+          "sys/unicode.h",
+          "sys/unistd.h",
+          "sys/unpcb.h",
+          "sys/utfconv.h",
+          "sys/vm.h",
+          "sys/vmparam.h",
+          "sys/vnode.h",
+          "sys/vnode_if.h",
+          "sys/vsock.h",
+          "sys/wait.h",
+          "sys/xattr.h",
+          "uuid/uuid.h",
+          "vfs/vfs_support.h",
+          "vm/WKdm_new.h",
+          "vm/lz4.h",
+          "vm/lz4_assembly_select.h",
+          "vm/lz4_constants.h",
+          "vm/memory_types.h",
+          "vm/pmap.h",
+          "vm/vm_compressor_algorithms.h",
+          "vm/vm_dyld_pager.h",
+          "vm/vm_far.h",
+          "vm/vm_fault.h",
+          "vm/vm_kern.h",
+          "vm/vm_map.h",
+          "vm/vm_memtag.h",
+          "vm/vm_options.h",
+          "vm/vm_pageout.h",
+          "vm/vm_shared_region.h",
+          "voucher/ipc_pthread_priority_types.h",
+          "x86_64/cpc_x86_64.h",
+          "x86_64/machine_remote_time.h",
+          "x86_64/static_if.h"
+        ]
+      },
       "module": "Kernel",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -25193,6 +27830,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "KernelManagement",
       "module_maps": [
         "module.modulemap"
@@ -25222,6 +27862,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "lber.h",
+          "ldap.h"
+        ]
+      },
       "module": "LDAP",
       "module_maps": [
         "module.modulemap"
@@ -25246,6 +27892,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "LatentSemanticMapping.h"
+        ]
+      },
       "module": "LatentSemanticMapping",
       "module_maps": [
         "module.modulemap"
@@ -25313,6 +27964,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "LinkPresentation",
       "module_maps": [
         "module.modulemap"
@@ -25344,6 +27998,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "LinkSecurity",
       "module_maps": [
         "module.modulemap"
@@ -25486,6 +28143,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "LocalAuthentication",
       "module_maps": [
         "module.modulemap"
@@ -25527,6 +28187,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "LocalAuthenticationEmbeddedUI",
       "module_maps": [
         "module.modulemap"
@@ -25843,6 +28506,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MLCompute",
       "module_maps": [
         "module.modulemap"
@@ -25979,6 +28645,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MailKit",
       "module_maps": [
         "module.modulemap"
@@ -26433,6 +29102,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MapKit",
       "module_maps": [
         "module.modulemap"
@@ -26759,6 +29431,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Matter",
       "module_maps": [
         "module.modulemap"
@@ -26783,6 +29458,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "MatterSupport.h"
+        ]
+      },
       "module": "MatterSupport",
       "module_maps": [
         "module.modulemap"
@@ -26844,6 +29524,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MediaAccessibility",
       "module_maps": [
         "module.modulemap"
@@ -26895,6 +29578,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MediaExtension",
       "module_maps": [
         "module.modulemap"
@@ -26978,6 +29664,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MediaLibrary",
       "module_maps": [
         "module.modulemap"
@@ -27169,6 +29858,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MediaPlayer",
       "module_maps": [
         "module.modulemap"
@@ -27210,6 +29902,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MediaToolbox",
       "module_maps": [
         "module.modulemap"
@@ -27727,6 +30422,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Metal",
       "module_maps": [
         "module.modulemap"
@@ -27796,6 +30494,20 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "MTL4FXFrameInterpolator.h",
+          "MTL4FXSpatialScaler.h",
+          "MTL4FXTemporalDenoisedScaler.h",
+          "MTL4FXTemporalScaler.h",
+          "MTLFXDefines.h",
+          "MTLFXFrameInterpolator.h",
+          "MTLFXSpatialScaler.h",
+          "MTLFXTemporalDenoisedScaler.h",
+          "MTLFXTemporalScaler.h",
+          "MetalFX.h"
+        ]
+      },
       "module": "MetalFX",
       "module_maps": [
         "module.modulemap"
@@ -27842,6 +30554,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MetalKit",
       "module_maps": [
         "module.modulemap"
@@ -27911,6 +30626,13 @@
           "status": "excluded"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "MPPTensorOpsConvolution2d.h",
+          "MPPTensorOpsMatMul2d.h",
+          "MetalPerformancePrimitives.h"
+        ]
+      },
       "module": "MetalPerformancePrimitives",
       "module_maps": [
         "module.modulemap"
@@ -27937,6 +30659,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MetalPerformanceShaders",
       "module_maps": [
         "module.modulemap"
@@ -28031,6 +30756,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MPSCore",
       "module_maps": [
         "module.modulemap"
@@ -28077,6 +30805,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "MPSFColorConversionKernel.h"
+        ]
+      },
       "module": "MPSFunctions",
       "module_maps": [
         "module.modulemap"
@@ -28216,6 +30949,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MPSImage",
       "module_maps": [
         "module.modulemap"
@@ -28282,6 +31018,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MPSMatrix",
       "module_maps": [
         "module.modulemap"
@@ -28353,6 +31092,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MPSNDArray",
       "module_maps": [
         "module.modulemap"
@@ -28539,6 +31281,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MPSNeuralNetwork",
       "module_maps": [
         "module.modulemap"
@@ -28615,6 +31360,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MPSRayIntersector",
       "module_maps": [
         "module.modulemap"
@@ -28851,6 +31599,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MetalPerformanceShadersGraph",
       "module_maps": [
         "module.modulemap"
@@ -29052,6 +31803,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MetricKit",
       "module_maps": [
         "module.modulemap"
@@ -29178,6 +31932,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ModelIO",
       "module_maps": [
         "module.modulemap"
@@ -29239,6 +31996,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "MultipeerConnectivity",
       "module_maps": [
         "module.modulemap"
@@ -29347,6 +32107,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "NaturalLanguage",
       "module_maps": [
         "module.modulemap"
@@ -29418,6 +32181,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "NIBody.h"
+        ]
+      },
       "module": "NearbyInteraction",
       "module_maps": [
         "module.modulemap"
@@ -29452,6 +32220,13 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "NetFS.h",
+          "NetFSPlugin.h",
+          "NetFSUtil.h"
+        ]
+      },
       "module": "NetFS",
       "module_maps": [
         "module.modulemap"
@@ -29633,6 +32408,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Network",
       "module_maps": [
         "module.modulemap"
@@ -29964,6 +32742,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "NetworkExtension",
       "module_maps": [
         "module.modulemap"
@@ -30010,6 +32791,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "NotificationCenter",
       "module_maps": [
         "module.modulemap"
@@ -30075,6 +32859,16 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "OSAKit.h",
+          "OSALanguage.h",
+          "OSALanguageInstance.h",
+          "OSAScript.h",
+          "OSAScriptController.h",
+          "OSAScriptView.h"
+        ]
+      },
       "module": "OSAKit",
       "module_maps": [
         "module.modulemap"
@@ -30146,6 +32940,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "OSLog",
       "module_maps": [
         "module.modulemap"
@@ -30190,6 +32987,15 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "MacOSX_OALExtensions.h",
+          "OpenAL.h",
+          "al.h",
+          "alc.h",
+          "alut.h"
+        ]
+      },
       "module": "OpenAL",
       "module_maps": [
         "module.modulemap"
@@ -30249,6 +33055,18 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "cl.h",
+          "cl_ext.h",
+          "cl_gl.h",
+          "cl_gl_ext.h",
+          "cl_platform.h",
+          "gcl.h",
+          "gcl_priv.h",
+          "opencl.h"
+        ]
+      },
       "module": "OpenCL",
       "module_maps": [
         "module.modulemap"
@@ -30330,6 +33148,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "NSOpenDirectory.h"
+        ]
+      },
       "module": "OpenDirectory",
       "module_maps": [
         "module.modulemap"
@@ -30386,6 +33209,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "CFOpenDirectory",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -30502,6 +33328,16 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CGLContext.h",
+          "CGLMacro.h",
+          "gliContext.h",
+          "gliDispatch.h",
+          "gluContext.h",
+          "gluMacro.h"
+        ]
+      },
       "module": "OpenGL",
       "module_maps": [
         "module.modulemap"
@@ -30551,6 +33387,16 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "PCSC.h",
+          "mscdefines.h",
+          "musclecard.h",
+          "pcsclite.h",
+          "winscard.h",
+          "wintypes.h"
+        ]
+      },
       "module": "PCSC",
       "module_maps": [
         "module.modulemap"
@@ -30737,6 +33583,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "PDFKit",
       "module_maps": [
         "module.modulemap"
@@ -30873,6 +33722,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "PHASE",
       "module_maps": [
         "module.modulemap"
@@ -30935,6 +33787,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ParavirtualizedGraphics",
       "module_maps": [
         "module.modulemap"
@@ -31291,6 +34146,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "PKPayLaterValidator.h",
+          "PKPayLaterView.h"
+        ]
+      },
       "module": "PassKit",
       "module_maps": [
         "module.modulemap"
@@ -31397,6 +34258,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "PencilKit",
       "module_maps": [
         "module.modulemap"
@@ -31614,6 +34478,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Photos",
       "module_maps": [
         "module.modulemap"
@@ -31705,6 +34572,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "PhotosUI",
       "module_maps": [
         "module.modulemap"
@@ -31736,6 +34606,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "PreferencePanes",
       "module_maps": [
         "module.modulemap"
@@ -31760,6 +34633,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ProximityReaderStub.h"
+        ]
+      },
       "module": "ProximityReaderStub",
       "module_maps": [
         "module.modulemap"
@@ -31811,6 +34689,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "PushKit",
       "module_maps": [
         "module.modulemap"
@@ -31875,6 +34756,19 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "PTBase.h",
+          "PTChannelDescriptor.h",
+          "PTChannelManager.h",
+          "PTChannelManagerDelegate.h",
+          "PTChannelRestorationDelegate.h",
+          "PTErrors.h",
+          "PTParticipant.h",
+          "PTPushResult.h",
+          "PushToTalk.h"
+        ]
+      },
       "module": "PushToTalk",
       "module_maps": [
         "module.modulemap"
@@ -31927,6 +34821,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Quartz",
       "module_maps": [
         "module.modulemap"
@@ -32033,6 +34930,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ImageKit",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -32134,6 +35034,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "QuartzComposer",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -32168,6 +35071,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "QuartzFilters",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -32499,6 +35405,37 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "CIColor.h",
+          "CIContext.h",
+          "CIFilter.h",
+          "CIFilterGenerator.h",
+          "CIFilterShape.h",
+          "CIImage.h",
+          "CIImageAccumulator.h",
+          "CIImageProvider.h",
+          "CIKernel.h",
+          "CIPlugIn.h",
+          "CIPlugInInterface.h",
+          "CIRAWFilter.h",
+          "CISampler.h",
+          "CIVector.h",
+          "CVBase.h",
+          "CVBuffer.h",
+          "CVDisplayLink.h",
+          "CVHostTime.h",
+          "CVImageBuffer.h",
+          "CVOpenGLBuffer.h",
+          "CVOpenGLBufferPool.h",
+          "CVOpenGLTexture.h",
+          "CVOpenGLTextureCache.h",
+          "CVPixelBuffer.h",
+          "CVPixelBufferPool.h",
+          "CVPixelFormatDescription.h",
+          "CVReturn.h"
+        ]
+      },
       "module": "QuartzCore",
       "module_maps": [
         "module.modulemap"
@@ -32545,6 +35482,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "QuickLook",
       "module_maps": [
         "module.modulemap"
@@ -32611,6 +35551,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "QuickLookThumbnailing",
       "module_maps": [
         "module.modulemap"
@@ -32672,6 +35615,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "QuickLookUI",
       "module_maps": [
         "module.modulemap"
@@ -32742,6 +35688,17 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "RealityKit.h",
+          "RealityKitConfig.h",
+          "RealityKitGeometryModifier.h",
+          "RealityKitMaterialParameters.h",
+          "RealityKitSurfaceShader.h",
+          "RealityKitTextures.h",
+          "RealityKitTypes.h"
+        ]
+      },
       "module": "RealityKit",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -32764,6 +35721,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "RelevanceKit.h"
+        ]
+      },
       "module": "RelevanceKit",
       "module_maps": [
         "module.modulemap"
@@ -32820,6 +35782,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ReplayKit",
       "module_maps": [
         "module.modulemap"
@@ -32964,6 +35929,35 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ruby/backward.h",
+          "ruby/config.h",
+          "ruby/debug.h",
+          "ruby/defines.h",
+          "ruby/digest.h",
+          "ruby/encoding.h",
+          "ruby/intern.h",
+          "ruby/io.h",
+          "ruby/missing.h",
+          "ruby/onigmo.h",
+          "ruby/oniguruma.h",
+          "ruby/rb_mjit_min_header-2.6.10-arm64e.h",
+          "ruby/rb_mjit_min_header-2.6.10-x86_64.h",
+          "ruby/rb_mjit_min_header-2.6.10.h",
+          "ruby/re.h",
+          "ruby/regex.h",
+          "ruby/ruby.h",
+          "ruby/st.h",
+          "ruby/subst.h",
+          "ruby/thread.h",
+          "ruby/thread_native.h",
+          "ruby/util.h",
+          "ruby/version.h",
+          "ruby/vm.h",
+          "ruby.h"
+        ]
+      },
       "module": "Ruby",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -32975,18 +35969,126 @@
     },
     {
       "builtin_header_providers": {
-        "macos_arm64": [],
+        "macos_arm64": [
+          "SafariServices"
+        ],
         "macos_x64": []
       },
       "framework": "SafariServices",
-      "headers": [],
+      "headers": [
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFContentBlockerManager.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFContentBlockerState.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "SFError.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "SFFoundation.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariApplication.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariExtension.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariExtensionHandler.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariExtensionHandling.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariExtensionManager.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariExtensionState.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariExtensionViewController.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariPage.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariPageProperties.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariSettings.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariTab.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariToolbarItem.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFSafariWindow.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "SFSwiftOverlaySupport.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "SFUniversalLink.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "SafariServices.h",
+          "status": "candidate-not-validated"
+        }
+      ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SafariServices",
-      "module_maps": [],
-      "reason": "underscore implementation module or outside public framework root",
-      "status": "excluded",
+      "module_maps": [
+        "module.modulemap"
+      ],
+      "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
+      "status": "candidate",
       "targets": {
-        "macos_arm64": "excluded",
-        "macos_x64": "excluded"
+        "macos_arm64": "builtin-module-present",
+        "macos_x64": "unsupported-by-toolchain"
       }
     },
     {
@@ -33034,6 +36136,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SafetyKit",
       "module_maps": [
         "module.modulemap"
@@ -33260,6 +36365,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SceneKit",
       "module_maps": [
         "module.modulemap"
@@ -33331,6 +36439,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ScreenCaptureKit",
       "module_maps": [
         "module.modulemap"
@@ -33367,6 +36478,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ScreenSaver",
       "module_maps": [
         "module.modulemap"
@@ -33408,6 +36522,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ScreenTime",
       "module_maps": [
         "module.modulemap"
@@ -33449,6 +36566,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ScriptingBridge",
       "module_maps": [
         "module.modulemap"
@@ -33880,6 +37000,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Security",
       "module_maps": [
         "module.modulemap"
@@ -33916,6 +37039,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SecurityFoundation",
       "module_maps": [
         "module.modulemap"
@@ -33987,6 +37113,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SecurityInterface",
       "module_maps": [
         "module.modulemap"
@@ -34018,6 +37147,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SecurityUI",
       "module_maps": [
         "module.modulemap"
@@ -34059,6 +37191,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SensitiveContentAnalysis",
       "module_maps": [
         "module.modulemap"
@@ -34235,6 +37370,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SensorKit",
       "module_maps": [
         "module.modulemap"
@@ -34276,6 +37414,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ServiceManagement",
       "module_maps": [
         "module.modulemap"
@@ -34370,6 +37511,25 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "NSItemProvider+SWCollaborationMetadata.h",
+          "NSPasteboardItem+SWCollaborationMetadata.h",
+          "SWAttributionView.h",
+          "SWCollaborationHighlight.h",
+          "SWCollaborationView.h",
+          "SWErrors.h",
+          "SWHighlight.h",
+          "SWHighlightCenter.h",
+          "SWHighlightChangeEvent.h",
+          "SWHighlightEvent.h",
+          "SWHighlightMembershipEvent.h",
+          "SWHighlightMentionEvent.h",
+          "SWHighlightPersistenceEvent.h",
+          "SWRemoveParticipantAlert.h",
+          "SharedWithYou.h"
+        ]
+      },
       "module": "SharedWithYou",
       "module_maps": [
         "module.modulemap"
@@ -34464,6 +37624,25 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "SWAction.h",
+          "SWCollaborationActionHandler.h",
+          "SWCollaborationCoordinator.h",
+          "SWCollaborationMetadata.h",
+          "SWCollaborationOption.h",
+          "SWCollaborationOptionsGroup.h",
+          "SWCollaborationOptionsPickerGroup.h",
+          "SWCollaborationShareOptions.h",
+          "SWDefines.h",
+          "SWPerson.h",
+          "SWPersonIdentity.h",
+          "SWPersonIdentityProof.h",
+          "SWStartCollaborationAction.h",
+          "SWUpdateCollaborationParticipantsAction.h",
+          "SharedWithYouCore.h"
+        ]
+      },
       "module": "SharedWithYouCore",
       "module_maps": [
         "module.modulemap"
@@ -34555,6 +37734,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ShazamKit",
       "module_maps": [
         "module.modulemap"
@@ -34601,6 +37783,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Social",
       "module_maps": [
         "module.modulemap"
@@ -34672,6 +37857,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SoundAnalysis",
       "module_maps": [
         "module.modulemap"
@@ -34696,6 +37884,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "SpatialPreview.h"
+        ]
+      },
       "module": "SpatialPreview",
       "module_maps": [
         "module.modulemap"
@@ -34777,6 +37970,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Speech",
       "module_maps": [
         "module.modulemap"
@@ -35008,6 +38204,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SpriteKit",
       "module_maps": [
         "module.modulemap"
@@ -35039,6 +38238,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "StateReporting",
       "module_maps": [
         "module.modulemap"
@@ -35063,6 +38265,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "StickerFoundation.h"
+        ]
+      },
       "module": "StickerFoundation",
       "module_maps": [
         "module.modulemap"
@@ -35092,6 +38299,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "STKDefines.h",
+          "StickerKit.h"
+        ]
+      },
       "module": "StickerKit",
       "module_maps": [
         "module.modulemap"
@@ -35248,6 +38461,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "StoreKit",
       "module_maps": [
         "module.modulemap"
@@ -35309,6 +38525,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "SwiftUI.h",
+          "SwiftUI_Metal.h"
+        ]
+      },
       "module": "SwiftUI",
       "module_maps": [
         "module.modulemap"
@@ -35338,6 +38560,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "SwiftUICore.h",
+          "SwiftUI_Metal.h"
+        ]
+      },
       "module": "SwiftUICore",
       "module_maps": [
         "module.modulemap"
@@ -35369,6 +38597,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Symbols",
       "module_maps": [
         "module.modulemap"
@@ -35458,6 +38689,24 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "ISyncChange.h",
+          "ISyncClient.h",
+          "ISyncCommon.h",
+          "ISyncConflictPropertyType.h",
+          "ISyncCoreData.h",
+          "ISyncFilter.h",
+          "ISyncManager.h",
+          "ISyncRecordReference.h",
+          "ISyncRecordSnapshot.h",
+          "ISyncSession.h",
+          "ISyncSessionDriver.h",
+          "ISyncUIHelper.h",
+          "SyncServices.h",
+          "SyncServicesErrors.h"
+        ]
+      },
       "module": "SyncServices",
       "module_maps": [
         "module.modulemap"
@@ -35570,6 +38819,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SystemConfiguration",
       "module_maps": [
         "module.modulemap"
@@ -35596,6 +38848,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "SystemExtensions",
       "module_maps": [
         "module.modulemap"
@@ -35620,6 +38875,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "TWAIN.h"
+        ]
+      },
       "module": "TWAIN",
       "module_maps": [
         "module.modulemap"
@@ -35710,6 +38970,15 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "tcl.h",
+          "tclDecls.h",
+          "tclPlatDecls.h",
+          "tclTomMath.h",
+          "tclTomMathDecls.h"
+        ]
+      },
       "module": "Tcl",
       "module_maps": [
         "module.modulemap"
@@ -35762,6 +39031,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "ThreadNetwork",
       "module_maps": [
         "module.modulemap"
@@ -35922,6 +39194,24 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "X11/X.h",
+          "X11/Xatom.h",
+          "X11/Xfuncproto.h",
+          "X11/Xlib.h",
+          "X11/Xutil.h",
+          "X11/cursorfont.h",
+          "X11/keysym.h",
+          "X11/keysymdef.h",
+          "X11/xbytes.h",
+          "tk.h",
+          "tkDecls.h",
+          "tkIntXlibDecls.h",
+          "tkMacOSX.h",
+          "tkPlatDecls.h"
+        ]
+      },
       "module": "Tk",
       "module_maps": [],
       "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
@@ -35944,6 +39234,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "Translation.h"
+        ]
+      },
       "module": "Translation",
       "module_maps": [
         "module.modulemap"
@@ -36018,6 +39313,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "UniformTypeIdentifiers",
       "module_maps": [
         "module.modulemap"
@@ -36124,6 +39422,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "UserNotifications",
       "module_maps": [
         "module.modulemap"
@@ -36155,6 +39456,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "UserNotificationsUI",
       "module_maps": [
         "module.modulemap"
@@ -36179,6 +39483,11 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "VDADecoder.h"
+        ]
+      },
       "module": "VideoDecodeAcceleration",
       "module_maps": [
         "module.modulemap"
@@ -36285,6 +39594,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "VideoSubscriberAccount",
       "module_maps": [
         "module.modulemap"
@@ -36476,6 +39788,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "VideoToolbox",
       "module_maps": [
         "module.modulemap"
@@ -37197,6 +40512,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Virtualization",
       "module_maps": [
         "module.modulemap"
@@ -37483,6 +40801,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "Vision",
       "module_maps": [
         "module.modulemap"
@@ -37512,6 +40833,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "DocumentCamera.h",
+          "VisionKit.h"
+        ]
+      },
       "module": "VisionKit",
       "module_maps": [
         "module.modulemap"
@@ -37557,18 +40884,1165 @@
     },
     {
       "builtin_header_providers": {
-        "macos_arm64": [],
+        "macos_arm64": [
+          "WebKit"
+        ],
         "macos_x64": []
       },
       "framework": "WebKit",
-      "headers": [],
+      "headers": [
+        {
+          "language_hint": "c-candidate",
+          "name": "DOM.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMAbstractView.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMAttr.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMBlob.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCDATASection.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSS.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSCharsetRule.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSFontFaceRule.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSImportRule.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSMediaRule.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSPageRule.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSPrimitiveValue.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSRule.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSRuleList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSStyleDeclaration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSStyleRule.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSStyleSheet.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSUnknownRule.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSValue.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCSSValueList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCharacterData.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMComment.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "DOMCore.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMCounter.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMDocument.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMDocumentFragment.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMDocumentType.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMEntity.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMEntityReference.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMEvent.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMEventException.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMEventListener.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMEventTarget.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "DOMEvents.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMException.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMExtensions.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMFile.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMFileList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "DOMHTML.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLAnchorElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLAppletElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLAreaElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLBRElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLBaseElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLBaseFontElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLBodyElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLButtonElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLCollection.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLDListElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLDirectoryElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLDivElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLDocument.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLEmbedElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLFieldSetElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLFontElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLFormElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLFrameElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLFrameSetElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLHRElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLHeadElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLHeadingElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLHtmlElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLIFrameElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLImageElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLInputElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLLIElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLLabelElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLLegendElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLLinkElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLMapElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLMarqueeElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLMenuElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLMetaElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLModElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLOListElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLObjectElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLOptGroupElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLOptionElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLOptionsCollection.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLParagraphElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLParamElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLPreElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLQuoteElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLScriptElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLSelectElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLStyleElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLTableCaptionElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLTableCellElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLTableColElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLTableElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLTableRowElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLTableSectionElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLTextAreaElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLTitleElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMHTMLUListElement.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMImplementation.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMKeyboardEvent.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMMediaList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMMouseEvent.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMMutationEvent.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMNamedNodeMap.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMNode.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMNodeFilter.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMNodeIterator.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMNodeList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMObject.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMOverflowEvent.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMProcessingInstruction.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMProgressEvent.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMRGBColor.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMRange.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMRangeException.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "DOMRanges.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMRect.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMStyleSheet.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMStyleSheetList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "DOMStylesheets.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMText.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "DOMTraversal.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMTreeWalker.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMUIEvent.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "DOMViews.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMWheelEvent.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "DOMXPath.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMXPathException.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMXPathExpression.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMXPathNSResolver.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "DOMXPathResult.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "NSAttributedString.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKBackForwardList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKBackForwardListItem.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKContentRuleList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKContentRuleListStore.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKContentWorld.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKContentWorldConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKContextMenuElementInfo.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKDOMNodeSnapshot.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WKDataDetectorTypes.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKDownload.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKDownloadDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WKError.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKFindConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKFindResult.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKFormInfo.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WKFoundation.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKFrameInfo.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKHTTPCookieStore.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKImmersiveEnvironment.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKImmersiveEnvironmentDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKJSHandle.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKNavigation.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKNavigationAction.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKNavigationDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKNavigationResponse.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKOpenPanelParameters.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKPDFConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKPreferences.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKPreviewActionItem.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WKPreviewActionItemIdentifiers.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKPreviewElementInfo.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKProcessPool.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKScriptMessage.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKScriptMessageHandler.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKScriptMessageHandlerWithReply.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKSecurityOrigin.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKSnapshotConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKUIDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKURLSchemeHandler.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKURLSchemeTask.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKUserContentController.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKUserScript.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtension.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionAction.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionCommand.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionContext.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionController.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionControllerConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionControllerDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionDataRecord.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WKWebExtensionDataType.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionMatchPattern.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionMessagePort.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WKWebExtensionPermission.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionTab.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionTabConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionWindow.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebExtensionWindowConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebView.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebViewConfiguration.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebpagePreferences.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebsiteDataRecord.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWebsiteDataStore.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WKWindowFeatures.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebArchive.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebBackForwardList.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebDOMOperations.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebDataSource.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebDocument.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebDownload.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebEditingDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebFrame.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebFrameLoadDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebFrameView.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebHistory.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebHistoryItem.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WebKit.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WebKitAvailability.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebKitErrors.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "c-candidate",
+          "name": "WebKitLegacy.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebPlugin.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebPluginContainer.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebPluginViewFactory.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebPolicyDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebPreferences.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebResource.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebResourceLoadDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebScriptObject.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebUIDelegate.h",
+          "status": "candidate-not-validated"
+        },
+        {
+          "language_hint": "objective-c-candidate",
+          "name": "WebView.h",
+          "status": "candidate-not-validated"
+        }
+      ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "WebKit",
+      "module_maps": [
+        "module.modulemap"
+      ],
+      "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
+      "status": "candidate",
+      "targets": {
+        "macos_arm64": "builtin-module-present",
+        "macos_x64": "unsupported-by-toolchain"
+      }
+    },
+    {
+      "builtin_header_providers": {
+        "macos_arm64": [],
+        "macos_x64": []
+      },
+      "framework": "WebKit/WebCore",
+      "headers": [],
+      "module": "WebCore",
+      "module_maps": [
+        "module.modulemap"
+      ],
+      "reason": "public SDK layout; documentation, availability and symbol coverage not yet validated",
+      "status": "candidate",
+      "targets": {
+        "macos_arm64": "not-tested",
+        "macos_x64": "unsupported-by-toolchain"
+      }
+    },
+    {
+      "builtin_header_providers": {
+        "macos_arm64": [],
+        "macos_x64": []
+      },
+      "framework": "WebKit/WebKitLegacy",
+      "headers": [],
+      "module": "WebKitLegacy",
       "module_maps": [],
-      "reason": "underscore implementation module or outside public framework root",
+      "reason": "no public C/Objective-C/C++ header or public module map found",
       "status": "excluded",
       "targets": {
-        "macos_arm64": "excluded",
-        "macos_x64": "excluded"
+        "macos_arm64": "not-tested",
+        "macos_x64": "unsupported-by-toolchain"
       }
     },
     {
@@ -37605,6 +42079,12 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": [
+          "WGWidgetDefines.h",
+          "WidgetKit.h"
+        ]
+      },
       "module": "WidgetKit",
       "module_maps": [
         "module.modulemap"
@@ -38496,6 +42976,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "iTunesLibrary",
       "module_maps": [
         "module.modulemap"
@@ -38539,6 +43022,9 @@
           "status": "candidate-not-validated"
         }
       ],
+      "headers_without_provider": {
+        "macos_arm64": []
+      },
       "module": "vmnet",
       "module_maps": [
         "module.modulemap"
@@ -38551,7 +43037,7 @@
       }
     }
   ],
-  "schema": 4,
+  "schema": 5,
   "scope": "Public framework and usr/include layout candidates; no private frameworks or SDK contents",
   "standalone": {
     "headers": [
@@ -68063,10 +72549,10 @@
     }
   },
   "summary": {
-    "candidate_frameworks": 267,
+    "candidate_frameworks": 272,
     "framework_aliases": 8,
-    "framework_rows": 379,
-    "header_candidates": 6109,
+    "framework_rows": 381,
+    "header_candidates": 6468,
     "platform_libraries": {
       "macos_arm64": 180,
       "macos_x64": null
@@ -68085,7 +72571,7 @@
   },
   "versions": {
     "kotlin_native": "2.5.0",
-    "natigen": "natigen 0.1.0",
+    "natigen": "natigen 0.2.0",
     "sdk": "27.2",
     "xcode": [
       "Xcode 27.2",

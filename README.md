@@ -1,6 +1,6 @@
 # macOS KMP bindings
 
-Modular Kotlin Multiplatform access to the macOS SDK. The project generates only uncovered public C API bindings with Natigen and official Kotlin/Native cinterop; it reuses `platform.*` for bindings already shipped by Kotlin/Native. Objective-C and C++ coverage will be developed in separate batches.
+Modular Kotlin Multiplatform access to the macOS SDK. The project generates only uncovered public C and Objective-C API bindings with Natigen and official Kotlin/Native cinterop; it reuses `platform.*` for bindings already shipped by Kotlin/Native. C++ and Swift-only APIs are not bound.
 
 ## Use as a dependency
 
@@ -36,7 +36,7 @@ These are framework-level representative checks, not claims that every public sy
 
 ## Install and reproduce locally
 
-Use a licensed local Xcode SDK, Python 3 and `mise` tools pinned in `mise.toml`. Obtain the Natigen 0.1.0 arm64 archive and SHA256SUMS from the [official project release](https://github.com/natigen/natigen-kotlin/releases/tag/v0.1.0). Verify checksum before extracting the executable. Keep it in `.build/natigen/` (ignored), or specify the absolute path to an already installed matching Natigen. No SDK header, SDK binary, generated KLIB or `.def` containing absolute local paths belongs in Git.
+Use a licensed local Xcode SDK, Python 3 and `mise` tools pinned in `mise.toml`. Obtain the Natigen 0.2.0 arm64 archive and SHA256SUMS from the [official project release](https://github.com/natigen/natigen-kotlin/releases/tag/v0.2.0). Verify checksum before extracting the executable. Keep it in `.build/natigen/` (ignored), or specify the absolute path to an already installed matching Natigen. No SDK header, SDK binary, generated KLIB or `.def` containing absolute local paths belongs in Git.
 
 ```sh
 mise install
@@ -53,10 +53,10 @@ To regenerate the metadata-only SDK inventory, using your installed distribution
 python3 tools/inventory_sdk.py \
   --native-home "$HOME/.konan/kotlin-native-prebuilt-macos-aarch64-2.5.0" \
   --natigen .build/natigen/natigen --output .build/inventory.json
-cmp inventory/sdk-27.2.json .build/inventory.json
+cmp inventory/sdk-27.3.json .build/inventory.json  # or sdk-27.2.json, for the Xcode that is selected
 ```
 
-The checked-in snapshot applies specifically to Xcode 27.2 (27B52), SDK 27.2, Kotlin/Native 2.5.0 and Natigen 0.1.0; different SDK/tool versions can legitimately change inventory output. It lists relative header names, module-map names, coarse language hints and framework target status, not header contents or local SDK paths. The 379 framework rows include nested frameworks, of which eight are physical aliases of another SDK framework. After deduplication, 267 candidate frameworks and 6,109 framework header candidates require review. Candidate status does not establish public API documentation, availability, ABI or usable symbols. The standalone `usr/include` root additionally contains 1,414 header candidates, ten header aliases and 61 public-layout module maps; their library grouping and availability remain unreviewed. `PrivateFrameworks`, private-named headers, underscore implementation modules and symlinks outside scope are excluded. Swift-only modules without C-family headers are not claimed as bindable.
+The checked-in snapshots apply to Xcode 27.2 (27B52), the version CI pins, and Xcode 27.3 (27C47), both with Kotlin/Native 2.5.0 and Natigen 0.2.0; the counts here are for 27.2. Different SDK/tool versions can legitimately change inventory output. It lists relative header names, module-map names, coarse language hints and framework target status, not header contents or local SDK paths. The 381 framework rows include nested frameworks, of which eight are physical aliases of another SDK framework. After deduplication, 272 candidate frameworks and 6,468 framework header candidates remain. Public frameworks that the SDK links into the OS cryptex (WebKit, JavaScriptCore, SafariServices, AuthenticationServices) are included, and `headers_without_provider` lists the headers of each framework that no installed `platform.*` library contains. Candidate status does not establish public API documentation, availability, ABI or usable symbols. The standalone `usr/include` root additionally contains 1,414 header candidates, ten header aliases and 61 public-layout module maps; their library grouping and availability remain unreviewed. `PrivateFrameworks`, private-named headers, underscore implementation modules and symlinks outside scope are excluded. Swift-only modules without C-family headers are not claimed as bindable.
 
 ### Optional legacy x64 check
 
@@ -67,6 +67,21 @@ tools/verify_legacy_x64.sh "$PWD/.build/natigen/natigen" "$HOME/.konan/kotlin-na
 ```
 
 A linked Mach-O x86_64 executable is cross-link evidence, not native runtime acceptance. Do not run it automatically under Rosetta or publish it as a supported architecture.
+
+## Status of every framework and library
+
+`inventory/status.json` gives each public framework and each group of standalone `usr/include` headers of SDK 27.3 one final status, derived from its headers:
+
+| Status | Meaning |
+| --- | --- |
+| `platform` | Kotlin/Native already binds the header in `platform.*` |
+| `generated` | A module of this repository binds the whole header; `modules` names it |
+| `waiting` | Bindable, but not yet: the six headers that are new in SDK 27.3 wait for the Xcode that CI pins |
+| `not-bindable` | Cannot be bound from Kotlin for a macOS process; `reasons` says why |
+
+A row takes the first of `waiting`, `generated`, `platform`, `not-bindable` that any of its headers has. The reasons are reviewed by hand in `tools/unbound_headers.json`. `python3 tools/status_report.py` rebuilds the file and fails on a header without a decision, and on a rule that no longer matches anything. `generated` means that cinterop compiled every declaration of the header it can represent; it does not mean that every call was run.
+
+The SDK also has a `SubFrameworks` folder with implementation parts of ARKit, CoreAI, RealityKit and UIKit. It is not in the inventory and nothing there is bound: the parts are Swift-only, empty, repeat the ARKit headers, or declare UIKit types for iOS.
 
 ## Distribution status
 
@@ -110,11 +125,11 @@ Since schema 3, inventory canonicalizes physical framework aliases and records i
 | Foundation | `platform.Foundation` | PASS, local fixed NSUUID and shared NSObject description |
 | AppKit | `platform.AppKit` | PASS, in-memory NSColor values and the same `platform.darwin.NSObject` identity; no windows |
 
-Natigen auto-excludes `NetFSMountURLAsync` because its block callback is unsupported. This is a concrete gap, not a successful binding or runtime result. The NetFS code intentionally performs no networking, mount, volume or credential operation. The catalog now supports nested public framework paths (e.g. `Carbon/HIToolbox`) and reviewed compiler flags. Existing Foundation/AppKit classes are reused; Natigen 0.1.0 only supports `--language=c|c++`, so generating missing Objective-C APIs requires a separate Natigen extension (language/blocks, protocols, ownership, nullability/availability) before claiming broader coverage. This batch did not modify Natigen or duplicate existing platform declarations. The cached legacy Kotlin/Native 2.4.21 verification generated and linked the expanded catalog and sample as x86_64; no runtime was exercised.
+`NetFSMountURLAsync` takes a block, so it is bound only since the sixteenth batch. The NetFS code intentionally performs no networking, mount, volume or credential operation. The catalog now supports nested public framework paths (e.g. `Carbon/HIToolbox`) and reviewed compiler flags. Existing Foundation/AppKit classes are reused; Natigen 0.1.0 only supports `--language=c|c++`, so generating missing Objective-C APIs requires a separate Natigen extension (language/blocks, protocols, ownership, nullability/availability) before claiming broader coverage. This batch did not modify Natigen or duplicate existing platform declarations. The cached legacy Kotlin/Native 2.4.21 verification generated and linked the expanded catalog and sample as x86_64; no runtime was exercised.
 
 ### Cumulative measured scope
 
-`inventory/coverage.json` is generated from the measured batch reports, separate from the discovery inventory. Regenerate with `python3 tools/coverage_report.py`; verify with `python3 tools/coverage_report.py --check`. Current measured counts: 76 partial semantic scopes, 69 generated and 7 existing platform reuse, grouped into 34 generated KLIB modules. 73 representative runtime passes (66 generated, 7 reused), one blocked runtime (DiscRecording), and two declaration-only scopes (NetFS and Spatial double Cartesian conversion). These are not whole-framework coverage percentages.
+`inventory/coverage.json` is generated from the measured batch reports, separate from the discovery inventory. Regenerate with `python3 tools/coverage_report.py`; verify with `python3 tools/coverage_report.py --check`. Current measured counts: 131 partial semantic scopes, 124 generated and 7 existing platform reuse, grouped into 89 generated KLIB modules. 104 representative runtime passes (97 generated, 7 reused), one blocked runtime (DiscRecording), and 26 declaration-only scopes (NetFS, Spatial double Cartesian conversion and those of the fifteenth and sixteenth batches). These are not whole-framework coverage percentages.
 
 ## Fifth batch: standalone public C libraries
 
@@ -154,7 +169,7 @@ mise x -- gradle --offline --no-daemon --max-workers=2 verifyGeneratedLinks :sam
 python3 tools/verify_link_matrix.py --target macos_arm64 --output inventory/link-macos_arm64.json --check
 ```
 
-`inventory/link-macos_arm64.json` records 34 generated KLIB modules, 173 actual native imports, five defined inline bridges and one linked layout fixture; it is metadata only, not a runtime or whole-symbol coverage claim. Separate cached legacy Kotlin/Native 2.4.21 x64 link verification also passed 34 KLIB modules, 173 imports, five inline bridge symbols and one layout fixture; runtime was not exercised. After the optional cached legacy x64 verification script, `python3 tools/verify_link_matrix.py --target macos_x64 --output inventory/link-macos_x64.json --check` validates the corresponding legacy import matrix. The manually authored in-memory semantic checks remain in the sample and measured batch reports. They explicitly distinguish runtime pass, blocked and declaration-only cases.
+`inventory/link-macos_arm64.json` records 89 generated KLIB modules, 220 actual native imports, 5 defined inline bridges and 10 linked layout fixtures; it is metadata only, not a runtime or whole-symbol coverage claim. Separate cached legacy Kotlin/Native 2.4.21 x64 link verification also passed for the same modules; runtime was not exercised. After the optional cached legacy x64 verification script, `python3 tools/verify_link_matrix.py --target macos_x64 --output inventory/link-macos_x64.json --check` validates the corresponding legacy import matrix. The manually authored in-memory semantic checks remain in the sample and measured batch reports. They explicitly distinguish runtime pass, blocked and declaration-only cases.
 
 ## Seventh batch: utility and header-only C scopes
 
@@ -177,7 +192,7 @@ The schema-2 link matrix separates actual external SDK imports from defined inli
 
 ### Framework versus header granularity
 
-`python3 tools/granularity_report.py --check` verifies `inventory/granularity.json`. Current discovery inventory: 267 canonical candidate framework rows, 6,109 framework header candidates and 1,414 standalone header candidates. Generated KLIB manifests actually include 168 unique header paths: 14 framework header candidates across 12 framework owners and 154 standalone header candidates, all matched to discovery identities. Included-header metadata proves inputs to cinterop, not exhaustive declaration or runtime coverage. The 76 measured partial scopes and 73 representative runtime passes are separate units. Do not convert these counts into a full-SDK support percentage.
+`python3 tools/granularity_report.py --check` verifies `inventory/granularity.json`. Current discovery inventory: 272 canonical candidate framework rows, 6,468 framework header candidates and 1,414 standalone header candidates. Generated KLIB manifests actually include 1202 unique header paths: 549 framework header candidates across 51 framework owners and 653 standalone header candidates, all matched to discovery identities. Included-header metadata proves inputs to cinterop, not exhaustive declaration or runtime coverage. The 131 measured partial scopes and 104 representative runtime passes are separate units. Do not convert these counts into a full-SDK support percentage.
 
 
 ### Eighth public C batch
@@ -290,3 +305,31 @@ The fixed namespace identifiers in schema strings are not retrieval URLs; no imp
 | XAR | `xar/xar.h` | PASS, deprecated library local iterator allocate/release and magic/version metadata only; no archive opened or extracted |
 
 APR/XML keep their existing owner modules; XAR is a new KLIB, not a recommendation for new archive formats. Four new included-header paths with no duplicate providers. Prior Spatial direct double call compiler blocker is reproduced again, not claimed as runtime. Native ARM64 Gradle regenerates and compiles current modules; deterministic recheck explicitly covers the three changed definitions. To conserve disk, cached legacy x64 regenerates/compiles/checks only APR, XML and XAR, verifies that the generator and other 31 catalog entries match exact base `52546e5a34c6976e4ce3894f33f889c298ad14a4`, reuses the 31 read-only validated base KLIBs, then compiles and links the current full sample. The resulting actual legacy link matrix passes all 34 modules; no x64 runtime or fresh generation of unchanged KLIBs is claimed. No real archive/file/network/auth/device/system activity.
+
+
+### Fifteenth public C batch: whole headers
+
+The earlier batches chose single headers. This one binds the whole public C surface that `platform.*` lacks: 31 new modules, and more headers in 25 existing ones. `inventory/batch-15-results.json` lists the headers, the check of each new module and the functions Natigen left out.
+
+- Each header has one owner. A module that needs types of another one names it in `depends`; Gradle, the generator and the legacy script pass that KLIB to cinterop, so the types are shared instead of repeated.
+- 16 new modules have a representative call or a layout check in the sample. The other 15 are linked but not called, because even their simplest call needs a device, a window, a login session or an entitlement.
+- Headers declare 1,384 functions that no library exports, mostly server callbacks of `rpcsvc`, Net-SNMP internals and old Carbon and X11 calls. Kotlin would compile a call and only the user's link would fail, so `tools/unexported_functions.json` leaves them out. `python3 tools/check_exports.py`, run after a Gradle build, compares every generated function with the `.tbd` stubs of the SDK and fails on a new one; `--write` records it.
+- Two modules repeat types that `platform.*` also has, because their headers declare them again: `kerberos` (the framework has its own copy of `krb5.h`, `platform.osx` has the one from `usr/include`) and `ruby` (`struct stat` and `struct timeval`). Do not mix the two sets.
+- `librdma` exists only for arm64, so the sample checks its structure layout and calls nothing from it.
+- Functions that take a block need cinterop's Objective-C mode; the sixteenth batch adds them.
+
+### Sixteenth batch: Objective-C frameworks and blocks
+
+This batch binds the Objective-C frameworks that `platform.*` lacks: 24 new modules, and Objective-C headers or C functions that take a block in ten existing ones. `inventory/batch-16-results.json` lists the headers and the check of each new module.
+
+**It needs Natigen 0.2.0 or newer**, the first release with the `objc` driver and the `--worker` mode. That version has no command line for single headers any more, so `tools/generate_framework.py` asks the worker for the C modules too; their definitions did not change.
+
+- `"language": "objc"` in `tools/frameworks.json` selects the driver. The worker's request has no field for the package, the linker options and the functions to leave out, so `tools/generate_framework.py` sets them.
+- Objective-C frameworks are linked with `-weak_framework`: a binary still starts on a macOS that lacks the framework. Check that a class exists before you use it there, because a `.def` file carries no availability marks.
+- CoreMediaIO, DiscRecording and DiscRecordingUI keep one module each for their C and Objective-C headers. `coreaudiotap` holds the two Objective-C headers of CoreAudio, whose C part is `platform.CoreAudio`.
+- 15 new modules have a representative call or a layout check in the sample. The other 9 are linked and at most looked up by class name, because they need a window, a device, a permission or a system service. The block support is checked with `macho_for_each_slice`.
+- AVRouting is not bound: the SDK marks all its classes unavailable on macOS.
+- `libSystemHealth` exists only for arm64, so the sample checks its constants and uses no class from it.
+- BrowserEngineCore declares nothing for Intel (`arm64_only` in the catalog), so its legacy x64 KLIB is empty and the x64 link check uses a stub.
+- `tools/check_exports.py` also checks that every declared class has a symbol. cinterop itself leaves out what the SDK marks unavailable on macOS: 376 of the 462 ARKit functions, for example.
+- cinterop's Objective-C mode reads some enumerations differently: `axr_type_t` of AppleEXR is now a `UInt` alias with top-level constants (`axr_type_float`), not a class.

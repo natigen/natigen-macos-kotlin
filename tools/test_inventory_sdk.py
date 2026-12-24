@@ -53,15 +53,37 @@ class InventoryTests(unittest.TestCase):
             manifest.parent.mkdir(parents=True)
             manifest.write_text('includedHeaders=System/Library/Frameworks/Colors.framework/Versions/A/Headers/Colors.h System/Library/PrivateFrameworks/Secret.framework/Headers/Secret.h\n')
             providers, _ = platform_providers(home)
-            self.assertEqual(providers['macos_arm64'], {'Colors': {'App'}})
+            self.assertEqual(providers['macos_arm64'], {'Colors': {'Colors.h': {'App'}}})
             root = home / 'SDK/Frameworks'
             header = root / 'Colors.framework/Headers/Colors.h'
             header.parent.mkdir(parents=True)
             header.write_text('int color(void);')
+            header.with_name('Extra.h').write_text('int extra(void);')
             row = framework_rows(root, {'macos_arm64': {'App'}, 'macos_x64': None}, providers)[0]
             self.assertEqual(row['targets']['macos_arm64'], 'builtin-transitive-header-present')
             self.assertEqual(row['builtin_header_providers']['macos_arm64'], ['App'])
+            self.assertEqual(row['headers_without_provider'], {'macos_arm64': ['Extra.h']})
             self.assertEqual(row['targets']['macos_x64'], 'unsupported-by-toolchain')
+
+
+    def test_cryptex_framework_is_public_and_matches_its_klib_path(self):
+        with tempfile.TemporaryDirectory() as temp:
+            sdk = Path(temp) / 'SDK'
+            cryptex = 'System/Cryptexes/OS/System/Library/Frameworks/Web.framework'
+            header = sdk / cryptex / 'Versions/A/Headers/Web.h'
+            header.parent.mkdir(parents=True)
+            header.write_text('int web(void);')
+            (sdk / cryptex / 'Headers').symlink_to('Versions/A/Headers')
+            root = sdk / 'System/Library/Frameworks'
+            root.mkdir(parents=True)
+            (root / 'Web.framework').symlink_to(sdk / cryptex)
+            manifest = Path(temp) / 'klib/platform/macos_arm64/org.jetbrains.kotlin.native.platform.Web/default/manifest'
+            manifest.parent.mkdir(parents=True)
+            manifest.write_text(f'includedHeaders={cryptex}/Versions/A/Headers/Web.h\n')
+            providers, _ = platform_providers(Path(temp))
+            row = framework_rows(root, {'macos_arm64': {'Web'}, 'macos_x64': None}, providers)[0]
+            self.assertEqual(row['status'], 'candidate')
+            self.assertEqual(row['headers_without_provider'], {'macos_arm64': []})
 
 
     def test_framework_alias_and_standalone_providers(self):

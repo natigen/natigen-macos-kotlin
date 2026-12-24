@@ -22,7 +22,10 @@ def verify_scope(module, item, fields, imported, target, defined=None):
     mode = item.get('link_mode', 'native-import')
     expected = item.get('link_symbols', [])
     expected_defined = item.get('defined_symbols', [])
-    if mode == 'native-import':
+    if item.get('arm64_only') and target == 'macos_x64':
+        # The headers declare nothing for Intel, so there is no symbol to look for.
+        mode, expected, expected_defined, status = 'arm64-only', [], [], 'generated-compiled-empty'
+    elif mode == 'native-import':
         if not expected or expected_defined:
             raise ValueError(f'{module}: no representative native imports specified')
         missing = sorted(symbol for symbol in expected if f'_{symbol}' not in imported)

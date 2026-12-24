@@ -1,5 +1,60 @@
 package dev.pyrlyn.macos.sample
 
+import dev.pyrlyn.macos.osakit.appleScriptIsAvailable
+import dev.pyrlyn.macos.automator.emptyWorkflowHasNoActions
+import dev.pyrlyn.macos.applescriptkit.pluginObjectClassName
+import dev.pyrlyn.macos.applescriptobjc.scriptLoader
+import dev.pyrlyn.macos.audiovideobridging.multicastAddressIsRecognized
+import dev.pyrlyn.macos.backgroundassets.sizeCalculationMethodsDiffer
+import dev.pyrlyn.macos.browserenginecore.jitWitnessSupport
+import dev.pyrlyn.macos.browserenginekit.webContentProcessClassName
+import dev.pyrlyn.macos.calendarstore.alarmKeepsItsTrigger
+import dev.pyrlyn.macos.callkit.translationEnginesDiffer
+import dev.pyrlyn.macos.compositorservices.zeroTimeIsZeroSeconds
+import dev.pyrlyn.macos.arkit.emptyProviderCollection
+import dev.pyrlyn.macos.coreaudiotap.monoTapIsMono
+import dev.pyrlyn.macos.extensionkit.hostViewControllerClassName
+import dev.pyrlyn.macos.healthkit.unitRoundTrip
+import dev.pyrlyn.macos.inputmethodkit.inputServerClassName
+import dev.pyrlyn.macos.installerplugins.installerSectionClassName
+import dev.pyrlyn.macos.instantmessage.messageServiceClassName
+import dev.pyrlyn.macos.iobluetoothui.deviceSelectorClassName
+import dev.pyrlyn.macos.metalfx.descriptorKeepsItsWidth
+import dev.pyrlyn.macos.sharedwithyoucore.identityKeepsItsHash
+import dev.pyrlyn.macos.sharedwithyou.highlightCenterClassName
+import dev.pyrlyn.macos.syncservices.syncManagerClassName
+import dev.pyrlyn.macos.systemhealth.componentTypes
+import dev.pyrlyn.macos.tk.internUidDeclaration
+import dev.pyrlyn.macos.dvdplayback.hasMediaDeclaration
+import dev.pyrlyn.macos.icadevices.deviceListDeclaration
+import dev.pyrlyn.macos.twain.entryPointDeclaration
+import dev.pyrlyn.macos.ruby.parseWithoutInterpreter
+import dev.pyrlyn.macos.endpointsecurity.retainMessageDeclaration
+import dev.pyrlyn.macos.cupsextra.utf8ToUtf32
+import dev.pyrlyn.macos.pam.pamSuccessMessage
+import dev.pyrlyn.macos.gssapi.kerberosMechanismMatches
+import dev.pyrlyn.macos.odmodule.syntheticStringRoundTrip
+import dev.pyrlyn.macos.pcapextra.linkHeaderLayoutMatches
+import dev.pyrlyn.macos.hvf.rendererStorageSize
+import dev.pyrlyn.macos.rdma.globalIdLayoutMatches
+import dev.pyrlyn.macos.sunrpc.rpcSuccessName
+import dev.pyrlyn.macos.rpcsvc.ypErrorName
+import dev.pyrlyn.macos.xcselect.hostSdkPathDeclaration
+import dev.pyrlyn.macos.managedconfigurationfiles.unknownServiceIsUnmanaged
+import dev.pyrlyn.macos.commonpanels.fontPanelDeclaration
+import dev.pyrlyn.macos.carbonhelp.helpSearchDeclaration
+import dev.pyrlyn.macos.openscripting.scriptStorageDeclaration
+import dev.pyrlyn.macos.securityhi.certificatePanelDeclaration
+import dev.pyrlyn.macos.speechrecognition.speechItemsDeclaration
+import dev.pyrlyn.macos.addressbookc.contactValuesDeclaration
+import dev.pyrlyn.macos.audiodriverplugin.audioDriverDeclaration
+import dev.pyrlyn.macos.audiounitcarbonview.mouseEventConstants
+import dev.pyrlyn.macos.firewire.nodeAddressLayoutMatches
+import dev.pyrlyn.macos.openglcontext.perspectiveDeclaration
+import dev.pyrlyn.macos.newlapack.dotProductMatches
+import dev.pyrlyn.macos.discrecordingui.eraseSessionDeclaration
+import dev.pyrlyn.macos.iokitextra.smartLogLayoutMatches
+import dev.pyrlyn.macos.darwin.timebaseIsValid
 import dev.pyrlyn.macos.apr.syntheticPatternMatches
 import dev.pyrlyn.macos.apr.syntheticHttpDateMatches
 import dev.pyrlyn.macos.icu.syntheticUppercaseMatches
@@ -78,6 +133,7 @@ import dev.pyrlyn.macos.icu.icuVersion
 import dev.pyrlyn.macos.ffi.emptyVoidLayoutAccepted
 import dev.pyrlyn.macos.apr.versionPair
 import dev.pyrlyn.macos.apr.syntheticBase64RoundTrip
+import dev.pyrlyn.macos.macho.sliceCount
 import dev.pyrlyn.macos.macho.syntheticArchitectureLookup
 import dev.pyrlyn.macos.fat.layoutMatches
 import dev.pyrlyn.macos.spatial.angleRoundTrip
@@ -218,4 +274,64 @@ fun main() {
     check(syntheticSchematronMatches()) { "syntheticSchematronMatches failed" }
     check(syntheticIteratorMatches()) { "syntheticIteratorMatches failed" }
     println("PASS: local APR queue/argv, XML regexp/automata/Schematron, XAR iterator metadata")
+    check(parseWithoutInterpreter()) { "parseWithoutInterpreter failed" }
+    check(utf8ToUtf32()) { "utf8ToUtf32 failed" }
+    check(pamSuccessMessage() == "success") { "pamSuccessMessage failed" }
+    check(kerberosMechanismMatches()) { "kerberosMechanismMatches failed" }
+    check(syntheticStringRoundTrip()) { "syntheticStringRoundTrip failed" }
+    check(linkHeaderLayoutMatches()) { "linkHeaderLayoutMatches failed" }
+    check(rendererStorageSize() > 0uL) { "rendererStorageSize failed" }
+    check(globalIdLayoutMatches()) { "globalIdLayoutMatches failed" }
+    check(rpcSuccessName()?.contains("Success") == true) { "rpcSuccessName failed" }
+    check(ypErrorName(1)?.isNotEmpty() == true) { "ypErrorName failed" }
+    check(unknownServiceIsUnmanaged()) { "unknownServiceIsUnmanaged failed" }
+    check(mouseEventConstants() == listOf(0, 1)) { "mouseEventConstants failed" }
+    check(nodeAddressLayoutMatches()) { "nodeAddressLayoutMatches failed" }
+    check(dotProductMatches()) { "dotProductMatches failed" }
+    check(smartLogLayoutMatches()) { "smartLogLayoutMatches failed" }
+    check(timebaseIsValid()) { "timebaseIsValid failed" }
+    println("PASS: local checks of whole-header C modules without devices, windows or network")
+    check(internUidDeclaration().name == "Tk_GetUid")
+    check(hasMediaDeclaration().name == "DVDHasMedia")
+    check(deviceListDeclaration().name == "ICAGetDeviceList")
+    check(entryPointDeclaration().name == "DSM_Entry")
+    check(retainMessageDeclaration().name == "es_retain_message")
+    check(hostSdkPathDeclaration().name == "xcselect_host_sdk_path")
+    check(fontPanelDeclaration().name == "FPIsFontPanelVisible")
+    check(helpSearchDeclaration().name == "AHSearch")
+    check(scriptStorageDeclaration().name == "OSAGetStorageType")
+    check(certificatePanelDeclaration().name == "SecDisplayCertificate")
+    check(speechItemsDeclaration().name == "SRCountItems")
+    check(contactValuesDeclaration().name == "ABMultiValueCount")
+    check(audioDriverDeclaration().name == "AudioDriverPlugInOpen")
+    check(perspectiveDeclaration().name == "gluPerspectiveCTX")
+    check(eraseSessionDeclaration().name == "DREraseSessionGetTypeID")
+    println("DECLARATION-ONLY: C modules whose calls need a window, device, permission or privileged client")
+    check(appleScriptIsAvailable()) { "appleScriptIsAvailable failed" }
+    check(emptyWorkflowHasNoActions()) { "emptyWorkflowHasNoActions failed" }
+    check(multicastAddressIsRecognized()) { "multicastAddressIsRecognized failed" }
+    check(sizeCalculationMethodsDiffer()) { "sizeCalculationMethodsDiffer failed" }
+    check(jitWitnessSupport() in 0..1) { "jitWitnessSupport failed" }
+    check(alarmKeepsItsTrigger()) { "alarmKeepsItsTrigger failed" }
+    check(translationEnginesDiffer()) { "translationEnginesDiffer failed" }
+    check(zeroTimeIsZeroSeconds()) { "zeroTimeIsZeroSeconds failed" }
+    check(emptyProviderCollection()) { "emptyProviderCollection failed" }
+    check(monoTapIsMono()) { "monoTapIsMono failed" }
+    check(unitRoundTrip()) { "unitRoundTrip failed" }
+    check(descriptorKeepsItsWidth()) { "descriptorKeepsItsWidth failed" }
+    check(identityKeepsItsHash()) { "identityKeepsItsHash failed" }
+    check(componentTypes() == listOf(0uL, 1uL, 12uL)) { "componentTypes failed" }
+    check(scriptLoader(platform.Foundation.NSBundle.mainBundle, load = false)) { "scriptLoader failed" }
+    check(sliceCount() > 0) { "sliceCount failed" }
+    println("PASS: local checks of Objective-C modules without devices, windows or network")
+    check(pluginObjectClassName() == "ASKPluginObject")
+    check(webContentProcessClassName() == "BEWebContentProcess")
+    check(hostViewControllerClassName() == "EXHostViewController")
+    check(inputServerClassName() == "IMKServer")
+    check(installerSectionClassName() == "InstallerSection")
+    check(messageServiceClassName() == "IMService")
+    check(deviceSelectorClassName() == "IOBluetoothDeviceSelectorController")
+    check(highlightCenterClassName() == "SWHighlightCenter")
+    check(syncManagerClassName() == "ISyncManager")
+    println("DECLARATION-ONLY: Objective-C modules whose classes need a window, device, permission or system service")
 }

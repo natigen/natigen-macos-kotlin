@@ -1,25 +1,25 @@
 {
   "discovery": {
-    "candidate_framework_rows": 267,
-    "framework_header_candidates": 6109,
+    "candidate_framework_rows": 272,
+    "framework_header_candidates": 6468,
     "standalone_header_candidates": 1414
   },
   "generated_header_evidence": {
     "included_identities_not_matching_candidate_rows": 0,
     "included_paths_outside_identity_mapping": 0,
-    "matched_framework_header_candidates": 14,
-    "matched_framework_owners": 12,
-    "matched_standalone_header_candidates": 154,
-    "unique_included_header_paths": 168
+    "matched_framework_header_candidates": 549,
+    "matched_framework_owners": 51,
+    "matched_standalone_header_candidates": 653,
+    "unique_included_header_paths": 1202
   },
   "measured_scope_results": {
-    "declaration_only": 2,
-    "generated": 69,
-    "generated_runtime_pass": 66,
-    "representative_runtime_pass": 73,
+    "declaration_only": 26,
+    "generated": 124,
+    "generated_runtime_pass": 97,
+    "representative_runtime_pass": 104,
     "reused_platform": 7,
     "reused_runtime_pass": 7,
-    "reviewed_scopes": 76,
+    "reviewed_scopes": 131,
     "runtime_blocked": 1
   },
   "schema": 1,

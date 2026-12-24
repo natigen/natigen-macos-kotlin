@@ -1,0 +1,323 @@
+[
+  {
+    "status": "waiting",
+    "reason": "New in SDK 27.3, while CI generates against 27.2",
+    "paths": [
+      "frameworks/PhotosUI/PHPhotosUIError.h",
+      "frameworks/Security/SecQWACTLSBinding.h",
+      "frameworks/SharedWithYou/SWCollaborationBarButtonItem.h",
+      "frameworks/SharedWithYou/SWCollaborationToolbarItem.h",
+      "frameworks/ThreadNetwork/THNearbyNetworkCredentials.h",
+      "include/os/recursive_lock.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Swift glue: the header only imports other frameworks, the API is Swift-only",
+    "paths": [
+      "frameworks/ActivityKit/*",
+      "frameworks/AppIntents/*",
+      "frameworks/AppIntentsTypeSupport/*",
+      "frameworks/ClassKitUI/*",
+      "frameworks/CoreTransferable/*",
+      "frameworks/DockKit/*",
+      "frameworks/ImagePlayground/*",
+      "frameworks/MatterSupport/*",
+      "frameworks/ProximityReaderStub/*",
+      "frameworks/RelevanceKit/*",
+      "frameworks/SpatialPreview/*",
+      "frameworks/StickerFoundation/*",
+      "frameworks/StickerKit/*",
+      "frameworks/SwiftUI/*",
+      "frameworks/SwiftUICore/*",
+      "frameworks/Translation/*",
+      "frameworks/VisionKit/*",
+      "frameworks/WidgetKit/*",
+      "frameworks/ExtensionFoundation/*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Not available on macOS: the SDK marks its classes API_UNAVAILABLE(macos)",
+    "paths": [
+      "frameworks/AVRouting/*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Not available on macOS: the header is empty for this target",
+    "paths": [
+      "frameworks/PushToTalk/*",
+      "frameworks/PassKit/PKPayLater*",
+      "frameworks/NearbyInteraction/NIBody.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Metal shader language, not C",
+    "paths": [
+      "frameworks/MetalPerformancePrimitives/*",
+      "frameworks/RealityKit/*",
+      "frameworks/MetalPerformanceShaders/MPSFunctions/*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Kernel extension or driver API, not callable from a process",
+    "paths": [
+      "frameworks/Kernel",
+      "frameworks/DriverKit"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Forwards to a header that another framework already provides",
+    "paths": [
+      "frameworks/QuartzCore/CI*",
+      "frameworks/AppKit/NSSpellServer.h",
+      "frameworks/AppKit/NSFileWrapper.h",
+      "frameworks/AudioUnit/AUCocoaUIView.h",
+      "frameworks/Foundation/NSItemProviderReadingWriting.h",
+      "frameworks/OpenDirectory/NSOpenDirectory.h",
+      "frameworks/Carbon/Carbon.h",
+      "frameworks/Carbon/ImageCapture/ImageCapture.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Second copy of declarations that another header provides",
+    "paths": [
+      "frameworks/QuartzCore/CV*",
+      "frameworks/AudioUnit/AudioUnitCarbonView.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Forwards to usr/include, which the ldap module binds",
+    "paths": [
+      "frameworks/LDAP/*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "32-bit only: empty in a 64-bit build",
+    "paths": [
+      "frameworks/ApplicationServices/ATSUI/*",
+      "frameworks/ApplicationServices/QD/*",
+      "frameworks/IOKit/iokitmig.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Intel-only declarations",
+    "paths": [
+      "frameworks/Hypervisor/*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Only macros without a constant value, so cinterop has nothing to declare",
+    "paths": [
+      "frameworks/Accelerate/vecLib/vDSP_translate.h",
+      "frameworks/OpenGL/CGLMacro.h",
+      "frameworks/OpenGL/gluMacro.h",
+      "frameworks/CoreServices/Components.k.h",
+      "frameworks/IOKit/AppleConvergedIPCKeys.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Redefines MacTypes.h declarations and cannot be compiled next to them",
+    "paths": [
+      "frameworks/IOKit/ndrvsupport/*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Internal to the Ruby JIT; the header stops with #error",
+    "paths": [
+      "frameworks/Ruby/ruby/rb_mjit*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Swift overlay module without a C or Objective-C header",
+    "paths": [
+      "frameworks/_*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Swift-only framework without a C or Objective-C header",
+    "paths": [
+      "frameworks/AudioAccessoryKit",
+      "frameworks/CarKey",
+      "frameworks/Charts",
+      "frameworks/Combine",
+      "frameworks/CoreAI",
+      "frameworks/CoreHID",
+      "frameworks/CrashReportExtension",
+      "frameworks/CreateML",
+      "frameworks/CreateMLComponents",
+      "frameworks/CryptoKit",
+      "frameworks/DeclaredAgeRange",
+      "frameworks/DeveloperToolsSupport",
+      "frameworks/DeviceActivity",
+      "frameworks/DiskImageKit",
+      "frameworks/FamilyControls",
+      "frameworks/FinanceKit",
+      "frameworks/FinanceKitUI",
+      "frameworks/FoundationModels",
+      "frameworks/FoundationModelsCore",
+      "frameworks/GeoToolbox",
+      "frameworks/GroupActivities",
+      "frameworks/IdentityDocumentServices",
+      "frameworks/IdentityDocumentServicesUI",
+      "frameworks/ImmersiveMediaSupport",
+      "frameworks/LightweightCodeRequirements",
+      "frameworks/LiveCommunicationKit",
+      "frameworks/ManagedApp",
+      "frameworks/ManagedAppDistribution",
+      "frameworks/ManagedSettings",
+      "frameworks/MediaIntelligence",
+      "frameworks/MediaIntents",
+      "frameworks/MusicKit",
+      "frameworks/MusicUnderstanding",
+      "frameworks/NowPlaying",
+      "frameworks/PaperKit",
+      "frameworks/PermissionKit",
+      "frameworks/RealityFoundation",
+      "frameworks/SuggestedActions",
+      "frameworks/SwiftData",
+      "frameworks/TabularData",
+      "frameworks/TelephonyMessagingKit",
+      "frameworks/TipKit",
+      "frameworks/USDKit",
+      "frameworks/VisualIntelligence",
+      "frameworks/WeatherKit",
+      "frameworks/WiFiAware",
+      "frameworks/WorkoutKit"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "The SDK ships no public header, only a link stub or an umbrella folder",
+    "paths": [
+      "frameworks/ApplicationServices/ColorSyncLegacy",
+      "frameworks/AutomaticAssessmentConfiguration/AACClient",
+      "frameworks/AutomaticAssessmentConfiguration/AACDependencies",
+      "frameworks/Carbon/Ink",
+      "frameworks/CoreDisplay",
+      "frameworks/CoreMIDIServer",
+      "frameworks/JavaNativeFoundation",
+      "frameworks/Message",
+      "frameworks/MetalPerformanceShaders/MPSBenchmarkLoop",
+      "frameworks/MetalPerformanceShaders/MPSHost",
+      "frameworks/QTKit",
+      "frameworks/System",
+      "frameworks/WebKit/WebCore",
+      "frameworks/WebKit/WebKitLegacy"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "C++ library header",
+    "paths": [
+      "include/c++/*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Plug-in API of a host program; no linkable library exports it",
+    "paths": [
+      "include/apache2/*",
+      "include/slapi-plugin.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Needs a source file that the SDK does not ship",
+    "paths": [
+      "include/Xplugin.h",
+      "include/mach/mach_eventlink.h",
+      "include/net-snmp/agent/mib_module_includes.h",
+      "include/net-snmp/agent/set_helper.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Configuration macros for another operating system or an older one",
+    "paths": [
+      "include/net-snmp/system/*",
+      "include/net-snmp/library/win*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Intel, 32-bit or assembler details without declarations for arm64 processes",
+    "paths": [
+      "include/architecture/*",
+      "include/i386/*",
+      "include/machine/*",
+      "include/arm/*",
+      "include/arm64/*",
+      "include/mach/arm/*",
+      "include/mach/arm64/*",
+      "include/mach/i386/*",
+      "include/mach/machine/*",
+      "include/libkern/i386/*",
+      "include/libkern/machine/*",
+      "include/ffi/ffitarget_*",
+      "include/string_x86.h",
+      "include/unwind_arm_ehabi.h",
+      "include/os/arch/*"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Kernel declarations; user processes cannot link them",
+    "paths": [
+      "include/pexpert/*",
+      "include/miscfs/*",
+      "include/vfs/*",
+      "include/sys/buf.h",
+      "include/sys/ubc.h",
+      "include/sys/dtrace_impl.h",
+      "include/sys/vnode_if.h",
+      "include/sys/tty.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Repeats the declarations of a newer header",
+    "paths": [
+      "include/fts_new.h",
+      "include/rpcsvc/yp.h",
+      "include/mach/shared_memory_server.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Its key_t conflicts with sys/types.h",
+    "paths": [
+      "include/servers/key_defs.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Only macros of the compiler or the C standard",
+    "paths": [
+      "include/float.h",
+      "include/iso646.h",
+      "include/stddef.h",
+      "include/expat_config.h"
+    ]
+  },
+  {
+    "status": "not-bindable",
+    "reason": "Only includes other headers",
+    "paths": [
+      "include/mach_debug/mach_debug.h"
+    ]
+  }
+]
